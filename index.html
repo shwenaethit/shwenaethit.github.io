@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ရွှေနေ့သစ် ဖိတ်စာစတူဒီယို · Digital Invitation Studio</title>
+  <meta name="description" content="စာအိတ်လေးနဲ့ ကိုယ်တိုင် ဖိတ်ခေါ်သလို — မြန်မာ့ရိုးရာ ပန်းကနုတ်အလှများနှင့် ခေတ်မီဒစ်ဂျစ်တယ် မင်္ဂလာဆောင်ဖိတ်စာ ဒီဇိုင်း (၈) မျိုးကို စာအိတ်ဖွင့်၍ တိုက်ရိုက်ရွေးချယ် ကြည့်ရှုနိုင်ပါပြီ။">
+
+  <!-- Open Graph / Messenger / Viber / Facebook Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shwenaethit.github.io/">
+  <meta property="og:title" content="ရွှေနေ့သစ် ဖိတ်စာစတူဒီယို · မင်္ဂလာဆောင် ဒစ်ဂျစ်တယ်ဖိတ်စာ (၈) မျိုး">
+  <meta property="og:description" content="တံဆိပ်ကို နှိပ်လိုက်တာနဲ့ စာအိတ်ပွင့်ပြီး ဖိတ်စာ ထွက်လာမယ်။ ဧည့်သည်တိုင်းဆီ သူ့နာမည်နဲ့ link တစ်ခုတည်း ပို့ပေးပါ။">
+  <meta property="og:image" content="https://shwenaethit.github.io/assets/og/og-catalog.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+
+  <!-- Twitter / Telegram Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ရွှေနေ့သစ် ဖိတ်စာစတူဒီယို · Digital Invitation Studio">
+  <meta name="twitter:description" content="မြန်မာ့ရိုးရာ ပန်းကနုတ်အလှများနှင့် ဒစ်ဂျစ်တယ်ဖိတ်စာ ဒီဇိုင်း (၈) မျိုး တိုက်ရိုက်စမ်းကြည့်ရန်">
+  <meta name="twitter:image" content="https://shwenaethit.github.io/assets/og/og-catalog.jpg">
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif+Myanmar:wght@400;600;700&family=Padauk:wght@400;700&display=swap');
+
+    :root {
+      --paper: #FAF6EE;
+      --paper-2: #F3EBDD;
+      --card: #FFFFFF;
+      --ink: #2A1E17;
+      --muted: #6E5C4F;
+      --burgundy: #6A1422;
+      --gold: #B68B2D;
+      --gold-light: #DFC07C;
+      --line: #E5D9C5;
+      --radius: 18px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Padauk', sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+    }
+    .en-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .mm-serif { font-family: 'Noto Serif Myanmar', serif; }
+
+    /* ---------- Top Navigation ---------- */
+    .topbar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(250, 246, 238, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 1140px; margin: 0 auto; padding: 12px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none; color: var(--ink);
+    }
+    .brand-seal {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #9E2638, #5C0D1A);
+      border: 1.5px solid var(--gold-light);
+      display: flex; align-items: center; justify-content: center;
+      color: #F6DF98; font-size: 16px; font-weight: 700;
+      box-shadow: 0 4px 12px rgba(92,13,26,0.22);
+    }
+    .brand-text strong {
+      display: block; font-family: 'Noto Serif Myanmar', serif;
+      font-size: 15.5px; color: var(--burgundy); line-height: 1.25;
+    }
+    .brand-text span {
+      display: block; font-family: 'Cormorant Garamond', serif;
+      font-size: 11px; letter-spacing: 2px; color: var(--gold); text-transform: uppercase; font-weight: 700;
+    }
+    .nav-links {
+      display: flex; align-items: center; gap: 22px;
+    }
+    .nav-links a {
+      text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 700;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--burgundy); }
+    .nav-cta {
+      background: var(--burgundy); color: #FFF8EB !important;
+      padding: 8px 18px; border-radius: 999px; font-size: 13.5px !important;
+      box-shadow: 0 4px 14px rgba(106,20,34,0.2);
+    }
+    .nav-cta:hover { opacity: 0.92; }
+
+    /* ---------- Hero Section + Interactive 3D Wax-Seal Envelope ---------- */
+    .hero {
+      position: relative; overflow: hidden;
+      padding: 52px 20px 64px;
+      background: radial-gradient(circle at 82% 24%, rgba(216,179,66,0.16), transparent 48%),
+                  linear-gradient(180deg, #FCF9F2 0%, #F5ECDC 100%);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-grid {
+      max-width: 1140px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 44px; align-items: center;
+    }
+    .hero-kicker {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12.5px; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--gold); font-weight: 700; margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-family: 'Noto Serif Myanmar', serif;
+      font-size: clamp(28px, 4.4vw, 44px);
+      line-height: 1.42; color: var(--burgundy); margin-bottom: 14px;
+    }
+    .hero-sub {
+      font-size: 16px; color: var(--muted); max-width: 500px; margin-bottom: 24px;
+    }
+    .hero-actions {
+      display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px;
+    }
+    .btn-main {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: linear-gradient(135deg, #6A1422, #912032);
+      color: #FFF9EE; text-decoration: none; border: none;
+      padding: 13px 26px; border-radius: 999px;
+      font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
+      box-shadow: 0 10px 26px rgba(106,20,34,0.24);
+      transition: transform 0.2s;
+    }
+    .btn-main:hover { transform: translateY(-2px); }
+    .btn-ghost {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: #FFFFFF; color: var(--burgundy); text-decoration: none;
+      border: 1.5px solid #D9C4A1; padding: 12px 24px; border-radius: 999px;
+      font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-ghost:hover { border-color: var(--burgundy); background: #FFFBF4; }
+    .trust-strip {
+      display: flex; flex-wrap: wrap; gap: 10px;
+    }
+    .trust-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 13px; color: var(--ink); font-weight: 700;
+      background: rgba(255,255,255,0.82); border: 1px solid var(--line);
+      padding: 6px 13px; border-radius: 999px;
+    }
+    .trust-pill span { color: var(--gold); }
+
+    /* ---------- Live 3D Wax-Seal Envelope Stage ---------- */
+    .env-stage {
+      display: flex; flex-direction: column; align-items: center;
+    }
+    .env-caption-top {
+      font-size: 12.5px; color: var(--muted); margin-bottom: 14px;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .env-scene {
+      position: relative;
+      width: min(390px, 92vw);
+      height: 310px;
+      display: flex; align-items: flex-end; justify-content: center;
+      perspective: 1100px;
+    }
+    .envelope {
+      position: relative;
+      width: 100%; height: 245px;
+      background: var(--env-bg, #5A0E19);
+      border-radius: 14px;
+      box-shadow: 0 24px 54px rgba(42, 22, 16, 0.28);
+      border: 1.5px solid var(--env-accent, #D8B342);
+      cursor: pointer;
+      transition: background 0.4s ease, border-color 0.4s ease;
+    }
+    /* Inner sliding invitation card */
+    .env-card {
+      position: absolute; left: 16px; right: 16px; bottom: 14px;
+      height: 222px;
+      background: linear-gradient(180deg, #FFFDF8 0%, #FAF1E1 100%);
+      border: 1.5px solid #D4AF37;
+      border-radius: 10px;
+      padding: 16px 14px;
+      text-align: center;
+      z-index: 2;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+      transform: translateY(0);
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      overflow: hidden;
+    }
+    .env-card::before {
+      content: ""; position: absolute; inset: 6px;
+      border: 1px solid rgba(182,139,45,0.42); border-radius: 6px; pointer-events: none;
+    }
+    .envelope.open .env-card {
+      transform: translateY(-96px);
+      box-shadow: 0 18px 38px rgba(42,22,16,0.28);
+      z-index: 4;
+    }
+    .env-card-photo {
+      width: 68px; height: 68px; border-radius: 50%; object-fit: cover;
+      border: 2px solid #D4AF37; margin-bottom: 6px;
+    }
+    .env-card .ec-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 11px; letter-spacing: 2.2px; color: #9A7640; text-transform: uppercase; font-weight: 700;
+    }
+    .env-card .ec-names {
+      font-family: 'Noto Serif Myanmar', serif;
+      font-size: 16.5px; color: #5C0E1B; font-weight: 700; line-height: 1.45; margin: 2px 0;
+    }
+    .env-card .ec-date {
+      font-size: 12.5px; color: #785940; font-weight: 700;
+    }
+    .env-card .ec-open-link {
+      margin-top: 7px; font-size: 11.5px; font-weight: 700;
+      color: #FFF8EB; background: #6A1422; text-decoration: none;
+      padding: 4px 12px; border-radius: 999px; position: relative; z-index: 5;
+    }
+
+    /* Envelope Front Pocket */
+    .env-pocket {
+      position: absolute; inset: 0; z-index: 5;
+      border-radius: 13px; overflow: hidden; pointer-events: none;
+    }
+    .env-pocket::before {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(150deg, rgba(255,255,255,0.08) 0%, transparent 45%, rgba(0,0,0,0.18) 100%);
+    }
+    .env-pocket-svg {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+    }
+    /* Guest name badge on front belly */
+    .env-guest-belly {
+      position: absolute; left: 22px; right: 22px; bottom: 18px; z-index: 6;
+      text-align: center; pointer-events: none;
+      background: rgba(0,0,0,0.18);
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 10px; padding: 7px 10px;
+      backdrop-filter: blur(4px);
+    }
+    .env-guest-belly small {
+      display: block; font-size: 10px; letter-spacing: 1.8px;
+      color: var(--env-accent, #DFC07C); text-transform: uppercase;
+    }
+    .env-guest-belly strong {
+      display: block; font-family: 'Noto Serif Myanmar', serif;
+      font-size: 14px; color: var(--env-text, #FFF8EB);
+    }
+
+    /* 3D Animated Top Flap */
+    .env-flap {
+      position: absolute; top: 0; left: 0; right: 0; height: 132px;
+      z-index: 7; transform-origin: top center;
+      transition: transform 0.72s cubic-bezier(0.4, 0, 0.2, 1), z-index 0.1s linear 0.3s;
+      pointer-events: none;
+    }
+    .envelope.open .env-flap {
+      transform: rotateX(176deg);
+      z-index: 1;
+    }
+
+    /* Gold Wax Seal Button */
+    .wax-seal {
+      position: absolute; left: 50%; top: 104px; transform: translate(-50%, -50%);
+      z-index: 9;
+      width: 68px; height: 68px; border-radius: 50%;
+      background: radial-gradient(circle at 32% 28%, #F6DF98 0%, #D1A538 52%, #9A721A 100%);
+      border: 2.5px solid #FFF2C2;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.38), inset 0 2px 6px rgba(255,255,255,0.55);
+      color: #4A0B14; font-family: 'Cormorant Garamond', serif;
+      font-size: 18px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer;
+      animation: sealGlow 2.4s infinite;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+    @keyframes sealGlow {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50% { transform: translate(-50%, -50%) scale(1.06); }
+    }
+    .envelope.open .wax-seal {
+      opacity: 0; transform: translate(-50%, -50%) scale(0.6); pointer-events: none;
+    }
+
+    .env-controls {
+      margin-top: 16px; display: flex; flex-direction: column; align-items: center; gap: 10px;
+    }
+    .env-hint {
+      font-size: 13px; color: var(--burgundy); font-weight: 700;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .env-reset-btn {
+      background: none; border: 1px solid #CBB692; color: var(--muted);
+      padding: 4px 12px; border-radius: 999px; font-family: inherit;
+      font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .env-reset-btn:hover { border-color: var(--burgundy); color: var(--burgundy); }
+    .env-palette {
+      display: flex; align-items: center; gap: 7px; flex-wrap: wrap; justify-content: center;
+    }
+    .env-pill {
+      width: 22px; height: 22px; border-radius: 50%; border: 2px solid #fff;
+      cursor: pointer; transition: transform 0.2s;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+    }
+    .env-pill.active, .env-pill:hover { transform: scale(1.22); outline: 2px solid var(--gold); outline-offset: 2px; }
+
+    /* ---------- Shared Section Layout ---------- */
+    .sec {
+      max-width: 1140px; margin: 0 auto; padding: 64px 20px;
+    }
+    .sec-alt {
+      background: var(--paper-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .sec-head {
+      text-align: center; max-width: 680px; margin: 0 auto 30px;
+    }
+    .sec-kicker {
+      font-family: 'Cormorant Garamond', serif; font-size: 12.5px; letter-spacing: 3px;
+      text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 6px;
+    }
+    .sec-title {
+      font-family: 'Noto Serif Myanmar', serif;
+      font-size: clamp(22px, 3.6vw, 31px); color: var(--burgundy); line-height: 1.45; margin-bottom: 8px;
+    }
+    .sec-desc { font-size: 15px; color: var(--muted); }
+
+    /* ---------- Live Guest Name Bar & Filter ---------- */
+    .tester-box {
+      max-width: 640px; margin: 0 auto 22px;
+      background: #FFFFFF; border: 1.5px solid #DECAA8; border-radius: 16px;
+      padding: 14px 16px; box-shadow: 0 8px 24px rgba(106,20,34,0.06);
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    }
+    .tester-box label {
+      font-size: 13.5px; font-weight: 700; color: var(--burgundy); white-space: nowrap;
+    }
+    .tester-box input {
+      flex: 1; min-width: 200px; padding: 9px 14px;
+      border-radius: 10px; border: 1px solid #D9C7AA; background: #FCF9F4;
+      font-family: inherit; font-size: 14.5px; color: var(--ink); outline: none;
+    }
+    .tester-box input:focus { border-color: var(--burgundy); background: #fff; }
+    .tester-note {
+      width: 100%; font-size: 12.5px; color: var(--muted);
+    }
+
+    .filter-row {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 26px;
+    }
+    .fbtn {
+      border: 1px solid #D8C4A3; background: #fff; color: var(--muted);
+      padding: 8px 18px; border-radius: 999px; font-family: inherit;
+      font-size: 13.5px; font-weight: 700; cursor: pointer; transition: all 0.2s;
+    }
+    .fbtn.active, .fbtn:hover {
+      background: var(--burgundy); color: #FFF8EB; border-color: var(--burgundy);
+    }
+
+    /* ---------- 8 Design Cards Grid ---------- */
+    .designs-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: 20px;
+    }
+    .design-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: 0 8px 24px rgba(42,30,23,0.06);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .design-card:hover {
+      transform: translateY(-4px); border-color: var(--gold);
+      box-shadow: 0 16px 34px rgba(106,20,34,0.12);
+    }
+    .design-thumb {
+      position: relative; display: block; aspect-ratio: 1200 / 630; overflow: hidden; background: #221410;
+    }
+    .design-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
+    .design-card:hover .design-thumb img { transform: scale(1.04); }
+    .d-badge {
+      position: absolute; top: 10px; left: 10px;
+      font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+      padding: 3px 9px; border-radius: 999px;
+    }
+    .b-top { background: #6A1422; color: #F7E19C; }
+    .b-new { background: #16284C; color: #EFE0B8; }
+    .b-lux { background: #0B3B2E; color: #F7E19C; }
+    .b-pop { background: #4E6E54; color: #FFFFFF; }
+    .b-std { background: #9A7640; color: #FFFFFF; }
+    .d-cat {
+      position: absolute; bottom: 8px; right: 8px;
+      background: rgba(24,14,12,0.75); color: #FFF8EB;
+      font-size: 11px; padding: 2px 9px; border-radius: 999px;
+    }
+    .design-body { padding: 15px; display: flex; flex-direction: column; flex: 1; }
+    .design-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 6px; }
+    .design-body h3 { font-family: 'Noto Serif Myanmar', serif; font-size: 16.5px; color: var(--ink); line-height: 1.4; }
+    .design-en { font-family: 'Cormorant Garamond', serif; font-size: 12.5px; color: var(--gold); font-weight: 700; letter-spacing: 0.6px; }
+    .swatch-group { display: flex; gap: 4px; padding-top: 3px; flex-shrink: 0; }
+    .swatch-dot { width: 14px; height: 14px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.18); }
+    .design-desc { font-size: 13px; color: var(--muted); margin-bottom: 14px; flex: 1; line-height: 1.65; }
+    .design-btns { display: flex; gap: 8px; }
+    .btn-try {
+      flex: 1; text-align: center; text-decoration: none;
+      background: #F6EFE2; color: var(--burgundy); border: 1px solid #DFC9A4;
+      padding: 8px 10px; border-radius: 10px; font-size: 13px; font-weight: 700;
+      transition: all 0.2s;
+    }
+    .btn-try:hover { background: var(--burgundy); color: #FFF8EB; border-color: var(--burgundy); }
+    .btn-order-sm {
+      background: var(--burgundy); color: #FFF8EB; border: none;
+      padding: 8px 13px; border-radius: 10px; font-family: inherit;
+      font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .btn-order-sm:hover { opacity: 0.9; }
+
+    /* ---------- Upcoming Events Strip ---------- */
+    .soon-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;
+    }
+    .soon-card {
+      background: #FFFFFF; border: 1px dashed #D5C09D; border-radius: 14px;
+      padding: 18px 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .soon-card strong { display: block; font-family: 'Noto Serif Myanmar', serif; font-size: 15.5px; color: var(--ink); }
+    .soon-card small { font-family: 'Cormorant Garamond', serif; font-size: 13px; color: var(--muted); letter-spacing: 0.6px; }
+    .soon-pill {
+      font-size: 10px; letter-spacing: 1.5px; font-weight: 700;
+      background: #F4EAD8; color: var(--gold); padding: 4px 10px; border-radius: 999px;
+    }
+
+    /* ---------- 6 Features Grid ---------- */
+    .feat-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px;
+    }
+    .feat-card {
+      background: #FFFFFF; border: 1px solid var(--line); border-radius: 16px;
+      padding: 22px 20px; box-shadow: 0 6px 18px rgba(42,30,23,0.04);
+    }
+    .feat-ico {
+      width: 42px; height: 42px; border-radius: 12px;
+      background: #FAF2E3; border: 1px solid #E5D0AA;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 19px; color: var(--burgundy); margin-bottom: 12px;
+    }
+    .feat-card h3 { font-family: 'Noto Serif Myanmar', serif; font-size: 17px; color: var(--burgundy); margin-bottom: 4px; }
+    .feat-card p { font-size: 14px; color: var(--muted); }
+
+    /* ---------- 3-Step How It Works ---------- */
+    .steps-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;
+    }
+    .step-card {
+      background: #FFFFFF; border: 1px solid var(--line); border-radius: 16px;
+      padding: 26px 22px; text-align: center;
+    }
+    .step-num {
+      width: 46px; height: 46px; border-radius: 50%; margin: 0 auto 14px;
+      background: var(--burgundy); color: #F7E19C;
+      font-family: 'Noto Serif Myanmar', serif; font-size: 20px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .step-card h3 { font-family: 'Noto Serif Myanmar', serif; font-size: 18px; color: var(--ink); margin-bottom: 6px; }
+    .step-card p { font-size: 14px; color: var(--muted); }
+
+    /* ---------- 3 Pricing Packages ---------- */
+    .pkg-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; align-items: stretch;
+    }
+    .pkg-card {
+      background: #FFFFFF; border: 1.5px solid var(--line); border-radius: 20px;
+      padding: 28px 24px; display: flex; flex-direction: column; position: relative;
+    }
+    .pkg-card.featured {
+      border-color: var(--gold); background: linear-gradient(180deg, #FFFDF9 0%, #FBF3E4 100%);
+      box-shadow: 0 18px 42px rgba(106,20,34,0.12);
+    }
+    .pkg-ribbon {
+      position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+      background: linear-gradient(135deg, #6A1422, #A87E26); color: #FFF9EC;
+      font-size: 11px; letter-spacing: 1.8px; font-weight: 700;
+      padding: 4px 14px; border-radius: 999px; white-space: nowrap;
+    }
+    .pkg-title { font-family: 'Noto Serif Myanmar', serif; font-size: 21px; color: var(--burgundy); }
+    .pkg-en { font-family: 'Cormorant Garamond', serif; font-size: 14px; color: var(--gold); font-weight: 700; letter-spacing: 1px; }
+    .pkg-price {
+      font-family: 'Noto Serif Myanmar', serif; font-size: 26px; font-weight: 700; color: var(--ink);
+      margin: 14px 0 16px; padding-bottom: 14px; border-bottom: 1px dashed var(--line);
+    }
+    .pkg-list { list-style: none; display: flex; flex-direction: column; gap: 9px; margin-bottom: 22px; flex: 1; }
+    .pkg-list li { font-size: 14px; color: var(--ink); padding-left: 22px; position: relative; }
+    .pkg-list li::before { content: "✦"; position: absolute; left: 0; color: var(--gold); }
+
+    /* ---------- FAQ Accordion ---------- */
+    .faq-list { max-width: 780px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+    .faq-item {
+      background: #FFFFFF; border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+    }
+    .faq-q {
+      width: 100%; background: none; border: none; text-align: left;
+      padding: 16px 20px; font-family: 'Noto Serif Myanmar', serif;
+      font-size: 15.5px; font-weight: 700; color: var(--ink);
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer;
+    }
+    .faq-q span { color: var(--gold); font-size: 20px; transition: transform 0.25s; }
+    .faq-item.open .faq-q span { transform: rotate(45deg); }
+    .faq-a {
+      display: none; padding: 0 20px 16px; font-size: 14.5px; color: var(--muted);
+      border-top: 1px dashed #EEE3D0; padding-top: 12px;
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* ---------- Contact Banner ---------- */
+    .contact-box {
+      max-width: 960px; margin: 0 auto;
+      background: linear-gradient(135deg, #4D0C17 0%, #2B060D 100%);
+      color: #FFF7E8; border: 2px solid #D4AF37; border-radius: 24px;
+      padding: 44px 24px; text-align: center;
+      box-shadow: 0 22px 54px rgba(42,10,16,0.28);
+    }
+    .contact-box h2 { font-family: 'Noto Serif Myanmar', serif; font-size: clamp(22px, 3.8vw, 32px); margin-bottom: 10px; color: #FFF8EB; }
+    .contact-box p { color: #E4D0B0; max-width: 560px; margin: 0 auto 24px; font-size: 15px; }
+    .contact-grid {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 18px;
+    }
+    .c-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 11px 22px; border-radius: 999px; text-decoration: none;
+      font-weight: 700; font-size: 14.5px; transition: transform 0.2s;
+    }
+    .c-btn:hover { transform: translateY(-2px); }
+    .c-viber { background: #7360F2; color: #fff; }
+    .c-msg { background: #0084FF; color: #fff; }
+    .c-tg { background: #229ED9; color: #fff; }
+    .c-tt { background: #F3D98B; color: #24060B; }
+
+    footer {
+      text-align: center; padding: 30px 20px 44px;
+      color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--line);
+    }
+
+    /* ---------- Order Modal ---------- */
+    .modal-bg {
+      position: fixed; inset: 0; z-index: 1200; background: rgba(18,10,12,0.72);
+      display: none; align-items: center; justify-content: center; padding: 18px;
+    }
+    .modal-bg.show { display: flex; }
+    .order-modal {
+      width: min(440px, 94vw); background: #FFFDF8; border: 2px solid var(--gold);
+      border-radius: 20px; padding: 26px 22px; position: relative;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+    }
+    .order-modal h3 { font-family: 'Noto Serif Myanmar', serif; font-size: 19px; color: var(--burgundy); margin-bottom: 6px; }
+    .modal-x {
+      position: absolute; top: 12px; right: 16px; background: none; border: none;
+      font-size: 26px; color: var(--muted); cursor: pointer;
+    }
+    .order-preview-msg {
+      background: #F7EFE0; border: 1px dashed #CBB286; border-radius: 12px;
+      padding: 12px; font-size: 13.5px; color: var(--ink); margin: 12px 0 16px;
+      white-space: pre-line;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 34px; }
+      .hero-sub { margin-left: auto; margin-right: auto; }
+      .hero-actions, .trust-strip { justify-content: center; }
+      .nav-links a:not(.nav-cta) { display: none; }
+    }
+  
+    /* ---------- Live Photo Wall & 7-Day Keepsake Video Showcase ---------- */
+    .lab-box {
+      background: linear-gradient(135deg, #4C0C17 0%, #24050B 100%);
+      color: #FFF8EB; border: 2px solid #D4AF37; border-radius: 22px;
+      padding: 36px 26px; box-shadow: 0 20px 50px rgba(42,10,16,0.22);
+    }
+    .lab-grid {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center;
+    }
+    .lab-box h2 { font-family: 'Noto Serif Myanmar', serif; font-size: clamp(21px, 3.6vw, 29px); color: #FFF8EB; margin-bottom: 10px; line-height: 1.45; }
+    .lab-box p { color: #E7D4B5; font-size: 14.5px; margin-bottom: 16px; }
+    .lab-timeline { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 22px; }
+    .lab-timeline li {
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(223,192,124,0.32);
+      border-radius: 12px; padding: 10px 14px; font-size: 13.5px; color: #FDF5E4;
+    }
+    .lab-timeline strong { color: #F5DC8E; display: block; margin-bottom: 2px; }
+    .lab-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn-lab-gold {
+      background: linear-gradient(135deg, #D4AA3B, #F3D98B); color: #24050B;
+      text-decoration: none; padding: 11px 20px; border-radius: 999px;
+      font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; gap: 7px;
+    }
+    .btn-lab-outline {
+      background: rgba(255,255,255,0.1); color: #FFF8EB; border: 1.5px solid rgba(223,192,124,0.65);
+      text-decoration: none; padding: 10px 18px; border-radius: 999px;
+      font-weight: 700; font-size: 13.5px; display: inline-flex; align-items: center; gap: 7px;
+    }
+    .lab-visual {
+      background: rgba(255,255,255,0.06); border: 1.5px solid rgba(223,192,124,0.45);
+      border-radius: 18px; padding: 16px; text-align: center;
+    }
+    .lab-visual img {
+      width: 100%; border-radius: 12px; border: 1.5px solid rgba(223,192,124,0.65); margin-bottom: 10px;
+    }
+    .quality-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px;
+    }
+    .q-card {
+      background: #FFFFFF; border: 1px solid var(--line); border-left: 4px solid var(--gold);
+      border-radius: 14px; padding: 18px 18px;
+    }
+    .q-card strong { display: block; font-family: 'Noto Serif Myanmar', serif; font-size: 16px; color: var(--burgundy); margin-bottom: 4px; }
+    .q-card p { font-size: 13.5px; color: var(--muted); }
+    @media (max-width: 820px) { .lab-grid { grid-template-columns: 1fr; } }
+
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAVIGATION -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#" class="brand">
+        <div class="brand-seal">✦</div>
+        <div class="brand-text">
+          <strong id="brandTitle">ရွှေနေ့သစ် ဖိတ်စာစတူဒီယို</strong>
+          <span id="brandSub">Digital Invitation Studio</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#designs">ဒီဇိုင်းများ</a>
+        <a href="memories.html">Live Photo Wall</a>
+        <a href="#features">ပါဝင်ချက်များ</a>
+        <a href="#packages">ဈေးနှုန်း</a>
+        <a href="#faq">မေးလေ့ရှိတာတွေ</a>
+        <a href="#contact" class="nav-cta">မှာမယ်</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION WITH LIVE CLICKABLE 3D WAX-SEAL ENVELOPE -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-kicker">DIGITAL INVITATION STUDIO · MYANMAR KANOTE ARTISTRY</div>
+        <h1>စာအိတ်လေးနဲ့ ကိုယ်တိုင်<br>ဖိတ်ခေါ်သလို</h1>
+        <p class="hero-sub">
+          တံဆိပ်ကို နှိပ်လိုက်တာနဲ့ စာအိတ်ပွင့်ပြီး ဖိတ်စာ ထွက်လာမယ်။ ဧည့်သည်တိုင်းဆီ သူ့နာမည်နဲ့ Link တစ်ခုတည်း ပို့ပေးရုံပါပဲ။
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-main">✦ ဖိတ်စာ မှာမယ်</a>
+          <a href="#designs" class="btn-ghost">ဒီဇိုင်း ၈ မျိုး ကြည့်မယ် →</a>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-pill"><span>✦</span> ဧည့်သည်နာမည် စာအိတ်ပေါ်</div>
+          <div class="trust-pill"><span>✦</span> မြေပုံ · ပြက္ခဒိန်</div>
+          <div class="trust-pill"><span>✦</span> ဖုန်းဟောင်းမှာလည်း မြန်</div>
+        </div>
+      </div>
+
+      <!-- LIVE INTERACTIVE ENVELOPE -->
+      <div class="env-stage">
+        <div class="env-caption-top">✦ ဧည့်သည်တွေ Link ကို ဖွင့်ရင် ဒီလို မြင်ရမယ်</div>
+        <div class="env-scene">
+          <div class="envelope" id="heroEnvelope" onclick="toggleHeroEnvelope()">
+            <!-- Sliding Inner Invitation Card -->
+            <div class="env-card">
+              <img src="assets/media/05_myanmar_lakeside.jpg" alt="Couple" class="env-card-photo">
+              <div class="ec-en">WEDDING INVITATION</div>
+              <div class="ec-names">မောင်အေးချမ်းမင်း &amp; မအိသန္တာကို</div>
+              <div class="ec-date">၅ · ၁၂ · ၂၀၂၆ (စနေနေ့)</div>
+              <a href="theme-01-royal-gold.html" id="heroCardOpenLink" class="ec-open-link theme-live-link" data-base="theme-01-royal-gold.html" onclick="event.stopPropagation()">ဖိတ်စာအပြည့်အစုံ ဖွင့်ရန် →</a>
+            </div>
+
+            <!-- Front Envelope Pocket SVG -->
+            <div class="env-pocket">
+              <svg class="env-pocket-svg" viewBox="0 0 390 245" preserveAspectRatio="none">
+                <polygon points="0,0 195,128 0,245" fill="rgba(0,0,0,0.14)"/>
+                <polygon points="390,0 195,128 390,245" fill="rgba(0,0,0,0.2)"/>
+                <polygon points="0,245 195,112 390,245" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+              </svg>
+            </div>
+
+            <!-- Personalized Guest Name on Envelope Belly -->
+            <div class="env-guest-belly">
+              <small>TO OUR HONORED GUEST</small>
+              <strong id="heroEnvelopeGuest">ကိုဇော် နှင့် မိသားစု ထံသို့</strong>
+            </div>
+
+            <!-- Animated 3D Top Flap -->
+            <div class="env-flap">
+              <svg viewBox="0 0 390 132" width="100%" height="100%" preserveAspectRatio="none">
+                <polygon id="envFlapPoly" points="0,0 390,0 195,126" fill="#470A13" stroke="#D8B342" stroke-width="1.8"/>
+              </svg>
+            </div>
+
+            <!-- Clickable Wax Seal -->
+            <button type="button" class="wax-seal" aria-label="Open Wax Seal">A&amp;E</button>
+          </div>
+        </div>
+
+        <div class="env-controls">
+          <div class="env-hint">
+            <span id="envHintText">↑ တံဆိပ်ကို နှိပ်ကြည့်ပါ</span>
+            <button type="button" class="env-reset-btn" id="envToggleBtn" onclick="toggleHeroEnvelope()">စာအိတ် ဖွင့်ရန်</button>
+          </div>
+          <div class="env-palette" title="စာအိတ်အရောင် ပြောင်းကြည့်ရန်">
+            <button type="button" class="env-pill active" onclick="setHeroEnvelopeTheme(0, this)" title="ရွှေမြန်မာ ဂန္ထဝင်" style="background:#5A0E19; border-color:#D8B342"></button><button type="button" class="env-pill " onclick="setHeroEnvelopeTheme(1, this)" title="သဘာဝ စိမ်းနုရောင်" style="background:#48644D; border-color:#DFC07C"></button><button type="button" class="env-pill " onclick="setHeroEnvelopeTheme(2, this)" title="နှင်းဆီဖျော့ ရိုမန်းတစ်" style="background:#9E5160; border-color:#F1D4AA"></button><button type="button" class="env-pill " onclick="setHeroEnvelopeTheme(3, this)" title="ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်" style="background:#EFE5D4; border-color:#9A7640"></button><button type="button" class="env-pill " onclick="setHeroEnvelopeTheme(4, this)" title="မြစိမ်းနှင့် ရွှေရောင်" style="background:#0A382B; border-color:#E5C158"></button><button type="button" class="env-pill " onclick="setHeroEnvelopeTheme(5, this)" title="နက်ပြာရောင် ခေတ်မီဟန်" style="background:#112244; border-color:#DFC07C"></button><button type="button" class="env-pill " onclick="setHeroEnvelopeTheme(6, this)" title="အုတ်ကြွပ်ရောင် နွေးထွေးဟန်" style="background:#8E3A24; border-color:#E8B768"></button><button type="button" class="env-pill " onclick="setHeroEnvelopeTheme(7, this)" title="ခရမ်းနုရောင် စိတ်ကူးယဉ်" style="background:#795A9D; border-color:#EFE2FF"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEDDING 8 DESIGNS GALLERY + LIVE GUEST NAME TESTER -->
+  <section class="sec" id="designs">
+    <div class="sec-head">
+      <div class="sec-kicker">WEDDING · 8 MYANMAR KANOTE DESIGNS</div>
+      <h2 class="sec-title">မင်္ဂလာဆောင် ဒီဇိုင်းနမူနာ (၈) မျိုး</h2>
+      <p class="sec-desc">ဒီဇိုင်းတစ်ခုကို နှိပ်ပြီး စာအိတ်ဖွင့်ကြည့်ပါ။ အောက်ကအကွက်မှာ ကိုယ့်နာမည် ထည့်စမ်းကြည့်လို့လည်း ရပါတယ်။</p>
+    </div>
+
+    <!-- Live Guest Name Input -->
+    <div class="tester-box">
+      <label for="guestNameInput">✦ ဧည့်သည်နာမည် စမ်းထည့်ရန်:</label>
+      <input type="text" id="guestNameInput" value="ကိုဇော် နှင့် မိသားစု" placeholder="ဥပမာ - ဦးမင်းသူ နှင့် မိသားစု">
+      <div class="tester-note">ဒီနေရာမှာ နာမည်ရိုက်ထည့်လိုက်တာနဲ့ အပေါ်ကစာအိတ်မှာရော၊ အောက်က ဒီဇိုင်း (၈) မျိုးလုံး ဖွင့်ကြည့်တဲ့အခါမှာပါ သင့်နာမည် တန်းပေါ်လာပါမယ်။</div>
+    </div>
+
+    <!-- Category Filter -->
+    <div class="filter-row">
+      <button class="fbtn active" onclick="filterDesigns('all', this)">အားလုံး (၈ မျိုး)</button>
+      <button class="fbtn" onclick="filterDesigns('traditional', this)">မြန်မာ့ရိုးရာ ခမ်းနားဟန်</button>
+      <button class="fbtn" onclick="filterDesigns('modern', this)">နူးညံ့ ခေတ်မီဟန်</button>
+      <button class="fbtn" onclick="filterDesigns('luxury', this)">ညနေခင်း Luxury ဟန်</button>
+    </div>
+
+    <!-- 8 Cards -->
+    <div class="designs-grid" id="designsGrid">
+      
+        <article class="design-card" data-cat="traditional">
+          <a href="theme-01-royal-gold.html" class="design-thumb theme-live-link" data-base="theme-01-royal-gold.html">
+            <img src="assets/og/og-theme-01.jpg" alt="ရွှေမြန်မာ ဂန္ထဝင်" loading="lazy">
+            <span class="d-badge b-top">TOP</span>
+            <span class="d-cat">မြန်မာ့ရိုးရာ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ရွှေမြန်မာ ဂန္ထဝင်</h3>
+                <div class="design-en">01 · Royal Burmese Gold</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#5B0E18"></span><span class="swatch-dot" style="background:#D4AF37"></span><span class="swatch-dot" style="background:#FDF8EE"></span></div>
+            </div>
+            <p class="design-desc">ကုန်းဘောင်ခေတ် ပြာသာဒ်ကနုတ်မုခ်ဦးနှင့် ရွှေတံခါးနှစ်ချပ်ဖွင့် ဂန္ထဝင်ဟန်</p>
+            <div class="design-btns">
+              <a href="theme-01-royal-gold.html" class="btn-try theme-live-link" data-base="theme-01-royal-gold.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('01 - ရွှေမြန်မာ ဂန္ထဝင်')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+    
+        <article class="design-card" data-cat="modern">
+          <a href="theme-02-sage-botanical.html" class="design-thumb theme-live-link" data-base="theme-02-sage-botanical.html">
+            <img src="assets/og/og-theme-02.jpg" alt="သဘာဝ စိမ်းနုရောင်" loading="lazy">
+            <span class="d-badge b-pop">POPULAR</span>
+            <span class="d-cat">နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>သဘာဝ စိမ်းနုရောင်</h3>
+                <div class="design-en">02 · Sage Green & Botanical</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#5F7A61"></span><span class="swatch-dot" style="background:#F9FBF8"></span><span class="swatch-dot" style="background:#C5A467"></span></div>
+            </div>
+            <p class="design-desc">ယူကလစ်ရွက်နွယ် ပန်းကနုတ်များနှင့် အေးချမ်းလန်းဆန်းသော သဘာဝဟန်</p>
+            <div class="design-btns">
+              <a href="theme-02-sage-botanical.html" class="btn-try theme-live-link" data-base="theme-02-sage-botanical.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('02 - သဘာဝ စိမ်းနုရောင်')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+    
+        <article class="design-card" data-cat="modern">
+          <a href="theme-03-dusty-rose.html" class="design-thumb theme-live-link" data-base="theme-03-dusty-rose.html">
+            <img src="assets/og/og-theme-03.jpg" alt="နှင်းဆီဖျော့ ရိုမန်းတစ်" loading="lazy">
+            <span class="d-badge b-top">TOP</span>
+            <span class="d-cat">နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>နှင်းဆီဖျော့ ရိုမန်းတစ်</h3>
+                <div class="design-en">03 · Dusty Rose & Blush</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#FDF2F4"></span><span class="swatch-dot" style="background:#B76E79"></span><span class="swatch-dot" style="background:#D4A373"></span></div>
+            </div>
+            <p class="design-desc">နှင်းဆီပန်းခက် ကနုတ်ဇာပန်းများနှင့် နူးညံ့ချိုမြိန်သော ရိုမန်းတစ်ဟန်</p>
+            <div class="design-btns">
+              <a href="theme-03-dusty-rose.html" class="btn-try theme-live-link" data-base="theme-03-dusty-rose.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('03 - နှင်းဆီဖျော့ ရိုမန်းတစ်')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+    
+        <article class="design-card" data-cat="modern">
+          <a href="theme-04-classic-ivory.html" class="design-thumb theme-live-link" data-base="theme-04-classic-ivory.html">
+            <img src="assets/og/og-theme-04.jpg" alt="ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်" loading="lazy">
+            <span class="d-badge b-std">CLASSIC</span>
+            <span class="d-cat">နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်</h3>
+                <div class="design-en">04 · Classic Ivory & Champagne</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#FAF6F0"></span><span class="swatch-dot" style="background:#E6D5B8"></span><span class="swatch-dot" style="background:#9E7B47"></span></div>
+            </div>
+            <p class="design-desc">မျဉ်းနုကနုတ် အနားသတ်နှင့် A & E Monogram တံဆိပ် Luxury ဟန်</p>
+            <div class="design-btns">
+              <a href="theme-04-classic-ivory.html" class="btn-try theme-live-link" data-base="theme-04-classic-ivory.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('04 - ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+    
+        <article class="design-card" data-cat="luxury">
+          <a href="theme-05-emerald-luxury.html" class="design-thumb theme-live-link" data-base="theme-05-emerald-luxury.html">
+            <img src="assets/og/og-theme-05.jpg" alt="မြစိမ်းနှင့် ရွှေရောင်" loading="lazy">
+            <span class="d-badge b-lux">LUXURY</span>
+            <span class="d-cat">ညနေခင်း Luxury</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>မြစိမ်းနှင့် ရွှေရောင်</h3>
+                <div class="design-en">05 · Emerald & Gold Luxury</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#083025"></span><span class="swatch-dot" style="background:#E5C158"></span><span class="swatch-dot" style="background:#F8F2E2"></span></div>
+            </div>
+            <p class="design-desc">မြစိမ်းရင့်နောက်ခံပေါ်မှ ရွှေဇဝါယွန်းထည်ကနုတ် တော်ဝင်ခမ်းနားဟန်</p>
+            <div class="design-btns">
+              <a href="theme-05-emerald-luxury.html" class="btn-try theme-live-link" data-base="theme-05-emerald-luxury.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('05 - မြစိမ်းနှင့် ရွှေရောင်')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+    
+        <article class="design-card" data-cat="luxury">
+          <a href="theme-06-navy-celestial.html" class="design-thumb theme-live-link" data-base="theme-06-navy-celestial.html">
+            <img src="assets/og/og-theme-06.jpg" alt="နက်ပြာရောင် ခေတ်မီဟန်" loading="lazy">
+            <span class="d-badge b-new">NEW</span>
+            <span class="d-cat">ညနေခင်း Luxury</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>နက်ပြာရောင် ခေတ်မီဟန်</h3>
+                <div class="design-en">06 · Navy Blue & Silver Gold</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#0E1B36"></span><span class="swatch-dot" style="background:#DFC07C"></span><span class="swatch-dot" style="background:#DCE4F2"></span></div>
+            </div>
+            <p class="design-desc">ကြယ်တာရာ ငွေရွှေကနုတ်နှင့် ခံ့ညားတည်ငြိမ်သော ညနေခင်း ဧည့်ခံပွဲဟန်</p>
+            <div class="design-btns">
+              <a href="theme-06-navy-celestial.html" class="btn-try theme-live-link" data-base="theme-06-navy-celestial.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('06 - နက်ပြာရောင် ခေတ်မီဟန်')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+    
+        <article class="design-card" data-cat="traditional">
+          <a href="theme-07-terracotta-bagan.html" class="design-thumb theme-live-link" data-base="theme-07-terracotta-bagan.html">
+            <img src="assets/og/og-theme-07.jpg" alt="အုတ်ကြွပ်ရောင် နွေးထွေးဟန်" loading="lazy">
+            <span class="d-badge b-top">HERITAGE</span>
+            <span class="d-cat">မြန်မာ့ရိုးရာ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>အုတ်ကြွပ်ရောင် နွေးထွေးဟန်</h3>
+                <div class="design-en">07 · Terracotta & Bagan Rust</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#A84A32"></span><span class="swatch-dot" style="background:#C88A3B"></span><span class="swatch-dot" style="background:#F7EDE2"></span></div>
+            </div>
+            <p class="design-desc">ပုဂံမြေ ရှေးဟောင်းမုခ်ဦးကနုတ်နှင့် အချိတ်လှိုင်းအလှ နွေးထွေးဟန်</p>
+            <div class="design-btns">
+              <a href="theme-07-terracotta-bagan.html" class="btn-try theme-live-link" data-base="theme-07-terracotta-bagan.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('07 - အုတ်ကြွပ်ရောင် နွေးထွေးဟန်')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+    
+        <article class="design-card" data-cat="modern">
+          <a href="theme-08-pastel-lavender.html" class="design-thumb theme-live-link" data-base="theme-08-pastel-lavender.html">
+            <img src="assets/og/og-theme-08.jpg" alt="ခရမ်းနုရောင် စိတ်ကူးယဉ်" loading="lazy">
+            <span class="d-badge b-new">NEW</span>
+            <span class="d-cat">နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ခရမ်းနုရောင် စိတ်ကူးယဉ်</h3>
+                <div class="design-en">08 · Pastel Lavender & Lilac</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#F6F2FA"></span><span class="swatch-dot" style="background:#9B7EBD"></span><span class="swatch-dot" style="background:#DCE8F5"></span></div>
+            </div>
+            <p class="design-desc">တိမ်ပန်းကနုတ် ကြာပွင့်လွှာများနှင့် စိတ်ကူးယဉ်ဆန်သော မနက်ခင်းပွဲဟန်</p>
+            <div class="design-btns">
+              <a href="theme-08-pastel-lavender.html" class="btn-try theme-live-link" data-base="theme-08-pastel-lavender.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('08 - ခရမ်းနုရောင် စိတ်ကူးယဉ်')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+    
+    </div>
+  </section>
+
+  
+  <!-- SIGNATURE FEATURE: LIVE PHOTO WALL & 7-DAY KEEPSAKE VIDEO (READY TO TEST!) -->
+  <section class="sec" id="live-memories" style="padding-top:16px;">
+    <div class="lab-box">
+      <div class="lab-grid">
+        <div>
+          <div class="sec-kicker" style="color:#F3D98B; margin-bottom:6px;">SIGNATURE FEATURE · TEST IT LIVE</div>
+          <h2>ပွဲနေ့ Live Photo Wall နှင့်<br>၇ ရက်အကြာ Keepsake Video</h2>
+          <p>သာမန်ဖိတ်စာဝန်ဆောင်မှုများထက် တစ်ဆင့်မြင့်သော နိုင်ငံတကာအဆင့် အမှတ်တရစနစ်ကို ဝန်ဆောင်မှုမစမီ ယခုပင် တိုက်ရိုက်နှိပ်၍ စမ်းသပ်ကြည့်နိုင်ပါသည်။</p>
+          <ul class="lab-timeline">
+            <li>
+              <strong>၁။ ပွဲနေ့ခန်းမ (Table QR Scan &amp; Upload)</strong>
+              ဧည့်သည်များက စားပွဲတင် QR ကို Scan ဖတ်၍ မင်္ဂလာမောင်နှံနှင့် ရိုက်ထားသောပုံများကို Data မကုန်အောင် Auto-Compress ဖြင့် ချက်ချင်းတင်နိုင်သည်။
+            </li>
+            <li>
+              <strong>၂။ ပွဲနေ့ညချင်း (Instant Night-Of Slideshow)</strong>
+              ပွဲပြီး၍ ညဘက်အိမ်ပြန်ရောက်သည်နှင့် ဧည့်သည်တင်ထားသမျှပုံနှင့် ဆုတောင်းစာများကို တေးဂီတနှင့်အတူ ချက်ချင်းပြန်ကြည့်နိုင်သည်။
+            </li>
+            <li>
+              <strong>၃။ ပွဲပြီး ၇ ရက်အကြာ (Forever Keepsake Video)</strong>
+              ဖိတ်စာအဖွင့် + Pre-wedding + ပွဲနေ့ဧည့်သည်ပုံနှင့် ဆုမွန်ကောင်းများအားလုံးကို ပေါင်းစည်း၍ တစ်သက်တာသိမ်းနိုင်မည့် Video အဖြစ် ထုတ်ပေးသည်။
+            </li>
+          </ul>
+          <div class="lab-btns">
+            <a href="memories.html" class="btn-lab-gold">📸 Live Photo Wall &amp; Video ထုတ်စမ်းမယ် →</a>
+            <a href="table-qr-card.html" class="btn-lab-outline">🖨️ ခန်းမ QR ကတ် Print စမ်းမယ်</a>
+            <a href="guest-link-maker.html" class="btn-lab-outline">🔗 ဧည့်သည် Link ထုတ်စမ်းမယ်</a>
+          </div>
+        </div>
+        <div class="lab-visual">
+          <img src="assets/og/og-theme-01.jpg" alt="Live Photo Wall Preview">
+          <div style="font-size:13px; color:#F5DC8E; font-weight:700;">✦ စမ်းသပ်ရန် Event PIN: 1205</div>
+          <div style="font-size:12px; color:#DEC9A8; margin-top:4px;">Server မလိုသေးဘဲ Local Demo ဖြင့် ချက်ချင်းစမ်းနိုင်သလို Google Drive / Sheets နှင့်လည်း ချိတ်ဆက်အသုံးပြုနိုင်ပါသည်။</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERNATIONAL QUALITY GUARANTEE (6 PILLARS) -->
+  <section class="sec-alt" id="quality">
+    <div class="sec">
+      <div class="sec-head">
+        <div class="sec-kicker">INTERNATIONAL QUALITY STANDARD</div>
+        <h2 class="sec-title">ကျွန်ုပ်တို့၏ အရည်အသွေး အာမခံချက် (၆) ချက်</h2>
+        <p class="sec-desc">နိုင်ငံတကာ ထိပ်တန်း Digital Stationery Studio များ၏ စံနှုန်းအတိုင်း ဝန်ဆောင်မှုအရည်အသွေးကို အာမခံပေးပါသည်။</p>
+      </div>
+      <div class="quality-grid">
+        <div class="q-card">
+          <strong>၁။ 100% Ad-Free &amp; 3-Second Speed</strong>
+          <p>ကြော်ငြာလုံးဝမပါ၊ ဘာ App မှ ဒေါင်းစရာမလိုဘဲ မြန်မာ Mobile Data လိုင်းနှေးချိန်မှာတောင် စက္ကန့်ပိုင်းအတွင်း ချောမွေ့စွာ ပွင့်ပါသည်။</p>
+        </div>
+        <div class="q-card">
+          <strong>၂။ Matching Visual Suite &amp; Kanote Art</strong>
+          <p>ဖိတ်စာအိတ်၊ ဖယောင်းတံဆိပ်၊ Link Preview မှသည် ခန်းမစားပွဲတင် QR ကတ်အထိ အရောင်နှင့် ပန်းကနုတ် တစ်သားတည်း ကျနလှပစေပါသည်။</p>
+        </div>
+        <div class="q-card">
+          <strong>၃။ Live Google Sheets &amp; Drive Sync</strong>
+          <p>ဧည့်သည် RSVP စာရင်း၊ ဆုမွန်ကောင်းစာ နှင့် ပွဲနေ့ဓာတ်ပုံများကို ပွဲရှင်၏ Google Sheet &amp; Drive ထဲသို့ အချိန်နှင့်တပြေးညီ သိမ်းဆည်းပေးနိုင်ပါသည်။</p>
+        </div>
+        <div class="q-card">
+          <strong>၄။ Wedding-Day &amp; 7-Day Keepsake Film</strong>
+          <p>ဖိတ်စာအဆင့်တွင် မရပ်ဘဲ ပွဲနေ့ညချင်း Photo Wall ကြည့်ရှုမှု နှင့် ၇ ရက်အကြာ အမှတ်တရ Video အထိ တစ်ဆက်တည်း တာဝန်ယူပေးပါသည်။</p>
+        </div>
+        <div class="q-card">
+          <strong>၅။ Instant Update (Link မပြောင်းဘဲ ပြင်နိုင်)</strong>
+          <p>ဧည့်သည်များထံ ပို့ပြီးနောက် အချိန်/နေရာ အပြောင်းအလဲရှိပါက Link အဟောင်းအတိုင်း ချက်ချင်း ပြင်ဆင် Update လုပ်ပေးနိုင်ပါသည်။</p>
+        </div>
+        <div class="q-card">
+          <strong>၆။ 2-Year Hosting &amp; Direct Gift Privacy</strong>
+          <p>ဖိတ်စာနှင့် အမှတ်တရများကို အနည်းဆုံး ၂ နှစ် မပျက်မစီး ထိန်းသိမ်းပေးပြီး မင်္ဂလာလက်ဖွဲ့ QR ကို ပွဲရှင်ကိုယ်ပိုင်အကောင့်ဖြင့်သာ တိုက်ရိုက်ချိတ်ပေးပါသည်။</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPCOMING EVENTS -->
+  <section class="sec-alt">
+    <div class="sec" style="padding-top:48px; padding-bottom:48px;">
+      <div class="sec-head" style="margin-bottom:24px;">
+        <div class="sec-kicker">COMING SOON</div>
+        <h2 class="sec-title">မကြာခင် ထွက်မယ့် ပွဲတွေ</h2>
+        <p class="sec-desc">မင်္ဂလာဆောင်အပြင် အခြားမင်္ဂလာအခမ်းအနားများအတွက်လည်း ကြိုတင်မေးမြန်း အပ်နှံနိုင်ပါသည်။</p>
+      </div>
+      <div class="soon-grid">
+        <div class="soon-card">
+          <div><strong>ရှင်ပြု / နားသ အလှူ</strong><small>Novitiation &amp; Ear-Piercing</small></div>
+          <span class="soon-pill">SOON</span>
+        </div>
+        <div class="soon-card">
+          <div><strong>မင်္ဂလာဦး ဆွမ်းကပ်</strong><small>Merit-Making Ceremony</small></div>
+          <span class="soon-pill">SOON</span>
+        </div>
+        <div class="soon-card">
+          <div><strong>မွေးနေ့ ဖိတ်ကြားလွှာ</strong><small>Birthday Celebration</small></div>
+          <span class="soon-pill">SOON</span>
+        </div>
+        <div class="soon-card">
+          <div><strong>အိမ်တက်မင်္ဂလာ</strong><small>Housewarming</small></div>
+          <span class="soon-pill">SOON</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IN EVERY INVITATION (6 FEATURES) -->
+  <section class="sec" id="features">
+    <div class="sec-head">
+      <div class="sec-kicker">IN EVERY INVITATION</div>
+      <h2 class="sec-title">ဖိတ်စာ တစ်စောင်မှာ ပါဝင်မယ့်အရာများ</h2>
+      <p class="sec-desc">ဧည့်သည်တော်များ ဖုန်းဖြင့် အလွယ်တကူ ဖွင့်ကြည့်နိုင်ပြီး မြန်မာ့ကျက်သရေအပြည့် ခံစားရစေရန် စီစဉ်ထားပါသည်။</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card">
+        <div class="feat-ico">✉</div>
+        <h3>ဧည့်သည် နာမည်</h3>
+        <p>စာအိတ်ပေါ်မှာ ဧည့်သည်တစ်ယောက်ချင်းစီရဲ့ နာမည် သီးသန့်ပေါ်အောင် Link တစ်ခုတည်းနဲ့ ပေးပို့နိုင်ပါတယ်။</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-ico">✦</div>
+        <h3>စာအိတ် ဖွင့်ရတယ်</h3>
+        <p>တံဆိပ်ကို နှိပ်လိုက်တာနဲ့ ရွှေတံခါး/စာအိတ်ပွင့်ပြီး မင်္ဂလာဗီဒီယိုနဲ့ ဖိတ်စာ ထွက်လာပါမယ်။</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-ico">⌖</div>
+        <h3>မြေပုံ လမ်းညွှန်</h3>
+        <p>Google Maps ခလုတ်ကို တစ်ချက်နှိပ်ရုံနဲ့ မင်္ဂလာခန်းမ တည်နေရာဆီ တိုက်ရိုက်လမ်းညွှန်ပေးပါမယ်။</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-ico">◫</div>
+        <h3>ပြက္ခဒိန် မှတ်သားစနစ်</h3>
+        <p>ပွဲရက်ကို ဖုန်းပြက္ခဒိန်ထဲ တစ်ချက်နှိပ်ရုံနဲ့ သိမ်းဆည်းထားနိုင်လို့ မေ့မသွားအောင် သတိပေးပါမယ်။</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-ico">◈</div>
+        <h3>Link ပုံလေးနဲ့ ပေါ်မယ်</h3>
+        <p>Viber၊ Messenger၊ Facebook မှာ ပို့လိုက်တာနဲ့ စုံတွဲပုံနဲ့ ပန်းကနုတ် Link Preview ပုံလေး သပ်သပ်ရပ်ရပ် ပေါ်ပါမယ်။</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-ico">⚡</div>
+        <h3>ဖုန်းဟောင်းမှာလည်း မြန်</h3>
+        <p>ဘာ App မှ ဒေါင်းစရာမလိုဘဲ အင်တာနက် Data နည်းနည်းနဲ့ ဖုန်းတိုင်းမှာ ပေါ့ပေါ့ပါးပါး ပွင့်ပါတယ်။</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS (3 STEPS) -->
+  <section class="sec-alt">
+    <div class="sec">
+      <div class="sec-head">
+        <div class="sec-kicker">HOW IT WORKS</div>
+        <h2 class="sec-title">မှာယူပုံ အဆင့် (၃) ဆင့်</h2>
+        <p class="sec-desc">အလုပ်ရှုပ်စရာမလိုဘဲ ရိုးရှင်းမြန်ဆန်စွာ ဖန်တီးပေးပါတယ်။</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">၁</div>
+          <h3>အချက်အလက် ပို့</h3>
+          <p>ကြိုက်တဲ့ ဒီဇိုင်းနံပါတ်၊ စုံတွဲနာမည်၊ နှစ်ဖက်မိဘအမည်၊ ပွဲရက်၊ အချိန်၊ နေရာ နဲ့ ဓာတ်ပုံများ ပို့ပေးရုံပါပဲ။</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">၂</div>
+          <h3>ဒီဇိုင်း စစ်</h3>
+          <p>ဖိတ်စာ ဖန်တီးပြီး နမူနာ Link ပြပေးပါမယ်။ စာလုံးပေါင်း၊ စာသား၊ ဓာတ်ပုံ စိတ်ကြိုက်ပြင်ဆင်နိုင်ပါတယ်။</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">၃</div>
+          <h3>Link ရပြီ</h3>
+          <p>အတည်ပြုပြီးတာနဲ့ ဧည့်သည်တိုင်းဆီ သူ့နာမည်နဲ့ Viber၊ Messenger ကနေ ချက်ချင်း ဖိတ်ကြားနိုင်ပါပြီ။</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING PACKAGES -->
+  <section class="sec" id="packages">
+    <div class="sec-head">
+      <div class="sec-kicker">PACKAGES</div>
+      <h2 class="sec-title">ဝန်ဆောင်မှု ဈေးနှုန်းများ</h2>
+      <p class="sec-desc">ပွဲအမျိုးအစားနှင့် လိုအပ်ချက်အလိုက် စိတ်ကြိုက် Package ရွေးချယ်နိုင်ပါသည်။</p>
+    </div>
+    <div class="pkg-grid">
+      <!-- Classic -->
+      <div class="pkg-card">
+        <div class="pkg-title">ရိုးရိုး</div>
+        <div class="pkg-en">CLASSIC PACKAGE</div>
+        <div class="pkg-price" id="priceClassic">[ဈေးနှုန်း သတ်မှတ်ရန်]</div>
+        <ul class="pkg-list">
+          <li>ဒီဇိုင်း (၈) မျိုးထဲမှ စိတ်ကြိုက် (၁) မျိုး</li>
+          <li>စာအိတ်ဖွင့် Animation နှင့် မြန်မာ့ပန်းကနုတ်ဘောင်</li>
+          <li>ဧည့်သည်တိုင်းအတွက် နာမည်ပါ Link စနစ်</li>
+          <li>ဓာတ်ပုံ (၄) ပုံ + Google Maps + ပြက္ခဒိန်ခလုတ်</li>
+          <li>Viber / Messenger Link Preview ပုံစံ</li>
+        </ul>
+        <button type="button" class="btn-ghost" style="width:100%;" onclick="orderTheme('Classic Package')">ဒါလေး မှာမယ်</button>
+      </div>
+
+      <!-- Premium -->
+      <div class="pkg-card featured">
+        <div class="pkg-ribbon">RECOMMENDED · လူကြိုက်အများဆုံး</div>
+        <div class="pkg-title">Premium</div>
+        <div class="pkg-en">FULL EXPERIENCE PACKAGE</div>
+        <div class="pkg-price" id="pricePremium">[ဈေးနှုန်း သတ်မှတ်ရန်]</div>
+        <ul class="pkg-list">
+          <li>Classic မှာ ပါဝင်တာ အားလုံး အပါအဝင်</li>
+          <li>မင်္ဂလာဗီဒီယို + အမှတ်တရ ဓာတ်ပုံ (၈) ပုံ Gallery</li>
+          <li>နောက်ခံ မင်္ဂလာတေးဂီတ + Auto-Scroll စနစ်</li>
+          <li>ပွဲရက်အထိ Countdown + RSVP ဆုမွန်ကောင်းစာ</li>
+          <li>KBZPay / WavePay မင်္ဂလာလက်ဖွဲ့ QR ခလုတ်</li>
+          <li>ဧည့်သည် ၃၀၀ ထိ နာမည်စာရင်း Link ထုတ်ပေးခြင်း</li>
+        </ul>
+        <button type="button" class="btn-main" style="width:100%;" onclick="orderTheme('Premium Package')">ဒါလေး မှာမယ်</button>
+      </div>
+
+      <!-- Custom -->
+      <div class="pkg-card">
+        <div class="pkg-title">ကိုယ်ပိုင် ဒီဇိုင်း</div>
+        <div class="pkg-en">BESPOKE CUSTOM</div>
+        <div class="pkg-price" id="priceCustom">ညှိနှိုင်းဈေး</div>
+        <ul class="pkg-list">
+          <li>Premium မှာ ပါဝင်တာ အားလုံး အပါအဝင်</li>
+          <li>ကိုယ်ကြိုက်တဲ့ အရောင်၊ ပန်းကနုတ် ဒီဇိုင်းအသစ် သီးသန့်ဖန်တီး</li>
+          <li>စုံတွဲအတွက် သီးသန့် Monogram ဖယောင်းတံဆိပ်</li>
+          <li>AI မင်္ဂလာ Motion Video / ဓာတ်ပုံ ဖန်တီးပေးခြင်း</li>
+          <li>စိတ်ကြိုက် MP3 သီချင်း နှင့် ဘာသာစကား ၂ မျိုး (MM + EN)</li>
+        </ul>
+        <button type="button" class="btn-ghost" style="width:100%;" onclick="orderTheme('Custom Package')">မေးမြန်းမယ်</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDION -->
+  <section class="sec-alt" id="faq">
+    <div class="sec">
+      <div class="sec-head">
+        <div class="sec-kicker">QUESTIONS</div>
+        <h2 class="sec-title">မေးလေ့ရှိတာတွေ</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" onclick="toggleFaq(this)">ဧည့်သည်တွေ App ထည့်ရမလား? <span>+</span></button>
+          <div class="faq-a">မလိုပါဘူး။ ပေးပို့လိုက်တဲ့ Link ကို နှိပ်လိုက်ရုံနဲ့ ဖုန်းထဲက Browser မှာ တန်းပွင့်ပြီး ကြည့်ရှုနိုင်ပါတယ်။</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">ဘယ်နိုင်ငံကနေ မှာလို့ရလဲ? <span>+</span></button>
+          <div class="faq-a">မြန်မာ၊ ထိုင်း၊ စင်ကာပူ၊ ဂျပန်၊ ကိုရီးယား ဘယ်နိုင်ငံကမဆို အွန်လိုင်းကနေ အလွယ်တကူ မှာယူပြီး ကမ္ဘာအနှံ့က မိတ်ဆွေတွေဆီ ပို့ဖိတ်နိုင်ပါတယ်။</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">ဖိတ်စာပို့ပြီးမှ စာသား/အချိန် ပြင်လို့ရလား? <span>+</span></button>
+          <div class="faq-a">ရပါတယ်။ Link က အတူတူပဲ ကျန်နေမှာဖြစ်ပြီး အထဲက စာသား/အချိန်/နေရာကို ချက်ချင်း ပြင်ဆင်ပေးနိုင်ပါတယ်။ စက္ကူဖိတ်စာလို ပြန်ရိုက်စရာ မလိုပါဘူး။</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">မင်္ဂလာလက်ဖွဲ့ငွေကို ဘယ်လို လက်ခံလဲ? <span>+</span></button>
+          <div class="faq-a">ဖိတ်စာထဲမှာ ပွဲရှင်ရဲ့ ကိုယ်ပိုင် KBZPay / WavePay / ဘဏ်အကောင့် QR ကိုသာ တိုက်ရိုက်ပြပေးတာဖြစ်လို့ ငွေကို ကြားကနေ လုံးဝ မကိုင်ပါဘူး။</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">မင်္ဂလာဆောင် မဟုတ်တဲ့ တခြားပွဲတွေအတွက်ရော လုပ်ပေးလား? <span>+</span></button>
+          <div class="faq-a">လုပ်ပေးပါတယ်။ ရှင်ပြု၊ နားသ၊ မင်္ဂလာဦးဆွမ်းကပ်၊ မွေးနေ့ နဲ့ အိမ်တက်ပွဲတွေအတွက်လည်း စိတ်ကြိုက် ဖန်တီးပေးနေပါပြီ။</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- READY WHEN YOU ARE / CONTACT -->
+  <section class="sec" id="contact">
+    <div class="contact-box">
+      <div class="sec-kicker" style="color:#F3D98B;">READY WHEN YOU ARE</div>
+      <h2>ပွဲရက် နီးနေပြီလား?</h2>
+      <p>ကြိုက်တဲ့ ဒီဇိုင်းနံပါတ်နဲ့ ပွဲရက်ကို ပို့လိုက်ရုံပါပဲ။ ကျန်တာ အကုန် သပ်သပ်ရပ်ရပ် လုပ်ပေးပါမယ်။</p>
+      <div class="contact-grid">
+        <a href="#" id="linkViber" target="_blank" rel="noopener" class="c-btn c-viber">Viber ဖြင့် မှာရန်</a>
+        <a href="#" id="linkMessenger" target="_blank" rel="noopener" class="c-btn c-msg">Messenger ဖြင့် မှာရန်</a>
+        <a href="#" id="linkTelegram" target="_blank" rel="noopener" class="c-btn c-tg">Telegram ဖြင့် မှာရန်</a>
+        <a href="#" id="linkTikTok" target="_blank" rel="noopener" class="c-btn c-tt">TikTok ကြည့်ရန်</a>
+      </div>
+      <div style="font-size:13px; color:#D8C09B;">မြန်မာ · ထိုင်း · စင်ကာပူ · ဂျပန် · ကိုရီးယား ဘယ်ကမဆို အွန်လိုင်းမှ မှာယူနိုင်ပါသည်။</div>
+    </div>
+  </section>
+
+  <footer>
+    <strong id="footerBrand" style="color:var(--burgundy);">ရွှေနေ့သစ် ဖိတ်စာစတူဒီယို</strong> · DIGITAL INVITATION STUDIO · © 2026
+  </footer>
+
+  <!-- QUICK ORDER MODAL -->
+  <div class="modal-bg" id="orderModal" onclick="if(event.target===this) closeOrderModal()">
+    <div class="order-modal">
+      <button class="modal-x" onclick="closeOrderModal()">&times;</button>
+      <div class="sec-kicker" style="margin-bottom:2px;">QUICK ORDER</div>
+      <h3>ဖိတ်စာ အော်ဒါမှာယူရန်</h3>
+      <p style="font-size:13.5px; color:var(--muted);">အောက်ပါ စာသားလေးကို Copy ကူးပြီး Messenger / Viber သို့ ပေးပို့၍ အလွယ်တကူ မှာယူနိုင်ပါသည်။</p>
+      <div class="order-preview-msg" id="orderMsgBox"></div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px;">
+        <button type="button" class="btn-main" style="flex:1; padding:10px 14px;" onclick="copyOrderMsg()">စာသား Copy ကူးရန်</button>
+        <a href="#" id="modalMessengerBtn" target="_blank" rel="noopener" class="btn-ghost" style="flex:1; padding:10px 14px;">Messenger ပို့ရန်</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =====================================================================
+       ★ ဒီနေရာလေးတစ်ခုတည်းမှာ Brand နာမည်၊ ဖုန်း၊ Link နှင့် ဈေးနှုန်း ပြင်လိုက်ရုံနဲ့
+         ဝက်ဘ်ဆိုက်တစ်ခုလုံး အလိုအလျောက် ပြောင်းသွားပါမယ် ★
+       ===================================================================== */
+    const STUDIO_CONFIG = {
+      brandMyanmar: "ရွှေနေ့သစ် ဖိတ်စာစတူဒီယို",
+      brandEnglish: "SHWE NAE THIT · DIGITAL INVITATION STUDIO",
+      viberUrl: "viber://chat?number=%2B959XXXXXXXXX",
+      messengerUrl: "https://m.me/YOUR_FACEBOOK_PAGE",
+      telegramUrl: "https://t.me/YOUR_TELEGRAM_USERNAME",
+      tiktokUrl: "https://www.tiktok.com/@YOUR_TIKTOK",
+      priceClassic: "[ဈေးနှုန်း သတ်မှတ်ရန်]",
+      pricePremium: "[ဈေးနှုန်း သတ်မှတ်ရန်]",
+      priceCustom: "[ကိုယ်ပိုင် ညှိနှိုင်းဈေး]"
+    };
+
+    const ENVELOPE_THEMES = [{"num": "01", "file": "theme-01-royal-gold.html", "mm": "ရွှေမြန်မာ ဂန္ထဝင်", "en": "Royal Burmese Gold", "badge": "TOP", "badge_cls": "b-top", "cat": "traditional", "cat_mm": "မြန်မာ့ရိုးရာ", "desc": "ကုန်းဘောင်ခေတ် ပြာသာဒ်ကနုတ်မုခ်ဦးနှင့် ရွှေတံခါးနှစ်ချပ်ဖွင့် ဂန္ထဝင်ဟန်", "og": "assets/og/og-theme-01.jpg", "env_bg": "#5A0E19", "env_flap": "#470A13", "env_accent": "#D8B342", "env_text": "#FDF7EB", "sw": ["#5B0E18", "#D4AF37", "#FDF8EE"]}, {"num": "02", "file": "theme-02-sage-botanical.html", "mm": "သဘာဝ စိမ်းနုရောင်", "en": "Sage Green & Botanical", "badge": "POPULAR", "badge_cls": "b-pop", "cat": "modern", "cat_mm": "နူးညံ့ ခေတ်မီ", "desc": "ယူကလစ်ရွက်နွယ် ပန်းကနုတ်များနှင့် အေးချမ်းလန်းဆန်းသော သဘာဝဟန်", "og": "assets/og/og-theme-02.jpg", "env_bg": "#48644D", "env_flap": "#3A523F", "env_accent": "#DFC07C", "env_text": "#F6FAF5", "sw": ["#5F7A61", "#F9FBF8", "#C5A467"]}, {"num": "03", "file": "theme-03-dusty-rose.html", "mm": "နှင်းဆီဖျော့ ရိုမန်းတစ်", "en": "Dusty Rose & Blush", "badge": "TOP", "badge_cls": "b-top", "cat": "modern", "cat_mm": "နူးညံ့ ခေတ်မီ", "desc": "နှင်းဆီပန်းခက် ကနုတ်ဇာပန်းများနှင့် နူးညံ့ချိုမြိန်သော ရိုမန်းတစ်ဟန်", "og": "assets/og/og-theme-03.jpg", "env_bg": "#9E5160", "env_flap": "#85414F", "env_accent": "#F1D4AA", "env_text": "#FFF8F9", "sw": ["#FDF2F4", "#B76E79", "#D4A373"]}, {"num": "04", "file": "theme-04-classic-ivory.html", "mm": "ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်", "en": "Classic Ivory & Champagne", "badge": "CLASSIC", "badge_cls": "b-std", "cat": "modern", "cat_mm": "နူးညံ့ ခေတ်မီ", "desc": "မျဉ်းနုကနုတ် အနားသတ်နှင့် A & E Monogram တံဆိပ် Luxury ဟန်", "og": "assets/og/og-theme-04.jpg", "env_bg": "#EFE5D4", "env_flap": "#E2D3BB", "env_accent": "#9A7640", "env_text": "#3A2F25", "sw": ["#FAF6F0", "#E6D5B8", "#9E7B47"]}, {"num": "05", "file": "theme-05-emerald-luxury.html", "mm": "မြစိမ်းနှင့် ရွှေရောင်", "en": "Emerald & Gold Luxury", "badge": "LUXURY", "badge_cls": "b-lux", "cat": "luxury", "cat_mm": "ညနေခင်း Luxury", "desc": "မြစိမ်းရင့်နောက်ခံပေါ်မှ ရွှေဇဝါယွန်းထည်ကနုတ် တော်ဝင်ခမ်းနားဟန်", "og": "assets/og/og-theme-05.jpg", "env_bg": "#0A382B", "env_flap": "#07291F", "env_accent": "#E5C158", "env_text": "#F8F2E2", "sw": ["#083025", "#E5C158", "#F8F2E2"]}, {"num": "06", "file": "theme-06-navy-celestial.html", "mm": "နက်ပြာရောင် ခေတ်မီဟန်", "en": "Navy Blue & Silver Gold", "badge": "NEW", "badge_cls": "b-new", "cat": "luxury", "cat_mm": "ညနေခင်း Luxury", "desc": "ကြယ်တာရာ ငွေရွှေကနုတ်နှင့် ခံ့ညားတည်ငြိမ်သော ညနေခင်း ဧည့်ခံပွဲဟန်", "og": "assets/og/og-theme-06.jpg", "env_bg": "#112244", "env_flap": "#0B1730", "env_accent": "#DFC07C", "env_text": "#F4F7FC", "sw": ["#0E1B36", "#DFC07C", "#DCE4F2"]}, {"num": "07", "file": "theme-07-terracotta-bagan.html", "mm": "အုတ်ကြွပ်ရောင် နွေးထွေးဟန်", "en": "Terracotta & Bagan Rust", "badge": "HERITAGE", "badge_cls": "b-top", "cat": "traditional", "cat_mm": "မြန်မာ့ရိုးရာ", "desc": "ပုဂံမြေ ရှေးဟောင်းမုခ်ဦးကနုတ်နှင့် အချိတ်လှိုင်းအလှ နွေးထွေးဟန်", "og": "assets/og/og-theme-07.jpg", "env_bg": "#8E3A24", "env_flap": "#732D1B", "env_accent": "#E8B768", "env_text": "#FDF5EC", "sw": ["#A84A32", "#C88A3B", "#F7EDE2"]}, {"num": "08", "file": "theme-08-pastel-lavender.html", "mm": "ခရမ်းနုရောင် စိတ်ကူးယဉ်", "en": "Pastel Lavender & Lilac", "badge": "NEW", "badge_cls": "b-new", "cat": "modern", "cat_mm": "နူးညံ့ ခေတ်မီ", "desc": "တိမ်ပန်းကနုတ် ကြာပွင့်လွှာများနှင့် စိတ်ကူးယဉ်ဆန်သော မနက်ခင်းပွဲဟန်", "og": "assets/og/og-theme-08.jpg", "env_bg": "#795A9D", "env_flap": "#644785", "env_accent": "#EFE2FF", "env_text": "#FDFBFF", "sw": ["#F6F2FA", "#9B7EBD", "#DCE8F5"]}];
+
+    // Apply Studio Config
+    document.getElementById('brandTitle').textContent = STUDIO_CONFIG.brandMyanmar;
+    document.getElementById('brandSub').textContent = STUDIO_CONFIG.brandEnglish;
+    document.getElementById('footerBrand').textContent = STUDIO_CONFIG.brandMyanmar;
+    document.getElementById('priceClassic').textContent = STUDIO_CONFIG.priceClassic;
+    document.getElementById('pricePremium').textContent = STUDIO_CONFIG.pricePremium;
+    document.getElementById('priceCustom').textContent = STUDIO_CONFIG.priceCustom;
+    document.getElementById('linkViber').href = STUDIO_CONFIG.viberUrl;
+    document.getElementById('linkMessenger').href = STUDIO_CONFIG.messengerUrl;
+    document.getElementById('linkTelegram').href = STUDIO_CONFIG.telegramUrl;
+    document.getElementById('linkTikTok').href = STUDIO_CONFIG.tiktokUrl;
+    document.getElementById('modalMessengerBtn').href = STUDIO_CONFIG.messengerUrl;
+
+    // 1. Hero 3D Envelope Open / Close
+    function toggleHeroEnvelope() {
+      const env = document.getElementById('heroEnvelope');
+      const hint = document.getElementById('envHintText');
+      const btn = document.getElementById('envToggleBtn');
+      const isOpen = env.classList.toggle('open');
+      hint.textContent = isOpen ? '✦ စာအိတ်ပွင့်ပြီး ဖိတ်စာ ထွက်လာပါပြီ' : '↑ တံဆိပ်ကို နှိပ်ကြည့်ပါ';
+      btn.textContent = isOpen ? 'စာအိတ် ပြန်ပိတ်ရန်' : 'စာအိတ် ဖွင့်ရန်';
+    }
+
+    function setHeroEnvelopeTheme(idx, btn) {
+      const t = ENVELOPE_THEMES[idx];
+      if (!t) return;
+      const env = document.getElementById('heroEnvelope');
+      env.style.setProperty('--env-bg', t.env_bg);
+      env.style.setProperty('--env-accent', t.env_accent);
+      env.style.setProperty('--env-text', t.env_text);
+      const poly = document.getElementById('envFlapPoly');
+      poly.setAttribute('fill', t.env_flap);
+      poly.setAttribute('stroke', t.env_accent);
+      const link = document.getElementById('heroCardOpenLink');
+      link.dataset.base = t.file;
+      updateGuestLinks();
+      document.querySelectorAll('.env-pill').forEach(p => p.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+    }
+
+    // 2. Live Guest Name Synchronization (?to=...)
+    const guestInput = document.getElementById('guestNameInput');
+    function updateGuestLinks() {
+      const val = (guestInput.value || '').trim();
+      const display = val ? (val + ' ထံသို့') : 'ဧည့်သည်တော် နှင့် မိသားစု ထံသို့';
+      document.getElementById('heroEnvelopeGuest').textContent = display;
+      document.querySelectorAll('.theme-live-link').forEach(a => {
+        const base = a.dataset.base;
+        a.href = val ? (base + '?to=' + encodeURIComponent(val)) : base;
+      });
+    }
+    guestInput.addEventListener('input', updateGuestLinks);
+    updateGuestLinks();
+
+    // 3. Filter 8 Designs
+    function filterDesigns(cat, btn) {
+      document.querySelectorAll('.fbtn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.design-card').forEach(c => {
+        c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'flex' : 'none';
+      });
+    }
+
+    // 4. FAQ Toggle
+    function toggleFaq(btn) {
+      const item = btn.parentElement;
+      item.classList.toggle('open');
+    }
+
+    // 5. Quick Order Modal
+    function orderTheme(itemName) {
+      const msg = `မင်္ဂလာပါခင်ဗျာ — ဒစ်ဂျစ်တယ် မင်္ဂလာဆောင်ဖိတ်စာ အော်ဒါမှာယူလိုပါတယ်။
+• ရွေးချယ်ထားသည်: ${itemName}
+• ပွဲရက်: 
+• စုံတွဲအမည်: `;
+      document.getElementById('orderMsgBox').textContent = msg;
+      document.getElementById('orderModal').classList.add('show');
+    }
+    function closeOrderModal() {
+      document.getElementById('orderModal').classList.remove('show');
+    }
+    function copyOrderMsg() {
+      const txt = document.getElementById('orderMsgBox').textContent;
+      if (navigator.clipboard) navigator.clipboard.writeText(txt);
+      alert('အော်ဒါစာသား Copy ကူးပြီးပါပြီ — Messenger / Viber တွင် Paste ချ၍ ပေးပို့နိုင်ပါသည်။');
+    }
+  </script>
+</body>
+</html>

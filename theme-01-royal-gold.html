@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>မင်္ဂလာဆွမ်းကပ် ဖိတ်ကြားလွှာ — ရွှေမြန်မာ ဂန္ထဝင် (Royal Burmese Gold)</title>
+  <meta name="description" content="မောင်အေးချမ်းမင်း နှင့် မအိသန္တာကိုတို့၏ မင်္ဂလာဆွမ်းကပ် ဖိတ်ကြားလွှာ — ရွှေမြန်မာ ဂန္ထဝင် ဒီဇိုင်းနမူနာ (၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ ၅ ရက်)">
+
+  <!-- Open Graph / Facebook / Messenger / Viber Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shwenaethit.github.io/theme-01-royal-gold.html">
+  <meta property="og:title" content="မင်္ဂလာဆွမ်းကပ် ဖိတ်ကြားလွှာ — မောင်အေးချမ်းမင်း &amp; မအိသန္တာကို (ရွှေမြန်မာ ဂန္ထဝင်)">
+  <meta property="og:description" content="၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ ၅ ရက် (စနေနေ့) • ကုန်းဘောင်ခေတ် ပြာသာဒ်ကနုတ်မုခ်ဦးနှင့် ရွှေတံခါးနှစ်ချပ်ဖွင့် ဂန္ထဝင်ဟန် — ဖိတ်စာကို နှိပ်၍ ကြည့်ရှုနိုင်ပါသည်။">
+  <meta property="og:image" content="https://shwenaethit.github.io/assets/og/og-theme-01.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+
+  <!-- Twitter / Telegram Preview Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="မင်္ဂလာဆွမ်းကပ် ဖိတ်ကြားလွှာ — ရွှေမြန်မာ ဂန္ထဝင်">
+  <meta name="twitter:description" content="မောင်အေးချမ်းမင်း &amp; မအိသန္တာကို • ၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ ၅ ရက်">
+  <meta name="twitter:image" content="https://shwenaethit.github.io/assets/og/og-theme-01.jpg">
+
+  <link rel="stylesheet" href="assets/shared/base.css">
+  <style>
+    :root {
+      
+          --page-bg: #260509;
+          --shell-bg: #4A0B14;
+          --inner-bg: radial-gradient(circle at top, #FFFDF7 0%, #FBF3E2 65%, #F5E6C8 100%);
+          --ink: #361A12;
+          --ink-muted: #724A38;
+          --heading: #630E1A;
+          --accent: #B88A1E;
+          --accent-ink: #FFFDF8;
+          --frame-border: 2.5px solid #D4AF37;
+          --frame-inner-border: 1px solid rgba(184,138,30,0.48);
+          --frame-radius: 16px;
+          --hero-border: 3px solid #D4AF37;
+          --hero-radius: 210px 210px 18px 18px;
+          --hero-shadow: 0 14px 34px rgba(91,14,24,0.24);
+          --hero-height: 340px;
+          --card-bg: rgba(255,252,244,0.92);
+          --card-border: 1.5px solid rgba(212,175,55,0.58);
+          --card-radius: 14px;
+          --card-shadow: 0 8px 24px rgba(91,14,24,0.08);
+          --soft-tint: rgba(212,175,55,0.1);
+          --border-soft: rgba(184,138,30,0.34);
+          --cd-bg: linear-gradient(180deg, #630E1A, #440811);
+          --cd-radius: 12px;
+          --btn-bg: linear-gradient(135deg, #7A1220, #B88A1E);
+          --btn-radius: 999px;
+          --pill-bg: rgba(184,138,30,0.12);
+          --input-bg: #FFFFFF;
+          --cover-bg: radial-gradient(circle at center, #5E0F1B 0%, #2B0409 100%);
+          --cover-card: rgba(48, 7, 13, 0.94);
+          --cover-border: 2px solid #D4AF37;
+          --cover-radius: 18px;
+          --cover-img-radius: 12px;
+          --ctrl-bg: rgba(45,6,11,0.9);
+        
+    }
+    
+          .cd-box .cd-num { color: #F5D77A; }
+          .cd-box .cd-lbl { color: #F0DEC0; }
+          .cover-inner { color: #FDF6E6; }
+          .cover-inner .mm-heading, .cover-inner .couple-title { color: #FFF8E7; }
+          .hero-media-frame::after {
+            content:""; position:absolute; inset:6px; border:1px solid rgba(243,217,139,0.75);
+            border-radius: 204px 204px 12px 12px; pointer-events:none;
+          }
+        
+  </style>
+</head>
+<body class="locked">
+  <!-- Ambient Theme Particles -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Opening Envelope / Gate Screen -->
+  <div class="opening-cover anim-doors" id="openingCover">
+    <div class="door door-left"></div><div class="door door-right"></div>
+    <div class="cover-inner">
+      
+      <div class="kicker font-en">THEME 01 • ROYAL BURMESE GOLD</div>
+      <div class="mm-heading" style="font-size:18px; margin-bottom:2px;">မင်္ဂလာဆွမ်းကပ် ဖိတ်ကြားလွှာ</div>
+      <img src="assets/media/envelope_cover.jpg" alt="Cover" class="cover-photo">
+      <div class="couple-title" style="font-size:23px;">
+        မောင်အေးချမ်းမင်း <span style="color:var(--accent); font-family:'Cormorant Garamond',serif;">&amp;</span> မအိသန္တာကို
+      </div>
+      <p style="font-size:13.5px; color:var(--ink-muted); margin-top:4px;">
+        ၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ ၅ ရက် (စနေနေ့)
+      </p>
+      <div class="guest-plaque" id="guestGreeting"><span class="guest-to-label">ချစ်ခင်လေးစားရပါသော</span><strong class="guest-to-name">ဧည့်သည်တော် နှင့် မိသားစု ထံသို့</strong></div>
+      <button class="open-seal-btn" onclick="openInvitation()">
+        ♥ ရွှေတံခါးဖွင့်၍ ဖိတ်စာကြည့်ရန်
+      </button>
+    </div>
+  </div>
+
+  <!-- Main Mobile-First Luxury Invitation Shell -->
+  <main class="invite-shell">
+    <div class="page-frame">
+      <!-- 4 Bespoke Myanmar Kanote Corners -->
+      <div class="corner-orn corner-tl"><svg viewBox="0 0 110 110" class="svg-corner" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#C99E2E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6,6 L104,6 M6,6 L6,104"/>
+            <path d="M14,14 L76,14 M14,14 L14,76" stroke-width="1.1" opacity="0.7"/>
+            <path d="M14,14 C32,14 42,24 42,42 C24,42 14,32 14,14 Z" fill="#C99E2E" fill-opacity="0.18"/>
+            <path d="M42,22 C58,18 68,30 58,40 C50,48 40,40 46,32"/>
+            <path d="M22,42 C18,58 30,68 40,58 C48,50 40,40 32,46"/>
+            <path d="M44,44 C56,48 64,56 68,68 C56,64 48,56 44,44 Z" fill="#8B1D2C" fill-opacity="0.22"/>
+            <circle cx="25" cy="25" r="3" fill="#C99E2E"/>
+          </g>
+        </svg></div>
+      <div class="corner-orn corner-tr"><svg viewBox="0 0 110 110" class="svg-corner" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#C99E2E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6,6 L104,6 M6,6 L6,104"/>
+            <path d="M14,14 L76,14 M14,14 L14,76" stroke-width="1.1" opacity="0.7"/>
+            <path d="M14,14 C32,14 42,24 42,42 C24,42 14,32 14,14 Z" fill="#C99E2E" fill-opacity="0.18"/>
+            <path d="M42,22 C58,18 68,30 58,40 C50,48 40,40 46,32"/>
+            <path d="M22,42 C18,58 30,68 40,58 C48,50 40,40 32,46"/>
+            <path d="M44,44 C56,48 64,56 68,68 C56,64 48,56 44,44 Z" fill="#8B1D2C" fill-opacity="0.22"/>
+            <circle cx="25" cy="25" r="3" fill="#C99E2E"/>
+          </g>
+        </svg></div>
+      <div class="corner-orn corner-bl"><svg viewBox="0 0 110 110" class="svg-corner" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#C99E2E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6,6 L104,6 M6,6 L6,104"/>
+            <path d="M14,14 L76,14 M14,14 L14,76" stroke-width="1.1" opacity="0.7"/>
+            <path d="M14,14 C32,14 42,24 42,42 C24,42 14,32 14,14 Z" fill="#C99E2E" fill-opacity="0.18"/>
+            <path d="M42,22 C58,18 68,30 58,40 C50,48 40,40 46,32"/>
+            <path d="M22,42 C18,58 30,68 40,58 C48,50 40,40 32,46"/>
+            <path d="M44,44 C56,48 64,56 68,68 C56,64 48,56 44,44 Z" fill="#8B1D2C" fill-opacity="0.22"/>
+            <circle cx="25" cy="25" r="3" fill="#C99E2E"/>
+          </g>
+        </svg></div>
+      <div class="corner-orn corner-br"><svg viewBox="0 0 110 110" class="svg-corner" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#C99E2E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6,6 L104,6 M6,6 L6,104"/>
+            <path d="M14,14 L76,14 M14,14 L14,76" stroke-width="1.1" opacity="0.7"/>
+            <path d="M14,14 C32,14 42,24 42,42 C24,42 14,32 14,14 Z" fill="#C99E2E" fill-opacity="0.18"/>
+            <path d="M42,22 C58,18 68,30 58,40 C50,48 40,40 46,32"/>
+            <path d="M22,42 C18,58 30,68 40,58 C48,50 40,40 32,46"/>
+            <path d="M44,44 C56,48 64,56 68,68 C56,64 48,56 44,44 Z" fill="#8B1D2C" fill-opacity="0.22"/>
+            <circle cx="25" cy="25" r="3" fill="#C99E2E"/>
+          </g>
+        </svg></div>
+
+      <!-- SECTION 1: HERO & TOP MEDIA -->
+      <section class="inv-section reveal visible">
+        <svg viewBox="0 0 360 88" class="svg-crown" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#C99E2E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M180,6 L190,26 C202,22 214,32 206,44 C224,38 244,48 258,64 C282,58 310,64 342,78" />
+            <path d="M180,6 L170,26 C158,22 146,32 154,44 C136,38 116,48 102,64 C78,58 50,64 18,78" />
+            <path d="M180,14 C192,32 194,48 180,64 C166,48 168,32 180,14 Z" fill="#C99E2E" fill-opacity="0.24"/>
+            <path d="M150,58 C164,46 196,46 210,58 C196,70 164,70 150,58 Z" fill="#8B1D2C" fill-opacity="0.18"/>
+            <path d="M90,74 C122,64 148,74 180,74 C212,74 238,64 270,74" stroke-width="1.3"/>
+            <circle cx="180" cy="40" r="4" fill="#C99E2E"/>
+            <circle cx="132" cy="58" r="2.6" fill="#8B1D2C"/>
+            <circle cx="228" cy="58" r="2.6" fill="#8B1D2C"/>
+            <path d="M180,74 L180,84 M168,78 L192,78" stroke-width="1.4"/>
+          </g>
+        </svg>
+        
+        <div class="kicker font-en">WEDDING INVITATION • ROYAL BURMESE GOLD</div>
+        <h1 class="mm-heading">မင်္ဂလာဆွမ်းကပ် ဖိတ်ကြားလွှာ</h1>
+        
+
+        <!-- Video / Portrait Toggle -->
+        <div class="media-tabs">
+          <button class="media-tab active" id="tabVideo" onclick="switchHeroMedia('video')">▶ မင်္ဂလာဗီဒီယို</button>
+          <button class="media-tab" id="tabPhoto" onclick="switchHeroMedia('photo')">✦ အမှတ်တရပုံ</button>
+        </div>
+
+        <div class="hero-media-frame">
+          <div id="heroVideoWrap">
+            <video id="heroVideo" src="assets/media/video_1.mp4" poster="assets/media/05_myanmar_lakeside.jpg" playsinline muted loop autoplay></video>
+          </div>
+          <div id="heroPhotoWrap" style="display:none;">
+            <img src="assets/media/05_myanmar_lakeside.jpg" alt="မောင်အေးချမ်းမင်း နှင့် မအိသန္တာကို">
+          </div>
+        </div>
+
+        <div class="couple-title">
+          မောင်အေးချမ်းမင်း
+          <span class="couple-amp">&amp;</span>
+          မအိသန္တာကို
+        </div>
+        <p style="font-size:13.5px; color:var(--ink-muted); max-width:370px; margin:8px auto 0;">
+          “ရွှေလက်တွဲခိုင် မြဲစေသော်ဝ် — မေတ္တာတရားနှင့် သစ္စာတရားတို့ ပေါင်းဆုံရာ မင်္ဂလာရက်မြတ်”
+        </p>
+        <svg viewBox="0 0 320 36" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#C99E2E" stroke-width="1.6" stroke-linecap="round">
+            <line x1="10" y1="18" x2="112" y2="18" opacity="0.7"/>
+            <line x1="208" y1="18" x2="310" y2="18" opacity="0.7"/>
+            <path d="M120,18 C134,6 146,8 160,18 C146,28 134,30 120,18 Z" fill="#C99E2E" fill-opacity="0.2"/>
+            <path d="M200,18 C186,6 174,8 160,18 C174,28 186,30 200,18 Z" fill="#C99E2E" fill-opacity="0.2"/>
+            <path d="M160,4 C167,12 167,24 160,32 C153,24 153,12 160,4 Z" fill="#C99E2E" fill-opacity="0.5"/>
+            <circle cx="106" cy="18" r="2.5" fill="#C99E2E"/><circle cx="214" cy="18" r="2.5" fill="#C99E2E"/>
+          </g>
+        </svg>
+      </section>
+
+      <!-- SECTION 2: TRADITIONAL MYANMAR INVITATION LETTER & PARENTS -->
+      <section class="inv-section reveal">
+        <div class="theme-card">
+          <div class="kicker font-en">WITH BLESSINGS OF OUR PARENTS</div>
+          <h2 class="mm-heading" style="font-size:18px;">ဂါရဝတရားအပြည့်ဖြင့် ဖိတ်ကြားအပ်ပါသည်</h2>
+          <p style="font-size:14px; color:var(--ink); margin-top:6px;">
+            နှစ်ဖက်မိဘများ၏ ခွင့်ပြုချက်ဖြင့် ကျင်းပပြုလုပ်မည့် မင်္ဂလာဆွမ်းကျွေး နှင့် မင်္ဂလာဧည့်ခံပွဲ အခမ်းအနားသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။
+          </p>
+
+          <div class="parents-grid">
+            <div class="parent-block">
+              <div class="parent-label">သတို့သား မိဘများ</div>
+              <div class="parent-names">
+                ရန်ကုန်မြို့နေ ဦးမြင့်အောင် + ဒေါ်ခင်မေသန်း တို့၏ သား<br>
+                <strong>မောင်အေးချမ်းမင်း</strong>
+              </div>
+            </div>
+            <div class="parent-block">
+              <div class="parent-label">သတို့သမီး မိဘများ</div>
+              <div class="parent-names">
+                ရန်ကုန်မြို့နေ (ဦးကိုကိုကြီး) + ဒေါ်သန္တာဝင်း တို့၏ သမီး<br>
+                <strong>မအိသန္တာကို</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: COUNTDOWN & EVENT SCHEDULE -->
+      <section class="inv-section reveal">
+        <svg viewBox="0 0 320 36" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#C99E2E" stroke-width="1.6" stroke-linecap="round">
+            <line x1="10" y1="18" x2="112" y2="18" opacity="0.7"/>
+            <line x1="208" y1="18" x2="310" y2="18" opacity="0.7"/>
+            <path d="M120,18 C134,6 146,8 160,18 C146,28 134,30 120,18 Z" fill="#C99E2E" fill-opacity="0.2"/>
+            <path d="M200,18 C186,6 174,8 160,18 C174,28 186,30 200,18 Z" fill="#C99E2E" fill-opacity="0.2"/>
+            <path d="M160,4 C167,12 167,24 160,32 C153,24 153,12 160,4 Z" fill="#C99E2E" fill-opacity="0.5"/>
+            <circle cx="106" cy="18" r="2.5" fill="#C99E2E"/><circle cx="214" cy="18" r="2.5" fill="#C99E2E"/>
+          </g>
+        </svg>
+        <div class="kicker font-en">SAVE THE DATE</div>
+        <h2 class="mm-heading">မင်္ဂလာအချိန်နှင့် နေရာ</h2>
+
+        <div class="countdown-grid">
+          <div class="cd-box"><div class="cd-num" id="cdDays">၂၈</div><div class="cd-lbl">ရက်</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdHours">၀၆</div><div class="cd-lbl">နာရီ</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdMins">၄၂</div><div class="cd-lbl">မိနစ်</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdSecs">၁၅</div><div class="cd-lbl">စက္ကန့်</div></div>
+        </div>
+
+        <div class="theme-card" style="margin-top:18px;">
+          <div class="event-rows">
+            <div class="event-row">
+              <div class="event-icon">✦</div>
+              <div>
+                <strong>မင်္ဂလာနေ့ရက်</strong>
+                <span>၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ ၅ ရက် (စနေနေ့)<br>မြန်မာသက္ကရာဇ် ၁၃၈၈ ခုနှစ်၊ တန်ဆောင်မုန်းလပြည့်ကျော် ၁၂ ရက်</span>
+              </div>
+            </div>
+            <div class="event-row">
+              <div class="event-icon">◷</div>
+              <div>
+                <strong>မင်္ဂလာအချိန်</strong>
+                <span>နံနက် ၇:၀၀ နာရီ မှ နေ့လည် ၁၁:၀၀ နာရီအထိ</span>
+              </div>
+            </div>
+            <div class="event-row">
+              <div class="event-icon">⌖</div>
+              <div>
+                <strong>ကျင်းပမည့်နေရာ</strong>
+                <span>မင်္ဂလာခန်းမ (ရန်ကုန်မြို့) — နမူနာလိပ်စာနေရာ</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:18px;">
+            <a href="https://maps.google.com/?q=Yangon,Myanmar" target="_blank" rel="noopener" class="btn-primary">
+              ⌖ Google Maps လမ်းညွှန်ကြည့်ရန်
+            </a>
+            <button type="button" class="btn-outline" onclick="downloadCalendarICS()">
+              ◫ ပြက္ခဒိန်ထဲ မှတ်ထားရန်
+            </button>
+            <a href="memories.html" class="btn-outline memory-wall-link">
+              📸 ပွဲနေ့ အမှတ်တရပုံတင်ရန် (Live Photo Wall)
+            </a>
+            <button type="button" class="btn-outline" onclick="toggleGiftModal(true)">
+              ❖ မင်္ဂလာလက်ဖွဲ့ (KBZPay Demo)
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: MEMORY PHOTO GALLERY (8 PHOTOS + LIGHTBOX) -->
+      <section class="inv-section reveal">
+        <svg viewBox="0 0 320 36" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#C99E2E" stroke-width="1.6" stroke-linecap="round">
+            <line x1="10" y1="18" x2="112" y2="18" opacity="0.7"/>
+            <line x1="208" y1="18" x2="310" y2="18" opacity="0.7"/>
+            <path d="M120,18 C134,6 146,8 160,18 C146,28 134,30 120,18 Z" fill="#C99E2E" fill-opacity="0.2"/>
+            <path d="M200,18 C186,6 174,8 160,18 C174,28 186,30 200,18 Z" fill="#C99E2E" fill-opacity="0.2"/>
+            <path d="M160,4 C167,12 167,24 160,32 C153,24 153,12 160,4 Z" fill="#C99E2E" fill-opacity="0.5"/>
+            <circle cx="106" cy="18" r="2.5" fill="#C99E2E"/><circle cx="214" cy="18" r="2.5" fill="#C99E2E"/>
+          </g>
+        </svg>
+        <div class="kicker font-en">OUR MEMORIES</div>
+        <h2 class="mm-heading">မင်္ဂလာအမှတ်တရ ဓာတ်ပုံများ</h2>
+        <p style="font-size:13px; color:var(--ink-muted);">ပုံတစ်ပုံချင်းစီကို နှိပ်၍ အကြီးချဲ့ ကြည့်ရှုနိုင်ပါသည်</p>
+
+        <div class="gallery-grid">
+          <img src="assets/media/05_myanmar_lakeside.jpg" alt="မြန်မာ့ရိုးရာ မင်္ဂလာဝတ်စုံ အမှတ်တရ" loading="lazy" class="span-2">
+          <img src="assets/media/08_myanmar_bagan_sunset.jpg" alt="ပုဂံနေဝင်ချိန် အမှတ်တရ" loading="lazy" class="">
+          <img src="assets/media/06_myanmar_pavilion_walk.jpg" alt="ရွှေတိဂုံနောက်ခံ ရွှေလက်တွဲအမှတ်တရ" loading="lazy" class="">
+          <img src="assets/media/07_myanmar_pavilion_portrait.jpg" alt="အင်းလေးရေပြင် အမှတ်တရ" loading="lazy" class="">
+          <img src="assets/media/01_western_lakeside.jpg" alt="ကန်တော်ကြီး ကမ်းစပ်အမှတ်တရ" loading="lazy" class="">
+          <img src="assets/media/03_western_flower_portrait.jpg" alt="စက္ကူပန်းရိပ် အမှတ်တရ" loading="lazy" class="">
+          <img src="assets/media/04_western_sunset_jetty.jpg" alt="နေဝင်ဆည်းဆာ တံတားထက်အမှတ်တရ" loading="lazy" class="">
+          <img src="assets/media/02_western_walking.jpg" alt="အတူလျှောက်လှမ်းမည့် ခရီးလမ်း" loading="lazy" class="">
+        </div>
+      </section>
+
+      <!-- SECTION 5: RSVP & BLESSING WISHES -->
+      <section class="inv-section reveal">
+        <svg viewBox="0 0 320 36" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#C99E2E" stroke-width="1.6" stroke-linecap="round">
+            <line x1="10" y1="18" x2="112" y2="18" opacity="0.7"/>
+            <line x1="208" y1="18" x2="310" y2="18" opacity="0.7"/>
+            <path d="M120,18 C134,6 146,8 160,18 C146,28 134,30 120,18 Z" fill="#C99E2E" fill-opacity="0.2"/>
+            <path d="M200,18 C186,6 174,8 160,18 C174,28 186,30 200,18 Z" fill="#C99E2E" fill-opacity="0.2"/>
+            <path d="M160,4 C167,12 167,24 160,32 C153,24 153,12 160,4 Z" fill="#C99E2E" fill-opacity="0.5"/>
+            <circle cx="106" cy="18" r="2.5" fill="#C99E2E"/><circle cx="214" cy="18" r="2.5" fill="#C99E2E"/>
+          </g>
+        </svg>
+        <div class="theme-card">
+          <div class="kicker font-en">RSVP &amp; BLESSINGS</div>
+          <h2 class="mm-heading" style="font-size:18.5px;">မင်္ဂလာဆုမွန်ကောင်း တောင်းပေးရန်</h2>
+          <form class="wish-form" onsubmit="submitWish(event)">
+            <input type="text" id="wishName" placeholder="လူကြီးမင်း၏ အမည်" required>
+            <select id="wishAttend">
+              <option value="တက်ရောက်မည်">မင်္ဂလာပွဲသို့ တက်ရောက်ချီးမြှင့်ပါမည်</option>
+              <option value="ဆုမွန်ကောင်းပို့သ">အဝေးမှ ဆုမွန်ကောင်း ပို့သအပ်ပါသည်</option>
+            </select>
+            <textarea id="wishMsg" placeholder="မင်္ဂလာစုံတွဲအတွက် ဆုမွန်ကောင်းစကား ရေးသားပေးပါ..." required></textarea>
+            <button type="submit" class="btn-primary" style="width:100%;">♥ ဆုမွန်ကောင်း ပေးပို့ရန်</button>
+          </form>
+
+          <div class="wishes-list" id="wishesList"></div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <section class="inv-section reveal" style="padding-bottom:10px;">
+        <svg viewBox="0 0 320 36" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#C99E2E" stroke-width="1.6" stroke-linecap="round">
+            <line x1="10" y1="18" x2="112" y2="18" opacity="0.7"/>
+            <line x1="208" y1="18" x2="310" y2="18" opacity="0.7"/>
+            <path d="M120,18 C134,6 146,8 160,18 C146,28 134,30 120,18 Z" fill="#C99E2E" fill-opacity="0.2"/>
+            <path d="M200,18 C186,6 174,8 160,18 C174,28 186,30 200,18 Z" fill="#C99E2E" fill-opacity="0.2"/>
+            <path d="M160,4 C167,12 167,24 160,32 C153,24 153,12 160,4 Z" fill="#C99E2E" fill-opacity="0.5"/>
+            <circle cx="106" cy="18" r="2.5" fill="#C99E2E"/><circle cx="214" cy="18" r="2.5" fill="#C99E2E"/>
+          </g>
+        </svg>
+        <p style="font-size:13.5px; color:var(--ink-muted);">
+          ကြွရောက်ချီးမြှင့်ပေးမည့် ဧည့်သည်တော်အပေါင်းအား အထူးကျေးဇူးတင်ရှိပါသည်။
+        </p>
+        <p class="font-en" style="font-size:11px; color:var(--accent); margin-top:12px;">
+          THEME 01 • ROYAL BURMESE GOLD • DIGITAL INVITATION DEMO
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <!-- Floating Music & Auto-Scroll Controls -->
+  <div class="float-controls">
+    <button class="ctrl-btn" id="btnMusic" title="တေးဂီတ ဖွင့်/ပိတ်">♪</button>
+    <button class="ctrl-btn" id="btnAutoScroll" title="Auto-Scroll ဖွင့်/ပိတ်">↓</button>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-overlay" id="lightboxModal" onclick="if(event.target===this) closeLightbox()">
+    <button class="lb-close" onclick="closeLightbox()">&times;</button>
+    <button class="lb-nav lb-prev" onclick="stepLightbox(-1)">&#8249;</button>
+    <div class="lightbox-box">
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-cap" id="lightboxCap"></div>
+    </div>
+    <button class="lb-nav lb-next" onclick="stepLightbox(1)">&#8250;</button>
+  </div>
+
+  <!-- Digital Gift (KBZPay Demo) Modal -->
+  <div class="modal-overlay" id="giftModal" onclick="if(event.target===this) toggleGiftModal(false)">
+    <div class="gift-box">
+      <button class="gift-close" onclick="toggleGiftModal(false)">&times;</button>
+      <div class="kicker font-en">DIGITAL WEDDING GIFT</div>
+      <h3 class="mm-heading" style="font-size:18px;">မင်္ဂလာလက်ဖွဲ့ (နမူနာ)</h3>
+      <p style="font-size:13px; color:var(--ink-muted);">
+        အဝေးရောက် မိတ်ဆွေများအတွက် KBZPay / WavePay ဖြင့် မင်္ဂလာလက်ဖွဲ့ ပေးပို့နိုင်သည့် စနစ်ထည့်သွင်းပေးနိုင်ပါသည်။
+      </p>
+      <div class="gift-acc">
+        <div style="font-size:12.5px; color:var(--accent); font-weight:700;">KBZPay (နမူနာအကောင့်)</div>
+        <div style="font-size:20px; font-weight:700; margin:4px 0;">09-XXXX-XXXXX</div>
+        <div style="font-size:13px; color:var(--ink-muted);">Maung Aye Chan Min / Ma Ei Thandar Ko</div>
+      </div>
+      <button type="button" class="btn-primary" onclick="copyAccount('09-XXXX-XXXXX')">Copy ကူးယူရန်</button>
+    </div>
+  </div>
+
+  <script>
+    window.INVITE_CONFIG = {
+      themeNum: "01",
+      weddingDateISO: "2026-12-05T07:00:00+06:30",
+      particleMode: "gold_butterflies",
+      particleColors: ["#D4AF37", "#F7E29C", "#FFE6A7"],
+      customMusicUrl: "" /* စိတ်ကြိုက် MP3 ထည့်လိုပါက "assets/media/music.mp3" ဟု ဖြည့်ပါ */
+    };
+  </script>
+  <script src="assets/shared/invitation.js"></script>
+</body>
+</html>
