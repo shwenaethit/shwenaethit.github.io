@@ -519,8 +519,8 @@
       'DTSTART:20261205T003000Z',
       'DTEND:20261205T043000Z',
       'SUMMARY:မင်္ဂလာဆွမ်းကပ် ဖိတ်ကြားလွှာ - မောင်အေးချမ်းမင်း နှင့် မအိသန္တာကို',
-      'DESCRIPTION:မောင်အေးချမ်းမင်း နှင့် မအိသန္တာကိုတို့၏ မင်္ဂလာဆွမ်းကပ် အခမ်းအနား (နံနက် ၇:၀၀ မှ နေ့လည် ၁၁:၀၀ ထိ)',
-      'LOCATION:မင်္ဂလာခန်းမ၊ ရန်ကုန်မြို့',
+      'DESCRIPTION:မောင်အေးချမ်းမင်း နှင့် မအိသန္တာကို တို့၏ မင်္ဂလာဆွမ်းကပ်နှင့် ဧည့်ခံပွဲ အခမ်းအနား',
+      'LOCATION:မတ္တရာမြို့၊ အမှတ် (၄) ကူးတို့ဆိပ်ရပ်၊ (ဦးတင်အောင်ကို) + ဒေါ်မော် နေအိမ်မင်္ဂလာမဏ္ဍပ်',
       'END:VEVENT',
       'END:VCALENDAR'
     ].join('\r\n');
@@ -534,6 +534,44 @@
     document.body.removeChild(a);
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     showToast('ပွဲရက်ကို ဖုန်းပြက္ခဒိန် (.ics) အဖြစ် သိမ်းဆည်းပြီးပါပြီ');
+  };
+
+
+  // ---------- 14. FAQ Accordion & RSVP Attend Toggle ----------
+  let rsvpAttending = true;
+  window.setRsvpAttend = function(yes) {
+    rsvpAttending = !!yes;
+    const bY = document.getElementById('btnAttendYes');
+    const bN = document.getElementById('btnAttendNo');
+    if (bY) bY.classList.toggle('active', rsvpAttending);
+    if (bN) bN.classList.toggle('active', !rsvpAttending);
+  };
+
+  window.toggleFaqItem = function(btn) {
+    if (btn && btn.parentElement) btn.parentElement.classList.toggle('open');
+  };
+
+  // Override submitWish to support Attend Toggle + Guest Count (၁ ဦး ~ ၅ ဦး)
+  window.submitWish = function(e) {
+    e.preventDefault();
+    const nameEl = document.getElementById('wishName');
+    const countEl = document.getElementById('wishCount');
+    const msgEl = document.getElementById('wishMsg');
+    if (!nameEl || !nameEl.value.trim()) return;
+    const countTxt = countEl ? countEl.value : '၁ ဦး';
+    const statusTxt = rsvpAttending ? ('✓ တက်ရောက်ပါမည် (' + countTxt + ')') : 'မတက်ရောက်နိုင်ပါ';
+    let saved = [];
+    try { saved = JSON.parse(localStorage.getItem('mm_wedding_wishes_v1') || '[]'); } catch(err) {}
+    saved.unshift({
+      name: nameEl.value.trim(),
+      attend: statusTxt,
+      msg: (msgEl && msgEl.value.trim()) ? msgEl.value.trim() : 'မင်္ဂလာဆုမွန်ကောင်း ပို့သအပ်ပါသည်။'
+    });
+    try { localStorage.setItem('mm_wedding_wishes_v1', JSON.stringify(saved.slice(0, 20))); } catch(err) {}
+    nameEl.value = '';
+    if (msgEl) msgEl.value = '';
+    renderWishes();
+    showToast('အကြောင်းပြန်ပေးသည့်အတွက် ကျေးဇူးအထူးတင်ရှိပါသည် 💐');
   };
 
   // ---------- Boot ----------
