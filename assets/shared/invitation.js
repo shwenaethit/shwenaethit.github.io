@@ -9,15 +9,56 @@
 (function() {
   const cfg = window.INVITE_CONFIG || {};
 
+
+  const EVENT_LISTS = {
+    wedding: {
+      title: "မင်္ဂလာဆောင် နမူနာ (၈) မျိုး",
+      prefix: "theme",
+      wishesKey: "mm_wedding_wishes_v1",
+      defaultWishes: [
+        { name: "ဦးမင်းသူ နှင့် ဒေါ်သီတာ", attend: "တက်ရောက်ပါမည်", msg: "မောင်အေးချမ်းမင်း နှင့် မအိသန္တာကိုတို့ နှစ်ဦးသား သက်ဆုံးတိုင် ချစ်ခင်ကြင်နာစွာဖြင့် ရွှေလက်တွဲ မြဲကြပါစေ။" },
+        { name: "ကိုဇော်လင်းထွန်း", attend: "တက်ရောက်ပါမည်", msg: "မင်္ဂလာရက်မြတ်မှစ၍ စိတ်ချမ်းသာ ကိုယ်ကျန်းမာစွာဖြင့် ပျော်ရွှင်သော အိမ်ထောင်သည်ဘဝကို ပိုင်ဆိုင်နိုင်ကြပါစေ။" }
+      ]
+    },
+    shinbyu: {
+      title: "ရှင်ပြု၊ နားသ နမူနာ (၈) မျိုး",
+      prefix: "shinbyu",
+      wishesKey: "mm_shinbyu_wishes_v1",
+      defaultWishes: [
+        { name: "ဦးကျော်ဇင် နှင့် ဒေါ်မေသန်း", attend: "ကြွရောက်ချီးမြှင့်ပါမည်", msg: "မွန်မြတ်သော ရှင်ပြု၊ နားသ အလှူတော်မင်္ဂလာအတွက် ဝမ်းမြောက်ဝမ်းသာ သာဓု၊ သာဓု၊ သာဓု ခေါ်ဆိုအပ်ပါသည်။" },
+        { name: "ကိုသက်နိုင် နှင့် မိသားစု", attend: "အဝေးမှ သာဓုခေါ်ဆိုပါသည်", msg: "သာသနာ့ဘောင်သို့ ဝင်ရောက်မည့် ရှင်သာမဏေလောင်းနှင့် မိသားစုအပေါင်း ဘေးရန်ကင်းရှင်း ကျန်းမာချမ်းသာကြပါစေ။" }
+      ]
+    },
+    soonkat: {
+      title: "မင်္ဂလာဆွမ်းကပ် နမူနာ (၈) မျိုး",
+      prefix: "soonkat",
+      wishesKey: "mm_soonkat_wishes_v1",
+      defaultWishes: [
+        { name: "ဒေါ်ခင်မာလာ နှင့် မိသားစု", attend: "ကြွရောက်ပါမည်", msg: "မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော်အတွက် သာဓု၊ သာဓု၊ သာဓု ခေါ်ဆိုပါသည်။ ကျက်သရေမင်္ဂလာအပေါင်းနှင့် ပြည့်စုံကြပါစေ။" },
+        { name: "ကိုမင်းခန့်", attend: "အဝေးမှ သာဓုခေါ်ဆိုပါသည်", msg: "ကောင်းမှုကုသိုလ်အကျိုးကြောင့် လိုအင်ဆန္ဒအဝဝ ပြည့်ဝပြီး အေးချမ်းသာယာကြပါစေ။" }
+      ]
+    },
+    birthday: {
+      title: "မွေးနေ့ဖိတ်စာ နမူနာ (၈) မျိုး",
+      prefix: "birthday",
+      wishesKey: "mm_birthday_wishes_v1",
+      defaultWishes: [
+        { name: "မဆုမြတ်နိုး", attend: "တက်ရောက်ပါမည်", msg: "Happy Birthday ပါ သူငယ်ချင်းရေ! မွေးနေ့မှစ၍ နောင်နှစ်ပေါင်းများစွာတိုင် စိတ်ချမ်းသာ ကိုယ်ကျန်းမာပြီး လိုရာဆန္ဒတွေ ပြည့်ဝပါစေ။" },
+        { name: "ကိုအာကာ နှင့် သူငယ်ချင်းများ", attend: "တက်ရောက်ပါမည်", msg: "ပျော်ရွှင်ဖွယ် မွေးနေ့ရက်မြတ်ဖြစ်ပါစေ! ညနေပွဲမှာ ဆုံကြမယ်နော်။" }
+      ]
+    }
+  };
+  const activeEv = EVENT_LISTS[cfg.eventType || "wedding"] || EVENT_LISTS.wedding;
+
   const ALL_THEMES = [
-    { num: "01", file: "theme-01-royal-gold.html", mm: "ရွှေမြန်မာ ဂန္ထဝင်", en: "Royal Burmese Gold", dot: "#7A1220" },
-    { num: "02", file: "theme-02-sage-botanical.html", mm: "သဘာဝ စိမ်းနုရောင်", en: "Sage Green & Botanical", dot: "#4F6D54" },
-    { num: "03", file: "theme-03-dusty-rose.html", mm: "နှင်းဆီဖျော့ ရိုမန်းတစ်", en: "Dusty Rose & Blush", dot: "#B36372" },
-    { num: "04", file: "theme-04-classic-ivory.html", mm: "ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်", en: "Classic Ivory & Champagne", dot: "#C8AA76" },
-    { num: "05", file: "theme-05-emerald-luxury.html", mm: "မြစိမ်းနှင့် ရွှေရောင်", en: "Emerald & Gold Luxury", dot: "#0B3B2E" },
-    { num: "06", file: "theme-06-navy-celestial.html", mm: "နက်ပြာရောင် ခေတ်မီဟန်", en: "Navy Blue & Silver Gold", dot: "#16284C" },
-    { num: "07", file: "theme-07-terracotta-bagan.html", mm: "အုတ်ကြွပ်ရောင် နွေးထွေးဟန်", en: "Terracotta & Bagan Rust", dot: "#A6462E" },
-    { num: "08", file: "theme-08-pastel-lavender.html", mm: "ခရမ်းနုရောင် စိတ်ကူးယဉ်", en: "Pastel Lavender & Lilac", dot: "#8B6BAF" }
+    { num: "01", file: activeEv.prefix + "-01-royal-gold.html", mm: "ရွှေမြန်မာ ဂန္ထဝင်", en: "Royal Burmese Gold", dot: "#7A1220" },
+    { num: "02", file: activeEv.prefix + "-02-sage-botanical.html", mm: "သဘာဝ စိမ်းနုရောင်", en: "Sage Green & Botanical", dot: "#4F6D54" },
+    { num: "03", file: activeEv.prefix + "-03-dusty-rose.html", mm: "နှင်းဆီဖျော့ ရိုမန်းတစ်", en: "Dusty Rose & Blush", dot: "#B36372" },
+    { num: "04", file: activeEv.prefix + "-04-classic-ivory.html", mm: "ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်", en: "Classic Ivory & Champagne", dot: "#C8AA76" },
+    { num: "05", file: activeEv.prefix + "-05-emerald-luxury.html", mm: "မြစိမ်းနှင့် ရွှေရောင်", en: "Emerald & Gold Luxury", dot: "#0B3B2E" },
+    { num: "06", file: activeEv.prefix + "-06-navy-celestial.html", mm: "နက်ပြာရောင် ခေတ်မီဟန်", en: "Navy Blue & Silver Gold", dot: "#16284C" },
+    { num: "07", file: activeEv.prefix + "-07-terracotta-bagan.html", mm: "အုတ်ကြွပ်ရောင် နွေးထွေးဟန်", en: "Terracotta & Bagan Rust", dot: "#A6462E" },
+    { num: "08", file: activeEv.prefix + "-08-pastel-lavender.html", mm: "ခရမ်းနုရောင် စိတ်ကူးယဉ်", en: "Pastel Lavender & Lilac", dot: "#8B6BAF" }
   ];
 
   // ---------- 1. Burmese Numeral Helper ----------
@@ -365,8 +406,8 @@
     const list = document.getElementById('wishesList');
     if (!list) return;
     let saved = [];
-    try { saved = JSON.parse(localStorage.getItem('mm_wedding_wishes_v1') || '[]'); } catch(e) {}
-    const all = [...saved, ...DEFAULT_WISHES];
+    try { saved = JSON.parse(localStorage.getItem(activeEv.wishesKey) || '[]'); } catch(e) {}
+    const all = [...saved, ...activeEv.defaultWishes];
     list.innerHTML = all.map(w => `
       <div class="wish-item">
         <div class="wish-head">
@@ -389,9 +430,9 @@
     const msgEl = document.getElementById('wishMsg');
     if (!nameEl.value.trim() || !msgEl.value.trim()) return;
     let saved = [];
-    try { saved = JSON.parse(localStorage.getItem('mm_wedding_wishes_v1') || '[]'); } catch(err) {}
+    try { saved = JSON.parse(localStorage.getItem(activeEv.wishesKey) || '[]'); } catch(err) {}
     saved.unshift({ name: nameEl.value.trim(), attend: attendEl.value, msg: msgEl.value.trim() });
-    try { localStorage.setItem('mm_wedding_wishes_v1', JSON.stringify(saved.slice(0, 12))); } catch(err) {}
+    try { localStorage.setItem(activeEv.wishesKey, JSON.stringify(saved.slice(0, 12))); } catch(err) {}
     nameEl.value = '';
     msgEl.value = '';
     renderWishes();
@@ -433,7 +474,7 @@
       </button>
       <div class="demo-drawer" id="demoDrawer">
         <div class="demo-drawer-head">
-          <span>မင်္ဂလာဆောင်ဖိတ်စာ နမူနာ (၈) မျိုး</span>
+          <span>${activeEv.title}</span>
           <button id="demoClose" aria-label="Close">&times;</button>
         </div>
         <div class="demo-drawer-list">
@@ -513,14 +554,14 @@
     const ics = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//Digital Invitation Studio//Wedding//MY',
+      'PRODID:-//Shwe Nae Thit Studio//Invitation//MY',
       'CALSCALE:GREGORIAN',
       'BEGIN:VEVENT',
-      'DTSTART:20261205T003000Z',
-      'DTEND:20261205T043000Z',
-      'SUMMARY:မင်္ဂလာဆွမ်းကပ် ဖိတ်ကြားလွှာ - မောင်အေးချမ်းမင်း နှင့် မအိသန္တာကို',
-      'DESCRIPTION:မောင်အေးချမ်းမင်း နှင့် မအိသန္တာကို တို့၏ မင်္ဂလာဆွမ်းကပ်နှင့် ဧည့်ခံပွဲ အခမ်းအနား',
-      'LOCATION:မတ္တရာမြို့၊ အမှတ် (၄) ကူးတို့ဆိပ်ရပ်၊ (ဦးတင်အောင်ကို) + ဒေါ်မော် နေအိမ်မင်္ဂလာမဏ္ဍပ်',
+      'DTSTART:' + (cfg.icsStart || '20261205T003000Z'),
+      'DTEND:' + (cfg.icsEnd || '20261205T043000Z'),
+      'SUMMARY:' + (cfg.icsSummary || 'မင်္ဂလာဆွမ်းကပ် ဖိတ်ကြားလွှာ - မောင်အေးချမ်းမင်း နှင့် မအိသန္တာကို'),
+      'DESCRIPTION:' + (cfg.icsDesc || 'မောင်အေးချမ်းမင်း နှင့် မအိသန္တာကို တို့၏ မင်္ဂလာဆွမ်းကပ်နှင့် ဧည့်ခံပွဲ အခမ်းအနား'),
+      'LOCATION:' + (cfg.icsLoc || 'မတ္တရာမြို့၊ အမှတ် (၄) ကူးတို့ဆိပ်ရပ်၊ (ဦးတင်အောင်ကို) + ဒေါ်မော် နေအိမ်မင်္ဂလာမဏ္ဍပ်'),
       'END:VEVENT',
       'END:VCALENDAR'
     ].join('\r\n');
@@ -561,13 +602,13 @@
     const countTxt = countEl ? countEl.value : '၁ ဦး';
     const statusTxt = rsvpAttending ? ('✓ တက်ရောက်ပါမည် (' + countTxt + ')') : 'မတက်ရောက်နိုင်ပါ';
     let saved = [];
-    try { saved = JSON.parse(localStorage.getItem('mm_wedding_wishes_v1') || '[]'); } catch(err) {}
+    try { saved = JSON.parse(localStorage.getItem(activeEv.wishesKey) || '[]'); } catch(err) {}
     saved.unshift({
       name: nameEl.value.trim(),
       attend: statusTxt,
       msg: (msgEl && msgEl.value.trim()) ? msgEl.value.trim() : 'မင်္ဂလာဆုမွန်ကောင်း ပို့သအပ်ပါသည်။'
     });
-    try { localStorage.setItem('mm_wedding_wishes_v1', JSON.stringify(saved.slice(0, 20))); } catch(err) {}
+    try { localStorage.setItem(activeEv.wishesKey, JSON.stringify(saved.slice(0, 20))); } catch(err) {}
     nameEl.value = '';
     if (msgEl) msgEl.value = '';
     renderWishes();

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော် ဖိတ်ကြားလွှာ — ခရမ်းနုရောင် စိတ်ကူးယဉ် (Pastel Lavender & Lilac)</title>
+  <meta name="description" content="၂၀၂၇ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၇ ရက် (တနင်္ဂနွေနေ့) · ဦးမြတ်မင်းထွန်း + ဒေါ်ခင်နှင်းဝေ မိသားစု၏ မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော်">
+
+  <!-- Open Graph / Facebook / Messenger / Viber Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shwenaethit.github.io/soonkat-08-pastel-lavender.html">
+  <meta property="og:title" content="မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော် ဖိတ်ကြားလွှာ — ခရမ်းနုရောင် စိတ်ကူးယဉ်">
+  <meta property="og:description" content="၂၀၂၇ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၇ ရက် (တနင်္ဂနွေနေ့) · ဦးမြတ်မင်းထွန်း + ဒေါ်ခင်နှင်းဝေ မိသားစု၏ မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော်">
+  <meta property="og:image" content="https://shwenaethit.github.io/assets/og/og-soonkat-08.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော် ဖိတ်ကြားလွှာ — ခရမ်းနုရောင် စိတ်ကူးယဉ်">
+  <meta name="twitter:description" content="၂၀၂၇ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၇ ရက် (တနင်္ဂနွေနေ့) · ဦးမြတ်မင်းထွန်း + ဒေါ်ခင်နှင်းဝေ မိသားစု၏ မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော်">
+  <meta name="twitter:image" content="https://shwenaethit.github.io/assets/og/og-soonkat-08.jpg">
+
+  <link rel="stylesheet" href="assets/shared/base.css">
+  <style>
+    :root {
+      
+          --page-bg: #E1D5EE;
+          --shell-bg: #F5EFFB;
+          --inner-bg: linear-gradient(165deg, #FDFBFF 0%, #F3ECFA 55%, #EAF1FA 100%);
+          --ink: #3E2857;
+          --ink-muted: #70588A;
+          --heading: #4E2F70;
+          --accent: #8665AB;
+          --accent-ink: #FFFFFF;
+          --frame-border: 1.5px solid #C3AEDB;
+          --frame-inner-border: 1px solid rgba(196,157,168,0.45);
+          --frame-radius: 30px;
+          --hero-border: 4px solid #FFFFFF;
+          --hero-radius: 50% 50% 24px 24px / 32% 32% 24px 24px;
+          --hero-shadow: 0 16px 38px rgba(134,101,171,0.2);
+          --hero-height: 325px;
+          --card-bg: rgba(255,255,255,0.82);
+          --card-border: 1px solid #DFD2EE;
+          --card-radius: 24px;
+          --card-shadow: 0 10px 28px rgba(134,101,171,0.09);
+          --card-blur: blur(8px);
+          --soft-tint: rgba(134,101,171,0.08);
+          --border-soft: #D8C7EA;
+          --cd-bg: rgba(255,255,255,0.92);
+          --cd-radius: 18px;
+          --btn-bg: linear-gradient(135deg, #8665AB, #B08EC7);
+          --btn-radius: 999px;
+          --pill-bg: #ECE3F6;
+          --input-bg: #FFFFFF;
+          --cover-bg: linear-gradient(155deg, #EFE5FA 0%, #DDE8F7 100%);
+          --cover-card: rgba(255,255,255,0.92);
+          --cover-border: 1.5px solid #B79BD4;
+          --cover-radius: 30px;
+          --cover-img-radius: 22px;
+          --ctrl-bg: rgba(255,255,255,0.95);
+        
+    }
+    
+          .hero-media-frame { outline: 2px solid rgba(183,155,212,0.55); outline-offset: 5px; }
+        
+  </style>
+</head>
+<body class="locked">
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Opening Envelope / Gate Screen -->
+  <div class="opening-cover anim-zoom" id="openingCover">
+    
+    <div class="cover-inner">
+      <div class="kicker font-en">THEME 08 • PASTEL LAVENDER & LILAC</div>
+      <div class="mm-heading" style="font-size:17.5px; margin-bottom:4px;">မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော် ဖိတ်ကြားလွှာ</div>
+      <img src="assets/og/og-soonkat-08.jpg" alt="Cover" class="cover-photo">
+      <div class="couple-title" style="font-size:20px;">ဦးမြတ်မင်းထွန်း + ဒေါ်ခင်နှင်းဝေ မိသားစု</div>
+      <p style="font-size:13px; color:var(--ink-muted); margin-top:4px;">၂၀၂၇ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၇ ရက် (တနင်္ဂနွေနေ့)</p>
+      <div class="guest-plaque" id="guestGreeting"><span class="guest-to-label">ချစ်ခင်လေးစားရပါသော</span><strong class="guest-to-name">ဧည့်သည်တော် နှင့် မိသားစု ထံသို့</strong></div>
+      <button class="open-seal-btn" onclick="openInvitation()">✦ ဆွမ်းကပ်ဖိတ်စာ ဖွင့်ကြည့်ရန်</button>
+    </div>
+  </div>
+
+  <!-- Main Luxury Invitation Shell -->
+  <main class="invite-shell">
+    <div class="page-frame">
+      <div class="corner-orn corner-tl"><svg viewBox="0 0 110 110" class="svg-corner" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.6" stroke-linecap="round">
+            <path d="M12,92 C12,36 36,12 92,12" opacity="0.75"/>
+            <path d="M22,22 C38,16 50,28 42,42 C28,50 16,38 22,22 Z" fill="#8665AB" fill-opacity="0.16"/>
+            <path d="M48,24 C60,16 74,24 66,36 C60,44 50,38 54,32" stroke="#C49DA8"/>
+            <path d="M24,48 C16,60 24,74 36,66 C44,60 38,50 32,54" stroke="#C49DA8"/>
+            <circle cx="32" cy="32" r="2.8" fill="#8665AB"/>
+          </g>
+        </svg></div>
+      <div class="corner-orn corner-tr"><svg viewBox="0 0 110 110" class="svg-corner" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.6" stroke-linecap="round">
+            <path d="M12,92 C12,36 36,12 92,12" opacity="0.75"/>
+            <path d="M22,22 C38,16 50,28 42,42 C28,50 16,38 22,22 Z" fill="#8665AB" fill-opacity="0.16"/>
+            <path d="M48,24 C60,16 74,24 66,36 C60,44 50,38 54,32" stroke="#C49DA8"/>
+            <path d="M24,48 C16,60 24,74 36,66 C44,60 38,50 32,54" stroke="#C49DA8"/>
+            <circle cx="32" cy="32" r="2.8" fill="#8665AB"/>
+          </g>
+        </svg></div>
+      <div class="corner-orn corner-bl"><svg viewBox="0 0 110 110" class="svg-corner" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.6" stroke-linecap="round">
+            <path d="M12,92 C12,36 36,12 92,12" opacity="0.75"/>
+            <path d="M22,22 C38,16 50,28 42,42 C28,50 16,38 22,22 Z" fill="#8665AB" fill-opacity="0.16"/>
+            <path d="M48,24 C60,16 74,24 66,36 C60,44 50,38 54,32" stroke="#C49DA8"/>
+            <path d="M24,48 C16,60 24,74 36,66 C44,60 38,50 32,54" stroke="#C49DA8"/>
+            <circle cx="32" cy="32" r="2.8" fill="#8665AB"/>
+          </g>
+        </svg></div>
+      <div class="corner-orn corner-br"><svg viewBox="0 0 110 110" class="svg-corner" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.6" stroke-linecap="round">
+            <path d="M12,92 C12,36 36,12 92,12" opacity="0.75"/>
+            <path d="M22,22 C38,16 50,28 42,42 C28,50 16,38 22,22 Z" fill="#8665AB" fill-opacity="0.16"/>
+            <path d="M48,24 C60,16 74,24 66,36 C60,44 50,38 54,32" stroke="#C49DA8"/>
+            <path d="M24,48 C16,60 24,74 36,66 C44,60 38,50 32,54" stroke="#C49DA8"/>
+            <circle cx="32" cy="32" r="2.8" fill="#8665AB"/>
+          </g>
+        </svg></div>
+
+      <!-- SECTION 1: HERO -->
+      <section class="inv-section reveal visible">
+        <svg viewBox="0 0 360 80" class="svg-crown" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.6" stroke-linecap="round">
+            <path d="M40,56 C70,42 104,54 134,38 C152,28 166,40 180,26 C194,40 208,28 226,38 C256,54 290,42 320,56"/>
+            <path d="M180,10 C190,22 190,36 180,46 C170,36 170,22 180,10 Z" fill="#8665AB" fill-opacity="0.24"/>
+            <path d="M166,28 C154,24 148,36 160,44 M194,28 C206,24 212,36 200,44" stroke="#C49DA8"/>
+            <circle cx="180" cy="28" r="3" fill="#C49DA8" stroke="#C49DA8"/>
+            <circle cx="122" cy="46" r="2.2" fill="#8665AB"/><circle cx="238" cy="46" r="2.2" fill="#8665AB"/>
+          </g>
+        </svg>
+        <div class="kicker font-en">MERIT-MAKING & ALMS-OFFERING • PASTEL LAVENDER & LILAC</div>
+        <h1 class="mm-heading">မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော် ဖိတ်ကြားလွှာ</h1>
+
+        <div class="theme-card" style="padding:24px 16px; margin:12px auto 16px;">
+          <svg viewBox="0 0 220 150" style="width:190px;height:130px;margin:0 auto;display:block;" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="110" cy="75" r="62" stroke-dasharray="4 4" opacity="0.6"/>
+            <path d="M110,22 C128,46 130,82 110,104 C90,82 92,46 110,22 Z" fill="var(--accent)" fill-opacity="0.22"/>
+            <path d="M62,48 C84,54 96,74 96,104 C74,98 60,76 62,48 Z" fill="var(--accent)" fill-opacity="0.12"/>
+            <path d="M158,48 C136,54 124,74 124,104 C146,98 160,76 158,48 Z" fill="var(--accent)" fill-opacity="0.12"/>
+            <line x1="54" y1="114" x2="166" y2="114" stroke-width="2.4"/>
+            <circle cx="110" cy="64" r="5" fill="var(--accent)"/>
+          </g>
+        </svg>
+          <div style="font-size:12px; color:var(--ink-muted); margin-top:8px;">✦ အော်ဒါမှာယူပါက ဤနေရာတွင် ကိုယ်ပိုင်ဓာတ်ပုံ / ဗီဒီယို ထည့်သွင်းပေးပါမည်</div>
+        </div>
+
+        <div class="couple-title" style="font-size:24px;">ဦးမြတ်မင်းထွန်း <span class='couple-amp'>+</span> ဒေါ်ခင်နှင်းဝေ</div>
+        <div class="en-script" style="font-size:18px; margin-bottom:4px;">Merit-Making &amp; Alms-Offering Ceremony</div>
+        <div style="font-size:13px; font-weight:700; color:var(--heading);">၁၃၈၈ ခုနှစ်၊ တပို့တွဲလဆန်း (၁) ရက်</div>
+        <div style="font-size:12.5px; color:var(--ink-muted);">၂၀၂၇ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၇ ရက် (တနင်္ဂနွေနေ့)</div>
+        <p style="font-size:13.5px; color:var(--ink-muted); max-width:370px; margin:8px auto 0;">“ပရိတ်တရားတော်သံနှင့်အတူ ကျက်သရေမင်္ဂလာအပေါင်း ပြည့်စုံစေသော်ဝ်”</p>
+        <svg viewBox="0 0 320 34" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.5" stroke-linecap="round">
+            <path d="M20,17 C60,11 95,23 132,17 M188,17 C225,23 260,11 300,17" opacity="0.7"/>
+            <circle cx="160" cy="17" r="9" fill="#8665AB" fill-opacity="0.18"/>
+            <circle cx="160" cy="17" r="3.5" fill="#C49DA8" stroke="#C49DA8"/>
+            <circle cx="142" cy="17" r="2" fill="#8665AB"/><circle cx="178" cy="17" r="2" fill="#8665AB"/>
+          </g>
+        </svg>
+      </section>
+
+      <!-- SECTION 2: INVITATION & HOSTS -->
+      <section class="inv-section reveal" id="invitation">
+        <div class="theme-card">
+          <div class="kicker font-en">YOU ARE CORDIALLY INVITED</div>
+          <h2 class="mm-heading" style="font-size:18.5px;">မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော် ဖိတ်ကြားလွှာ</h2>
+          <p style="font-size:13.8px; color:var(--ink); margin:8px 0 18px; line-height:1.85;">မိသားစုအပေါင်း ဘေးရန်ကင်းရှင်း ကျန်းမာချမ်းသာစေရန်နှင့် ကျက်သရေမင်္ဂလာအပေါင်း ပြည့်စုံစေရန် ရည်စူး၍ ပင့်သံဃာတော် အရှင်သူမြတ်များအား <strong>“မင်္ဂလာဦး ဆွမ်းကပ်လှူခြင်းနှင့် ပရိတ်တရားတော်နာ”</strong> အခမ်းအနား ကျင်းပပြုလုပ်မည်ဖြစ်ပါသဖြင့် ကြွရောက်ချီးမြှင့်၍ သာဓုခေါ်ဆိုပေးပါရန် ခင်မင်လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။</p>
+          
+          <div class="person-block">
+            <div class="person-role">ကုသိုလ်ရှင် မိသားစု · Hosts</div>
+            <div class="person-name">ဦးမြတ်မင်းထွန်း + ဒေါ်ခင်နှင်းဝေ</div>
+            <div class="person-parents">သားသမီးများနှင့် မိသားစုဝင်များ (ရန်ကုန်မြို့)<br>မင်္ဂလာဦး ဆွမ်းကပ်နှင့် အိမ်သစ်တက် အလှူတော်မင်္ဂလာ</div>
+          </div>
+        
+        </div>
+      </section>
+
+      <!-- SECTION 3: SAVE THE DATE CALENDAR + COUNTDOWN -->
+      <section class="inv-section reveal" id="save-date">
+        <svg viewBox="0 0 320 34" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.5" stroke-linecap="round">
+            <path d="M20,17 C60,11 95,23 132,17 M188,17 C225,23 260,11 300,17" opacity="0.7"/>
+            <circle cx="160" cy="17" r="9" fill="#8665AB" fill-opacity="0.18"/>
+            <circle cx="160" cy="17" r="3.5" fill="#C49DA8" stroke="#C49DA8"/>
+            <circle cx="142" cy="17" r="2" fill="#8665AB"/><circle cx="178" cy="17" r="2" fill="#8665AB"/>
+          </g>
+        </svg>
+        <h2 class="mm-heading">မင်္ဂလာနေ့ရက်</h2>
+        <div class="en-script">Save the Date</div>
+
+        <div class="theme-card">
+          <div class="cal-month">ဖေဖော်ဝါရီလ ၂၀၂၇</div>
+          <div class="cal-grid">
+            <div class="cal-dow">နွေ</div><div class="cal-dow">လာ</div><div class="cal-dow">ဂါ</div><div class="cal-dow">ဟူး</div><div class="cal-dow">ကြာ</div><div class="cal-dow">သော</div><div class="cal-dow">နေ</div>
+            <div class="cal-day"></div><div class="cal-day">၁</div><div class="cal-day">၂</div><div class="cal-day">၃</div><div class="cal-day">၄</div><div class="cal-day">၅</div><div class="cal-day">၆</div><div class="cal-day active">၇</div><div class="cal-day">၈</div><div class="cal-day">၉</div><div class="cal-day">၁၀</div><div class="cal-day">၁၁</div><div class="cal-day">၁၂</div><div class="cal-day">၁၃</div><div class="cal-day">၁၄</div><div class="cal-day">၁၅</div><div class="cal-day">၁၆</div><div class="cal-day">၁၇</div><div class="cal-day">၁၈</div><div class="cal-day">၁၉</div><div class="cal-day">၂၀</div><div class="cal-day">၂၁</div><div class="cal-day">၂၂</div><div class="cal-day">၂၃</div><div class="cal-day">၂၄</div><div class="cal-day">၂၅</div><div class="cal-day">၂၆</div><div class="cal-day">၂၇</div><div class="cal-day">၂၈</div><div class="cal-day"></div><div class="cal-day"></div><div class="cal-day"></div><div class="cal-day"></div><div class="cal-day"></div><div class="cal-day"></div>
+          </div>
+          <div style="margin-top:16px; border-top:1px dashed var(--border-soft); padding-top:12px;">
+            <div style="font-size:13.5px; font-weight:700; color:var(--ink);">၁၃၈၈ ခုနှစ်၊ တပို့တွဲလဆန်း (၁) ရက်</div>
+            <div style="font-size:15px; font-weight:700; color:var(--heading); margin-top:2px;">နံနက် (၆:၀၀) နာရီမှ နေ့လည် (၁၁:၀၀) နာရီထိ</div>
+            <div style="font-size:13px; color:var(--ink-muted);">၂၀၂၇ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၇ ရက် (တနင်္ဂနွေနေ့)</div>
+          </div>
+        </div>
+
+        <div class="countdown-grid">
+          <div class="cd-box"><div class="cd-num" id="cdDays">၂၈</div><div class="cd-lbl">ရက်</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdHours">၀၆</div><div class="cd-lbl">နာရီ</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdMins">၄၂</div><div class="cd-lbl">မိနစ်</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdSecs">၁၅</div><div class="cd-lbl">စက္ကန့်</div></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: PROGRAMME -->
+      <section class="inv-section reveal" id="programme">
+        <svg viewBox="0 0 320 34" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.5" stroke-linecap="round">
+            <path d="M20,17 C60,11 95,23 132,17 M188,17 C225,23 260,11 300,17" opacity="0.7"/>
+            <circle cx="160" cy="17" r="9" fill="#8665AB" fill-opacity="0.18"/>
+            <circle cx="160" cy="17" r="3.5" fill="#C49DA8" stroke="#C49DA8"/>
+            <circle cx="142" cy="17" r="2" fill="#8665AB"/><circle cx="178" cy="17" r="2" fill="#8665AB"/>
+          </g>
+        </svg>
+        <div class="theme-card">
+          <h2 class="mm-heading" style="font-size:19px;">အခမ်းအနား အစီအစဉ်</h2>
+          <div class="en-script">Event Programme</div>
+          <div class="prog-grid">
+            <div class="prog-card"><div class="prog-time">နံနက် ၆:၀၀ နာရီ</div><div class="prog-name">ပင့်သံဃာတော် အရှင်သူမြတ်များအား အရုဏ်ဆွမ်း ဆက်ကပ်လှူဒါန်းခြင်း</div></div>
+            <div class="prog-card"><div class="prog-time">နံနက် ၇:၃၀ နာရီ</div><div class="prog-name">မင်္ဂလာပရိတ်တရားတော် နာယူ၍ ရေစက်သွန်းချ အမျှပေးဝေခြင်း</div></div>
+            <div class="prog-card"><div class="prog-time">နံနက် ၈:၀၀ – ၁၁:၀၀ နာရီ</div><div class="prog-name">ကြွရောက်လာသော ဆွေမျိုးမိတ်ဆွေများအား မင်္ဂလာနံနက်စာဖြင့် ဧည့်ခံကျွေးမွေးခြင်း</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: VENUE -->
+      <section class="inv-section reveal" id="venue">
+        <svg viewBox="0 0 320 34" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.5" stroke-linecap="round">
+            <path d="M20,17 C60,11 95,23 132,17 M188,17 C225,23 260,11 300,17" opacity="0.7"/>
+            <circle cx="160" cy="17" r="9" fill="#8665AB" fill-opacity="0.18"/>
+            <circle cx="160" cy="17" r="3.5" fill="#C49DA8" stroke="#C49DA8"/>
+            <circle cx="142" cy="17" r="2" fill="#8665AB"/><circle cx="178" cy="17" r="2" fill="#8665AB"/>
+          </g>
+        </svg>
+        <div class="theme-card">
+          <h2 class="mm-heading" style="font-size:19px;">ကျင်းပမည့်နေရာ</h2>
+          <div class="en-script">Venue &amp; Directions</div>
+          <div style="font-size:16.5px; font-weight:700; color:var(--heading); margin-bottom:4px;">ဦးမြတ်မင်းထွန်း + ဒေါ်ခင်နှင်းဝေ တို့၏ နေအိမ်</div>
+          <p style="font-size:13.5px; color:var(--ink-muted); margin-bottom:16px;">ရန်ကုန်မြို့ (နမူနာတည်နေရာ — အော်ဒါမှာယူပါက အစစ်အမှန်လိပ်စာနှင့် Google Maps ချိတ်ပေးပါမည်)</p>
+          <div style="display:flex; flex-wrap:wrap; gap:9px; justify-content:center;">
+            <a href="https://maps.google.com/?q=Yangon,Myanmar" target="_blank" rel="noopener" class="btn-primary">📍 မြေပုံကြည့်ရန်</a>
+            <button type="button" class="btn-outline" onclick="downloadCalendarICS()">⬇ .ics ပြက္ခဒိန်</button>
+            <a href="memories.html" class="btn-outline memory-wall-link">📸 ပွဲနေ့ Live Photo Wall</a>
+            <button type="button" class="btn-outline" onclick="toggleGiftModal(true)">❖ ကုသိုလ်ပါဝင်ရန် (နမူနာ)</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: DRESS CODE -->
+      <section class="inv-section reveal" id="dress-code">
+        <svg viewBox="0 0 320 34" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.5" stroke-linecap="round">
+            <path d="M20,17 C60,11 95,23 132,17 M188,17 C225,23 260,11 300,17" opacity="0.7"/>
+            <circle cx="160" cy="17" r="9" fill="#8665AB" fill-opacity="0.18"/>
+            <circle cx="160" cy="17" r="3.5" fill="#C49DA8" stroke="#C49DA8"/>
+            <circle cx="142" cy="17" r="2" fill="#8665AB"/><circle cx="178" cy="17" r="2" fill="#8665AB"/>
+          </g>
+        </svg>
+        <div class="theme-card">
+          <h2 class="mm-heading" style="font-size:19px;">ဝတ်စားဆင်ယင်မှု</h2>
+          <div class="en-script">Dress Code</div>
+          <p style="font-size:13.5px; color:var(--ink-muted);">မင်္ဂလာဆွမ်းကပ် အခမ်းအနားသို့ သပ်ရပ်ယဉ်ကျေးသော မြန်မာ့ရိုးရာဝတ်စုံများဖြင့် ကြွရောက်ချီးမြှင့်ပေးပါရန် မေတ္တာရပ်ခံအပ်ပါသည်။</p>
+          <div class="swatch-row">
+            <div class="swatch" style="background:#F3EAD8;"></div>
+            <div class="swatch" style="background:#DFC498;"></div>
+            <div class="swatch" style="background:#737E5D;"></div>
+            <div class="swatch" style="background:#8C243B;"></div>
+          </div>
+          <div class="dress-detail"><span>အမျိုးသား · Gentlemen</span>တိုက်ပုံ / ရှပ်အင်္ကျီ နှင့် ပုဆိုး</div>
+          <div class="dress-detail"><span>အမျိုးသမီး · Ladies</span>မြန်မာဝတ်စုံ ယဉ်ကျေးသိမ်မွေ့ဟန်</div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: FAQ -->
+      <section class="inv-section reveal" id="faq">
+        <svg viewBox="0 0 320 34" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.5" stroke-linecap="round">
+            <path d="M20,17 C60,11 95,23 132,17 M188,17 C225,23 260,11 300,17" opacity="0.7"/>
+            <circle cx="160" cy="17" r="9" fill="#8665AB" fill-opacity="0.18"/>
+            <circle cx="160" cy="17" r="3.5" fill="#C49DA8" stroke="#C49DA8"/>
+            <circle cx="142" cy="17" r="2" fill="#8665AB"/><circle cx="178" cy="17" r="2" fill="#8665AB"/>
+          </g>
+        </svg>
+        <h2 class="mm-heading">မေးလေ့ရှိသော မေးခွန်းများ</h2>
+        <div class="en-script">Questions &amp; Answers</div>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-btn" onclick="toggleFaqItem(this)">
+              <span>တရားနာ ရေစက်ချချိန် ဘယ်အချိန် ဖြစ်ပါသလဲ။</span><span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">နံနက် ၇:၃၀ နာရီတွင် ပင့်သံဃာတော်များထံမှ ပရိတ်တရားတော်နာယူ၍ ရေစက်သွန်းချ အမျှဝေပါမည်။</div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-btn" onclick="toggleFaqItem(this)">
+              <span>ဧည့်ခံကျွေးမွေးချိန် ဘယ်အချိန်အထိ ရှိပါသလဲ။</span><span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">နံနက် ၈:၀၀ နာရီမှ နေ့လည် ၁၁:၀၀ နာရီအထိ မင်္ဂလာနံနက်စာနှင့် အချိုပွဲများ တည်ခင်းဧည့်ခံပါမည်။</div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-btn" onclick="toggleFaqItem(this)">
+              <span>ကားရပ်နားရန် အဆင်ပြေပါသလား။</span><span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">နေအိမ်အနီးတွင် ကားရပ်နားနိုင်ရန် နေရာစီစဉ်ပေးထားပါသည်။</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8: RSVP & WISHES -->
+      <section class="inv-section reveal" id="rsvp">
+        <svg viewBox="0 0 320 34" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.5" stroke-linecap="round">
+            <path d="M20,17 C60,11 95,23 132,17 M188,17 C225,23 260,11 300,17" opacity="0.7"/>
+            <circle cx="160" cy="17" r="9" fill="#8665AB" fill-opacity="0.18"/>
+            <circle cx="160" cy="17" r="3.5" fill="#C49DA8" stroke="#C49DA8"/>
+            <circle cx="142" cy="17" r="2" fill="#8665AB"/><circle cx="178" cy="17" r="2" fill="#8665AB"/>
+          </g>
+        </svg>
+        <div class="theme-card">
+          <h2 class="mm-heading" style="font-size:18.5px;">သာဓုခေါ်ဆို၍ အကြောင်းပြန်ရန်</h2>
+          <div class="en-script" style="margin-bottom:6px;">RSVP &amp; Merit Wishes</div>
+          <p style="font-size:13px; color:var(--ink-muted); margin-bottom:12px;">မင်္ဂလာဆွမ်းကပ်အလှူတော်သို့ ကြွရောက်ချီးမြှင့်မည်ဖြစ်ကြောင်းနှင့် သာဓုခေါ်ဆို ဆုတောင်းစကားလေးများ ချန်ထားပေးပါရန် ဖိတ်ခေါ်အပ်ပါသည်။</p>
+          <form class="wish-form" onsubmit="submitWish(event)">
+            <input type="text" id="wishName" placeholder="သင့်အမည် ရေးထည့်ပါ..." required>
+            <div class="attend-toggle">
+              <button type="button" class="attend-btn active" id="btnAttendYes" onclick="setRsvpAttend(true)">✓ ကြွရောက်ပါမည်</button>
+              <button type="button" class="attend-btn" id="btnAttendNo" onclick="setRsvpAttend(false)">အဝေးမှ သာဓုခေါ်ဆိုပါသည်</button>
+            </div>
+            <select id="wishCount">
+              <option value="၁ ဦး">ဧည့်သည် · ၁ ဦး</option>
+              <option value="၂ ဦး">ဧည့်သည် · ၂ ဦး</option>
+              <option value="၃ ဦး">ဧည့်သည် · ၃ ဦး</option>
+              <option value="၄ ဦး">ဧည့်သည် · ၄ ဦး</option>
+              <option value="၅ ဦး">ဧည့်သည် · ၅ ဦး</option>
+            </select>
+            <textarea id="wishMsg" placeholder="ဆုတောင်းစကား / သာဓုခေါ်ဆိုစကား ရေးသားပေးပါ..."></textarea>
+            <button type="submit" class="btn-primary" style="width:100%;">အကြောင်းပြန်မည်</button>
+          </form>
+          <div class="wishes-list" id="wishesList"></div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <section class="inv-section reveal" style="padding-bottom:10px;">
+        <svg viewBox="0 0 320 34" class="svg-divider" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#8665AB" stroke-width="1.5" stroke-linecap="round">
+            <path d="M20,17 C60,11 95,23 132,17 M188,17 C225,23 260,11 300,17" opacity="0.7"/>
+            <circle cx="160" cy="17" r="9" fill="#8665AB" fill-opacity="0.18"/>
+            <circle cx="160" cy="17" r="3.5" fill="#C49DA8" stroke="#C49DA8"/>
+            <circle cx="142" cy="17" r="2" fill="#8665AB"/><circle cx="178" cy="17" r="2" fill="#8665AB"/>
+          </g>
+        </svg>
+        <p style="font-size:13.5px; color:var(--ink-muted);">သာဓု၊ သာဓု၊ သာဓု — ဦးမြတ်မင်းထွန်း + ဒေါ်ခင်နှင်းဝေ မိသားစု</p>
+        <p class="font-en" style="font-size:11px; color:var(--accent); margin-top:8px;">SHWE NAE THIT · THEME 08 · PASTEL LAVENDER & LILAC</p>
+      </section>
+    </div>
+  </main>
+
+  <div class="float-controls">
+    <button class="ctrl-btn" id="btnMusic" title="တေးဂီတ ဖွင့်/ပိတ်">♪</button>
+    <button class="ctrl-btn" id="btnAutoScroll" title="Auto-Scroll ဖွင့်/ပိတ်">↓</button>
+  </div>
+
+  <!-- Digital Gift / Merit Modal -->
+  <div class="modal-overlay" id="giftModal" onclick="if(event.target===this) toggleGiftModal(false)">
+    <div class="gift-box">
+      <button class="gift-close" onclick="toggleGiftModal(false)">&times;</button>
+      <div class="kicker font-en">DIGITAL GIFT / MERIT</div>
+      <h3 class="mm-heading" style="font-size:18px;">ကုသိုလ်ပါဝင်ရန် (နမူနာ)</h3>
+      <p style="font-size:13px; color:var(--ink-muted);">အဝေးရောက် မိတ်ဆွေများအတွက် KBZPay / WavePay QR စနစ် ထည့်သွင်းပေးနိုင်ပါသည်။</p>
+      <div class="gift-acc">
+        <div style="font-size:12.5px; color:var(--accent); font-weight:700;">KBZPay (နမူနာအကောင့်)</div>
+        <div style="font-size:20px; font-weight:700; margin:4px 0;">09-XXXX-XXXXX</div>
+        <div style="font-size:13px; color:var(--ink-muted);">Shwe Nae Thit Demo Account</div>
+      </div>
+      <button type="button" class="btn-primary" onclick="copyAccount('09-XXXX-XXXXX')">Copy ကူးယူရန်</button>
+    </div>
+  </div>
+
+  <script>
+    window.INVITE_CONFIG = {
+      eventType: "soonkat",
+      themeNum: "08",
+      weddingDateISO: "2027-02-07T06:00:00+06:30",
+      icsStart: "20270206T233000Z",
+      icsEnd: "20270207T043000Z",
+      icsSummary: "မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော် — ဦးမြတ်မင်းထွန်း + ဒေါ်ခင်နှင်းဝေ မိသားစု",
+      icsDesc: "မင်္ဂလာဦး ဆွမ်းကပ်အလှူတော်နှင့် ပရိတ်တရားတော်နာ အခမ်းအနား",
+      icsLoc: "မိသားစုနေအိမ်၊ ရန်ကုန်မြို့",
+      particleMode: "lavender",
+      particleColors: ["#B396D4", "#D3BEEB", "#C8DCF2"],
+      customMusicUrl: ""
+    };
+  </script>
+  <script src="assets/shared/invitation.js"></script>
+</body>
+</html>

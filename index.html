@@ -620,6 +620,21 @@
     .q-card p { font-size: 13.5px; color: var(--muted); }
     @media (max-width: 820px) { .lab-grid { grid-template-columns: 1fr; } }
 
+
+    .event-tabs {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 18px;
+    }
+    .etab {
+      border: 1.5px solid #D4B88A; background: #FFFDF8; color: var(--burgundy);
+      padding: 10px 20px; border-radius: 999px; font-family: inherit;
+      font-size: 14.5px; font-weight: 700; cursor: pointer; transition: all 0.2s;
+      box-shadow: 0 4px 12px rgba(42,30,23,0.05);
+    }
+    .etab.active, .etab:hover {
+      background: linear-gradient(135deg, #6A1422, #912032); color: #FFF8EB; border-color: #6A1422;
+      box-shadow: 0 8px 20px rgba(106,20,34,0.22);
+    }
+
   </style>
 </head>
 <body>
@@ -656,7 +671,7 @@
         </p>
         <div class="hero-actions">
           <a href="#contact" class="btn-main">✦ ဖိတ်စာ မှာမယ်</a>
-          <a href="#designs" class="btn-ghost">ဒီဇိုင်း ၈ မျိုး ကြည့်မယ် →</a>
+          <a href="#designs" class="btn-ghost">ဒီဇိုင်း ၃၂ မျိုး ကြည့်မယ် →</a>
         </div>
         <div class="trust-strip">
           <div class="trust-pill"><span>✦</span> ဧည့်သည်နာမည် စာအိတ်ပေါ်</div>
@@ -722,8 +737,8 @@
   <!-- WEDDING 8 DESIGNS GALLERY + LIVE GUEST NAME TESTER -->
   <section class="sec" id="designs">
     <div class="sec-head">
-      <div class="sec-kicker">WEDDING · 8 MYANMAR KANOTE DESIGNS</div>
-      <h2 class="sec-title">မင်္ဂလာဆောင် ဒီဇိုင်းနမူနာ (၈) မျိုး</h2>
+      <div class="sec-kicker">4 EVENT COLLECTIONS · 32 MYANMAR KANOTE DESIGNS</div>
+      <h2 class="sec-title">ပွဲအမျိုးအစား (၄) မျိုး · ဒီဇိုင်းနမူနာ (၃၂) မျိုး</h2>
       <p class="sec-desc">ဒီဇိုင်းတစ်ခုကို နှိပ်ပြီး စာအိတ်ဖွင့်ကြည့်ပါ။ အောက်ကအကွက်မှာ ကိုယ့်နာမည် ထည့်စမ်းကြည့်လို့လည်း ရပါတယ်။</p>
     </div>
 
@@ -732,6 +747,14 @@
       <label for="guestNameInput">✦ ဧည့်သည်နာမည် စမ်းထည့်ရန်:</label>
       <input type="text" id="guestNameInput" value="ကိုဇော် နှင့် မိသားစု" placeholder="ဥပမာ - ဦးမင်းသူ နှင့် မိသားစု">
       <div class="tester-note">ဒီနေရာမှာ နာမည်ရိုက်ထည့်လိုက်တာနဲ့ အပေါ်ကစာအိတ်မှာရော၊ အောက်က ဒီဇိုင်း (၈) မျိုးလုံး ဖွင့်ကြည့်တဲ့အခါမှာပါ သင့်နာမည် တန်းပေါ်လာပါမယ်။</div>
+    </div>
+
+    <!-- 4 Event Category Tabs -->
+    <div class="event-tabs" id="eventTabs">
+      <button type="button" class="etab active" onclick="selectEventType('wedding', this)">💍 မင်္ဂလာဆောင် (၈ မျိုး)</button>
+      <button type="button" class="etab" onclick="selectEventType('shinbyu', this)">🪷 ရှင်ပြု၊ နားသ (၈ မျိုး)</button>
+      <button type="button" class="etab" onclick="selectEventType('soonkat', this)">🙏 မင်္ဂလာဆွမ်းကပ် (၈ မျိုး)</button>
+      <button type="button" class="etab" onclick="selectEventType('birthday', this)">🎂 မွေးနေ့ဖိတ်စာ (၈ မျိုး)</button>
     </div>
 
     <!-- Category Filter -->
@@ -744,12 +767,11 @@
 
     <!-- 8 Cards -->
     <div class="designs-grid" id="designsGrid">
-      
-        <article class="design-card" data-cat="traditional">
+        <article class="design-card" data-ev="wedding" data-cat="traditional">
           <a href="theme-01-royal-gold.html" class="design-thumb theme-live-link" data-base="theme-01-royal-gold.html">
-            <img src="assets/og/og-theme-01.jpg" alt="ရွှေမြန်မာ ဂန္ထဝင်" loading="lazy">
+            <img src="assets/og/og-theme-01.jpg" alt="မင်္ဂလာဆောင် - ရွှေမြန်မာ ဂန္ထဝင်" loading="lazy">
             <span class="d-badge b-top">TOP</span>
-            <span class="d-cat">မြန်မာ့ရိုးရာ</span>
+            <span class="d-cat">မင်္ဂလာဆောင် · မြန်မာ့ရိုးရာ</span>
           </a>
           <div class="design-body">
             <div class="design-head">
@@ -762,16 +784,16 @@
             <p class="design-desc">ကုန်းဘောင်ခေတ် ပြာသာဒ်ကနုတ်မုခ်ဦးနှင့် ရွှေတံခါးနှစ်ချပ်ဖွင့် ဂန္ထဝင်ဟန်</p>
             <div class="design-btns">
               <a href="theme-01-royal-gold.html" class="btn-try theme-live-link" data-base="theme-01-royal-gold.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
-              <button type="button" class="btn-order-sm" onclick="orderTheme('01 - ရွှေမြန်မာ ဂန္ထဝင်')">မှာမယ်</button>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆောင် (01 - ရွှေမြန်မာ ဂန္ထဝင်)')">မှာမယ်</button>
             </div>
           </div>
         </article>
-    
-        <article class="design-card" data-cat="modern">
+
+        <article class="design-card" data-ev="wedding" data-cat="modern">
           <a href="theme-02-sage-botanical.html" class="design-thumb theme-live-link" data-base="theme-02-sage-botanical.html">
-            <img src="assets/og/og-theme-02.jpg" alt="သဘာဝ စိမ်းနုရောင်" loading="lazy">
+            <img src="assets/og/og-theme-02.jpg" alt="မင်္ဂလာဆောင် - သဘာဝ စိမ်းနုရောင်" loading="lazy">
             <span class="d-badge b-pop">POPULAR</span>
-            <span class="d-cat">နူးညံ့ ခေတ်မီ</span>
+            <span class="d-cat">မင်္ဂလာဆောင် · နူးညံ့ ခေတ်မီ</span>
           </a>
           <div class="design-body">
             <div class="design-head">
@@ -784,16 +806,16 @@
             <p class="design-desc">ယူကလစ်ရွက်နွယ် ပန်းကနုတ်များနှင့် အေးချမ်းလန်းဆန်းသော သဘာဝဟန်</p>
             <div class="design-btns">
               <a href="theme-02-sage-botanical.html" class="btn-try theme-live-link" data-base="theme-02-sage-botanical.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
-              <button type="button" class="btn-order-sm" onclick="orderTheme('02 - သဘာဝ စိမ်းနုရောင်')">မှာမယ်</button>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆောင် (02 - သဘာဝ စိမ်းနုရောင်)')">မှာမယ်</button>
             </div>
           </div>
         </article>
-    
-        <article class="design-card" data-cat="modern">
+
+        <article class="design-card" data-ev="wedding" data-cat="modern">
           <a href="theme-03-dusty-rose.html" class="design-thumb theme-live-link" data-base="theme-03-dusty-rose.html">
-            <img src="assets/og/og-theme-03.jpg" alt="နှင်းဆီဖျော့ ရိုမန်းတစ်" loading="lazy">
+            <img src="assets/og/og-theme-03.jpg" alt="မင်္ဂလာဆောင် - နှင်းဆီဖျော့ ရိုမန်းတစ်" loading="lazy">
             <span class="d-badge b-top">TOP</span>
-            <span class="d-cat">နူးညံ့ ခေတ်မီ</span>
+            <span class="d-cat">မင်္ဂလာဆောင် · နူးညံ့ ခေတ်မီ</span>
           </a>
           <div class="design-body">
             <div class="design-head">
@@ -803,19 +825,19 @@
               </div>
               <div class="swatch-group"><span class="swatch-dot" style="background:#FDF2F4"></span><span class="swatch-dot" style="background:#B76E79"></span><span class="swatch-dot" style="background:#D4A373"></span></div>
             </div>
-            <p class="design-desc">နှင်းဆီပန်းခက် ကနုတ်ဇာပန်းများနှင့် နူးညံ့ချိုမြိန်သော ရိုမန်းတစ်ဟန်</p>
+            <p class="design-desc">နှင်းဆီပန်းခက် ကနုတ်ဇာပန်းများနှင့် နူးညံ့ချိုမြိန်သော ကျက်သရေဟန်</p>
             <div class="design-btns">
               <a href="theme-03-dusty-rose.html" class="btn-try theme-live-link" data-base="theme-03-dusty-rose.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
-              <button type="button" class="btn-order-sm" onclick="orderTheme('03 - နှင်းဆီဖျော့ ရိုမန်းတစ်')">မှာမယ်</button>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆောင် (03 - နှင်းဆီဖျော့ ရိုမန်းတစ်)')">မှာမယ်</button>
             </div>
           </div>
         </article>
-    
-        <article class="design-card" data-cat="modern">
+
+        <article class="design-card" data-ev="wedding" data-cat="modern">
           <a href="theme-04-classic-ivory.html" class="design-thumb theme-live-link" data-base="theme-04-classic-ivory.html">
-            <img src="assets/og/og-theme-04.jpg" alt="ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်" loading="lazy">
+            <img src="assets/og/og-theme-04.jpg" alt="မင်္ဂလာဆောင် - ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်" loading="lazy">
             <span class="d-badge b-std">CLASSIC</span>
-            <span class="d-cat">နူးညံ့ ခေတ်မီ</span>
+            <span class="d-cat">မင်္ဂလာဆောင် · နူးညံ့ ခေတ်မီ</span>
           </a>
           <div class="design-body">
             <div class="design-head">
@@ -825,19 +847,19 @@
               </div>
               <div class="swatch-group"><span class="swatch-dot" style="background:#FAF6F0"></span><span class="swatch-dot" style="background:#E6D5B8"></span><span class="swatch-dot" style="background:#9E7B47"></span></div>
             </div>
-            <p class="design-desc">မျဉ်းနုကနုတ် အနားသတ်နှင့် A & E Monogram တံဆိပ် Luxury ဟန်</p>
+            <p class="design-desc">မျဉ်းနုကနုတ် အနားသတ်နှင့် သပ်ရပ်ခေတ်မီသော Luxury ဟန်</p>
             <div class="design-btns">
               <a href="theme-04-classic-ivory.html" class="btn-try theme-live-link" data-base="theme-04-classic-ivory.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
-              <button type="button" class="btn-order-sm" onclick="orderTheme('04 - ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်')">မှာမယ်</button>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆောင် (04 - ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်)')">မှာမယ်</button>
             </div>
           </div>
         </article>
-    
-        <article class="design-card" data-cat="luxury">
+
+        <article class="design-card" data-ev="wedding" data-cat="luxury">
           <a href="theme-05-emerald-luxury.html" class="design-thumb theme-live-link" data-base="theme-05-emerald-luxury.html">
-            <img src="assets/og/og-theme-05.jpg" alt="မြစိမ်းနှင့် ရွှေရောင်" loading="lazy">
+            <img src="assets/og/og-theme-05.jpg" alt="မင်္ဂလာဆောင် - မြစိမ်းနှင့် ရွှေရောင်" loading="lazy">
             <span class="d-badge b-lux">LUXURY</span>
-            <span class="d-cat">ညနေခင်း Luxury</span>
+            <span class="d-cat">မင်္ဂလာဆောင် · ညနေခင်း Luxury</span>
           </a>
           <div class="design-body">
             <div class="design-head">
@@ -850,16 +872,16 @@
             <p class="design-desc">မြစိမ်းရင့်နောက်ခံပေါ်မှ ရွှေဇဝါယွန်းထည်ကနုတ် တော်ဝင်ခမ်းနားဟန်</p>
             <div class="design-btns">
               <a href="theme-05-emerald-luxury.html" class="btn-try theme-live-link" data-base="theme-05-emerald-luxury.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
-              <button type="button" class="btn-order-sm" onclick="orderTheme('05 - မြစိမ်းနှင့် ရွှေရောင်')">မှာမယ်</button>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆောင် (05 - မြစိမ်းနှင့် ရွှေရောင်)')">မှာမယ်</button>
             </div>
           </div>
         </article>
-    
-        <article class="design-card" data-cat="luxury">
+
+        <article class="design-card" data-ev="wedding" data-cat="luxury">
           <a href="theme-06-navy-celestial.html" class="design-thumb theme-live-link" data-base="theme-06-navy-celestial.html">
-            <img src="assets/og/og-theme-06.jpg" alt="နက်ပြာရောင် ခေတ်မီဟန်" loading="lazy">
+            <img src="assets/og/og-theme-06.jpg" alt="မင်္ဂလာဆောင် - နက်ပြာရောင် ခေတ်မီဟန်" loading="lazy">
             <span class="d-badge b-new">NEW</span>
-            <span class="d-cat">ညနေခင်း Luxury</span>
+            <span class="d-cat">မင်္ဂလာဆောင် · ညနေခင်း Luxury</span>
           </a>
           <div class="design-body">
             <div class="design-head">
@@ -869,19 +891,19 @@
               </div>
               <div class="swatch-group"><span class="swatch-dot" style="background:#0E1B36"></span><span class="swatch-dot" style="background:#DFC07C"></span><span class="swatch-dot" style="background:#DCE4F2"></span></div>
             </div>
-            <p class="design-desc">ကြယ်တာရာ ငွေရွှေကနုတ်နှင့် ခံ့ညားတည်ငြိမ်သော ညနေခင်း ဧည့်ခံပွဲဟန်</p>
+            <p class="design-desc">ကြယ်တာရာ ငွေရွှေကနုတ်နှင့် ခံ့ညားတည်ငြိမ်သော ခေတ်မီဟန်</p>
             <div class="design-btns">
               <a href="theme-06-navy-celestial.html" class="btn-try theme-live-link" data-base="theme-06-navy-celestial.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
-              <button type="button" class="btn-order-sm" onclick="orderTheme('06 - နက်ပြာရောင် ခေတ်မီဟန်')">မှာမယ်</button>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆောင် (06 - နက်ပြာရောင် ခေတ်မီဟန်)')">မှာမယ်</button>
             </div>
           </div>
         </article>
-    
-        <article class="design-card" data-cat="traditional">
+
+        <article class="design-card" data-ev="wedding" data-cat="traditional">
           <a href="theme-07-terracotta-bagan.html" class="design-thumb theme-live-link" data-base="theme-07-terracotta-bagan.html">
-            <img src="assets/og/og-theme-07.jpg" alt="အုတ်ကြွပ်ရောင် နွေးထွေးဟန်" loading="lazy">
+            <img src="assets/og/og-theme-07.jpg" alt="မင်္ဂလာဆောင် - အုတ်ကြွပ်ရောင် နွေးထွေးဟန်" loading="lazy">
             <span class="d-badge b-top">HERITAGE</span>
-            <span class="d-cat">မြန်မာ့ရိုးရာ</span>
+            <span class="d-cat">မင်္ဂလာဆောင် · မြန်မာ့ရိုးရာ</span>
           </a>
           <div class="design-body">
             <div class="design-head">
@@ -894,16 +916,16 @@
             <p class="design-desc">ပုဂံမြေ ရှေးဟောင်းမုခ်ဦးကနုတ်နှင့် အချိတ်လှိုင်းအလှ နွေးထွေးဟန်</p>
             <div class="design-btns">
               <a href="theme-07-terracotta-bagan.html" class="btn-try theme-live-link" data-base="theme-07-terracotta-bagan.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
-              <button type="button" class="btn-order-sm" onclick="orderTheme('07 - အုတ်ကြွပ်ရောင် နွေးထွေးဟန်')">မှာမယ်</button>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆောင် (07 - အုတ်ကြွပ်ရောင် နွေးထွေးဟန်)')">မှာမယ်</button>
             </div>
           </div>
         </article>
-    
-        <article class="design-card" data-cat="modern">
+
+        <article class="design-card" data-ev="wedding" data-cat="modern">
           <a href="theme-08-pastel-lavender.html" class="design-thumb theme-live-link" data-base="theme-08-pastel-lavender.html">
-            <img src="assets/og/og-theme-08.jpg" alt="ခရမ်းနုရောင် စိတ်ကူးယဉ်" loading="lazy">
+            <img src="assets/og/og-theme-08.jpg" alt="မင်္ဂလာဆောင် - ခရမ်းနုရောင် စိတ်ကူးယဉ်" loading="lazy">
             <span class="d-badge b-new">NEW</span>
-            <span class="d-cat">နူးညံ့ ခေတ်မီ</span>
+            <span class="d-cat">မင်္ဂလာဆောင် · နူးညံ့ ခေတ်မီ</span>
           </a>
           <div class="design-body">
             <div class="design-head">
@@ -913,14 +935,541 @@
               </div>
               <div class="swatch-group"><span class="swatch-dot" style="background:#F6F2FA"></span><span class="swatch-dot" style="background:#9B7EBD"></span><span class="swatch-dot" style="background:#DCE8F5"></span></div>
             </div>
-            <p class="design-desc">တိမ်ပန်းကနုတ် ကြာပွင့်လွှာများနှင့် စိတ်ကူးယဉ်ဆန်သော မနက်ခင်းပွဲဟန်</p>
+            <p class="design-desc">တိမ်ပန်းကနုတ် ကြာပွင့်လွှာများနှင့် အေးချမ်းနူးညံ့သောဟန်</p>
             <div class="design-btns">
               <a href="theme-08-pastel-lavender.html" class="btn-try theme-live-link" data-base="theme-08-pastel-lavender.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
-              <button type="button" class="btn-order-sm" onclick="orderTheme('08 - ခရမ်းနုရောင် စိတ်ကူးယဉ်')">မှာမယ်</button>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆောင် (08 - ခရမ်းနုရောင် စိတ်ကူးယဉ်)')">မှာမယ်</button>
             </div>
           </div>
         </article>
-    
+
+        <article class="design-card" data-ev="shinbyu" data-cat="traditional" style="display:none;">
+          <a href="shinbyu-01-royal-gold.html" class="design-thumb theme-live-link" data-base="shinbyu-01-royal-gold.html">
+            <img src="assets/og/og-shinbyu-01.jpg" alt="ရှင်ပြု၊ နားသ - ရွှေမြန်မာ ဂန္ထဝင်" loading="lazy">
+            <span class="d-badge b-top">TOP</span>
+            <span class="d-cat">ရှင်ပြု၊ နားသ · မြန်မာ့ရိုးရာ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ရွှေမြန်မာ ဂန္ထဝင်</h3>
+                <div class="design-en">01 · Royal Burmese Gold</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#5B0E18"></span><span class="swatch-dot" style="background:#D4AF37"></span><span class="swatch-dot" style="background:#FDF8EE"></span></div>
+            </div>
+            <p class="design-desc">ကုန်းဘောင်ခေတ် ပြာသာဒ်ကနုတ်မုခ်ဦးနှင့် ရွှေတံခါးနှစ်ချပ်ဖွင့် ဂန္ထဝင်ဟန်</p>
+            <div class="design-btns">
+              <a href="shinbyu-01-royal-gold.html" class="btn-try theme-live-link" data-base="shinbyu-01-royal-gold.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('ရှင်ပြု၊ နားသ (01 - ရွှေမြန်မာ ဂန္ထဝင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="shinbyu" data-cat="modern" style="display:none;">
+          <a href="shinbyu-02-sage-botanical.html" class="design-thumb theme-live-link" data-base="shinbyu-02-sage-botanical.html">
+            <img src="assets/og/og-shinbyu-02.jpg" alt="ရှင်ပြု၊ နားသ - သဘာဝ စိမ်းနုရောင်" loading="lazy">
+            <span class="d-badge b-pop">POPULAR</span>
+            <span class="d-cat">ရှင်ပြု၊ နားသ · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>သဘာဝ စိမ်းနုရောင်</h3>
+                <div class="design-en">02 · Sage Green & Botanical</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#5F7A61"></span><span class="swatch-dot" style="background:#F9FBF8"></span><span class="swatch-dot" style="background:#C5A467"></span></div>
+            </div>
+            <p class="design-desc">ယူကလစ်ရွက်နွယ် ပန်းကနုတ်များနှင့် အေးချမ်းလန်းဆန်းသော သဘာဝဟန်</p>
+            <div class="design-btns">
+              <a href="shinbyu-02-sage-botanical.html" class="btn-try theme-live-link" data-base="shinbyu-02-sage-botanical.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('ရှင်ပြု၊ နားသ (02 - သဘာဝ စိမ်းနုရောင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="shinbyu" data-cat="modern" style="display:none;">
+          <a href="shinbyu-03-dusty-rose.html" class="design-thumb theme-live-link" data-base="shinbyu-03-dusty-rose.html">
+            <img src="assets/og/og-shinbyu-03.jpg" alt="ရှင်ပြု၊ နားသ - နှင်းဆီဖျော့ ရိုမန်းတစ်" loading="lazy">
+            <span class="d-badge b-top">TOP</span>
+            <span class="d-cat">ရှင်ပြု၊ နားသ · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>နှင်းဆီဖျော့ ရိုမန်းတစ်</h3>
+                <div class="design-en">03 · Dusty Rose & Blush</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#FDF2F4"></span><span class="swatch-dot" style="background:#B76E79"></span><span class="swatch-dot" style="background:#D4A373"></span></div>
+            </div>
+            <p class="design-desc">နှင်းဆီပန်းခက် ကနုတ်ဇာပန်းများနှင့် နူးညံ့ချိုမြိန်သော ကျက်သရေဟန်</p>
+            <div class="design-btns">
+              <a href="shinbyu-03-dusty-rose.html" class="btn-try theme-live-link" data-base="shinbyu-03-dusty-rose.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('ရှင်ပြု၊ နားသ (03 - နှင်းဆီဖျော့ ရိုမန်းတစ်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="shinbyu" data-cat="modern" style="display:none;">
+          <a href="shinbyu-04-classic-ivory.html" class="design-thumb theme-live-link" data-base="shinbyu-04-classic-ivory.html">
+            <img src="assets/og/og-shinbyu-04.jpg" alt="ရှင်ပြု၊ နားသ - ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်" loading="lazy">
+            <span class="d-badge b-std">CLASSIC</span>
+            <span class="d-cat">ရှင်ပြု၊ နားသ · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်</h3>
+                <div class="design-en">04 · Classic Ivory & Champagne</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#FAF6F0"></span><span class="swatch-dot" style="background:#E6D5B8"></span><span class="swatch-dot" style="background:#9E7B47"></span></div>
+            </div>
+            <p class="design-desc">မျဉ်းနုကနုတ် အနားသတ်နှင့် သပ်ရပ်ခေတ်မီသော Luxury ဟန်</p>
+            <div class="design-btns">
+              <a href="shinbyu-04-classic-ivory.html" class="btn-try theme-live-link" data-base="shinbyu-04-classic-ivory.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('ရှင်ပြု၊ နားသ (04 - ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="shinbyu" data-cat="luxury" style="display:none;">
+          <a href="shinbyu-05-emerald-luxury.html" class="design-thumb theme-live-link" data-base="shinbyu-05-emerald-luxury.html">
+            <img src="assets/og/og-shinbyu-05.jpg" alt="ရှင်ပြု၊ နားသ - မြစိမ်းနှင့် ရွှေရောင်" loading="lazy">
+            <span class="d-badge b-lux">LUXURY</span>
+            <span class="d-cat">ရှင်ပြု၊ နားသ · ညနေခင်း Luxury</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>မြစိမ်းနှင့် ရွှေရောင်</h3>
+                <div class="design-en">05 · Emerald & Gold Luxury</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#083025"></span><span class="swatch-dot" style="background:#E5C158"></span><span class="swatch-dot" style="background:#F8F2E2"></span></div>
+            </div>
+            <p class="design-desc">မြစိမ်းရင့်နောက်ခံပေါ်မှ ရွှေဇဝါယွန်းထည်ကနုတ် တော်ဝင်ခမ်းနားဟန်</p>
+            <div class="design-btns">
+              <a href="shinbyu-05-emerald-luxury.html" class="btn-try theme-live-link" data-base="shinbyu-05-emerald-luxury.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('ရှင်ပြု၊ နားသ (05 - မြစိမ်းနှင့် ရွှေရောင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="shinbyu" data-cat="luxury" style="display:none;">
+          <a href="shinbyu-06-navy-celestial.html" class="design-thumb theme-live-link" data-base="shinbyu-06-navy-celestial.html">
+            <img src="assets/og/og-shinbyu-06.jpg" alt="ရှင်ပြု၊ နားသ - နက်ပြာရောင် ခေတ်မီဟန်" loading="lazy">
+            <span class="d-badge b-new">NEW</span>
+            <span class="d-cat">ရှင်ပြု၊ နားသ · ညနေခင်း Luxury</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>နက်ပြာရောင် ခေတ်မီဟန်</h3>
+                <div class="design-en">06 · Navy Blue & Silver Gold</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#0E1B36"></span><span class="swatch-dot" style="background:#DFC07C"></span><span class="swatch-dot" style="background:#DCE4F2"></span></div>
+            </div>
+            <p class="design-desc">ကြယ်တာရာ ငွေရွှေကနုတ်နှင့် ခံ့ညားတည်ငြိမ်သော ခေတ်မီဟန်</p>
+            <div class="design-btns">
+              <a href="shinbyu-06-navy-celestial.html" class="btn-try theme-live-link" data-base="shinbyu-06-navy-celestial.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('ရှင်ပြု၊ နားသ (06 - နက်ပြာရောင် ခေတ်မီဟန်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="shinbyu" data-cat="traditional" style="display:none;">
+          <a href="shinbyu-07-terracotta-bagan.html" class="design-thumb theme-live-link" data-base="shinbyu-07-terracotta-bagan.html">
+            <img src="assets/og/og-shinbyu-07.jpg" alt="ရှင်ပြု၊ နားသ - အုတ်ကြွပ်ရောင် နွေးထွေးဟန်" loading="lazy">
+            <span class="d-badge b-top">HERITAGE</span>
+            <span class="d-cat">ရှင်ပြု၊ နားသ · မြန်မာ့ရိုးရာ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>အုတ်ကြွပ်ရောင် နွေးထွေးဟန်</h3>
+                <div class="design-en">07 · Terracotta & Bagan Rust</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#A84A32"></span><span class="swatch-dot" style="background:#C88A3B"></span><span class="swatch-dot" style="background:#F7EDE2"></span></div>
+            </div>
+            <p class="design-desc">ပုဂံမြေ ရှေးဟောင်းမုခ်ဦးကနုတ်နှင့် အချိတ်လှိုင်းအလှ နွေးထွေးဟန်</p>
+            <div class="design-btns">
+              <a href="shinbyu-07-terracotta-bagan.html" class="btn-try theme-live-link" data-base="shinbyu-07-terracotta-bagan.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('ရှင်ပြု၊ နားသ (07 - အုတ်ကြွပ်ရောင် နွေးထွေးဟန်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="shinbyu" data-cat="modern" style="display:none;">
+          <a href="shinbyu-08-pastel-lavender.html" class="design-thumb theme-live-link" data-base="shinbyu-08-pastel-lavender.html">
+            <img src="assets/og/og-shinbyu-08.jpg" alt="ရှင်ပြု၊ နားသ - ခရမ်းနုရောင် စိတ်ကူးယဉ်" loading="lazy">
+            <span class="d-badge b-new">NEW</span>
+            <span class="d-cat">ရှင်ပြု၊ နားသ · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ခရမ်းနုရောင် စိတ်ကူးယဉ်</h3>
+                <div class="design-en">08 · Pastel Lavender & Lilac</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#F6F2FA"></span><span class="swatch-dot" style="background:#9B7EBD"></span><span class="swatch-dot" style="background:#DCE8F5"></span></div>
+            </div>
+            <p class="design-desc">တိမ်ပန်းကနုတ် ကြာပွင့်လွှာများနှင့် အေးချမ်းနူးညံ့သောဟန်</p>
+            <div class="design-btns">
+              <a href="shinbyu-08-pastel-lavender.html" class="btn-try theme-live-link" data-base="shinbyu-08-pastel-lavender.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('ရှင်ပြု၊ နားသ (08 - ခရမ်းနုရောင် စိတ်ကူးယဉ်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="soonkat" data-cat="traditional" style="display:none;">
+          <a href="soonkat-01-royal-gold.html" class="design-thumb theme-live-link" data-base="soonkat-01-royal-gold.html">
+            <img src="assets/og/og-soonkat-01.jpg" alt="မင်္ဂလာဆွမ်းကပ် - ရွှေမြန်မာ ဂန္ထဝင်" loading="lazy">
+            <span class="d-badge b-top">TOP</span>
+            <span class="d-cat">မင်္ဂလာဆွမ်းကပ် · မြန်မာ့ရိုးရာ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ရွှေမြန်မာ ဂန္ထဝင်</h3>
+                <div class="design-en">01 · Royal Burmese Gold</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#5B0E18"></span><span class="swatch-dot" style="background:#D4AF37"></span><span class="swatch-dot" style="background:#FDF8EE"></span></div>
+            </div>
+            <p class="design-desc">ကုန်းဘောင်ခေတ် ပြာသာဒ်ကနုတ်မုခ်ဦးနှင့် ရွှေတံခါးနှစ်ချပ်ဖွင့် ဂန္ထဝင်ဟန်</p>
+            <div class="design-btns">
+              <a href="soonkat-01-royal-gold.html" class="btn-try theme-live-link" data-base="soonkat-01-royal-gold.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆွမ်းကပ် (01 - ရွှေမြန်မာ ဂန္ထဝင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="soonkat" data-cat="modern" style="display:none;">
+          <a href="soonkat-02-sage-botanical.html" class="design-thumb theme-live-link" data-base="soonkat-02-sage-botanical.html">
+            <img src="assets/og/og-soonkat-02.jpg" alt="မင်္ဂလာဆွမ်းကပ် - သဘာဝ စိမ်းနုရောင်" loading="lazy">
+            <span class="d-badge b-pop">POPULAR</span>
+            <span class="d-cat">မင်္ဂလာဆွမ်းကပ် · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>သဘာဝ စိမ်းနုရောင်</h3>
+                <div class="design-en">02 · Sage Green & Botanical</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#5F7A61"></span><span class="swatch-dot" style="background:#F9FBF8"></span><span class="swatch-dot" style="background:#C5A467"></span></div>
+            </div>
+            <p class="design-desc">ယူကလစ်ရွက်နွယ် ပန်းကနုတ်များနှင့် အေးချမ်းလန်းဆန်းသော သဘာဝဟန်</p>
+            <div class="design-btns">
+              <a href="soonkat-02-sage-botanical.html" class="btn-try theme-live-link" data-base="soonkat-02-sage-botanical.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆွမ်းကပ် (02 - သဘာဝ စိမ်းနုရောင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="soonkat" data-cat="modern" style="display:none;">
+          <a href="soonkat-03-dusty-rose.html" class="design-thumb theme-live-link" data-base="soonkat-03-dusty-rose.html">
+            <img src="assets/og/og-soonkat-03.jpg" alt="မင်္ဂလာဆွမ်းကပ် - နှင်းဆီဖျော့ ရိုမန်းတစ်" loading="lazy">
+            <span class="d-badge b-top">TOP</span>
+            <span class="d-cat">မင်္ဂလာဆွမ်းကပ် · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>နှင်းဆီဖျော့ ရိုမန်းတစ်</h3>
+                <div class="design-en">03 · Dusty Rose & Blush</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#FDF2F4"></span><span class="swatch-dot" style="background:#B76E79"></span><span class="swatch-dot" style="background:#D4A373"></span></div>
+            </div>
+            <p class="design-desc">နှင်းဆီပန်းခက် ကနုတ်ဇာပန်းများနှင့် နူးညံ့ချိုမြိန်သော ကျက်သရေဟန်</p>
+            <div class="design-btns">
+              <a href="soonkat-03-dusty-rose.html" class="btn-try theme-live-link" data-base="soonkat-03-dusty-rose.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆွမ်းကပ် (03 - နှင်းဆီဖျော့ ရိုမန်းတစ်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="soonkat" data-cat="modern" style="display:none;">
+          <a href="soonkat-04-classic-ivory.html" class="design-thumb theme-live-link" data-base="soonkat-04-classic-ivory.html">
+            <img src="assets/og/og-soonkat-04.jpg" alt="မင်္ဂလာဆွမ်းကပ် - ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်" loading="lazy">
+            <span class="d-badge b-std">CLASSIC</span>
+            <span class="d-cat">မင်္ဂလာဆွမ်းကပ် · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်</h3>
+                <div class="design-en">04 · Classic Ivory & Champagne</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#FAF6F0"></span><span class="swatch-dot" style="background:#E6D5B8"></span><span class="swatch-dot" style="background:#9E7B47"></span></div>
+            </div>
+            <p class="design-desc">မျဉ်းနုကနုတ် အနားသတ်နှင့် သပ်ရပ်ခေတ်မီသော Luxury ဟန်</p>
+            <div class="design-btns">
+              <a href="soonkat-04-classic-ivory.html" class="btn-try theme-live-link" data-base="soonkat-04-classic-ivory.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆွမ်းကပ် (04 - ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="soonkat" data-cat="luxury" style="display:none;">
+          <a href="soonkat-05-emerald-luxury.html" class="design-thumb theme-live-link" data-base="soonkat-05-emerald-luxury.html">
+            <img src="assets/og/og-soonkat-05.jpg" alt="မင်္ဂလာဆွမ်းကပ် - မြစိမ်းနှင့် ရွှေရောင်" loading="lazy">
+            <span class="d-badge b-lux">LUXURY</span>
+            <span class="d-cat">မင်္ဂလာဆွမ်းကပ် · ညနေခင်း Luxury</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>မြစိမ်းနှင့် ရွှေရောင်</h3>
+                <div class="design-en">05 · Emerald & Gold Luxury</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#083025"></span><span class="swatch-dot" style="background:#E5C158"></span><span class="swatch-dot" style="background:#F8F2E2"></span></div>
+            </div>
+            <p class="design-desc">မြစိမ်းရင့်နောက်ခံပေါ်မှ ရွှေဇဝါယွန်းထည်ကနုတ် တော်ဝင်ခမ်းနားဟန်</p>
+            <div class="design-btns">
+              <a href="soonkat-05-emerald-luxury.html" class="btn-try theme-live-link" data-base="soonkat-05-emerald-luxury.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆွမ်းကပ် (05 - မြစိမ်းနှင့် ရွှေရောင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="soonkat" data-cat="luxury" style="display:none;">
+          <a href="soonkat-06-navy-celestial.html" class="design-thumb theme-live-link" data-base="soonkat-06-navy-celestial.html">
+            <img src="assets/og/og-soonkat-06.jpg" alt="မင်္ဂလာဆွမ်းကပ် - နက်ပြာရောင် ခေတ်မီဟန်" loading="lazy">
+            <span class="d-badge b-new">NEW</span>
+            <span class="d-cat">မင်္ဂလာဆွမ်းကပ် · ညနေခင်း Luxury</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>နက်ပြာရောင် ခေတ်မီဟန်</h3>
+                <div class="design-en">06 · Navy Blue & Silver Gold</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#0E1B36"></span><span class="swatch-dot" style="background:#DFC07C"></span><span class="swatch-dot" style="background:#DCE4F2"></span></div>
+            </div>
+            <p class="design-desc">ကြယ်တာရာ ငွေရွှေကနုတ်နှင့် ခံ့ညားတည်ငြိမ်သော ခေတ်မီဟန်</p>
+            <div class="design-btns">
+              <a href="soonkat-06-navy-celestial.html" class="btn-try theme-live-link" data-base="soonkat-06-navy-celestial.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆွမ်းကပ် (06 - နက်ပြာရောင် ခေတ်မီဟန်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="soonkat" data-cat="traditional" style="display:none;">
+          <a href="soonkat-07-terracotta-bagan.html" class="design-thumb theme-live-link" data-base="soonkat-07-terracotta-bagan.html">
+            <img src="assets/og/og-soonkat-07.jpg" alt="မင်္ဂလာဆွမ်းကပ် - အုတ်ကြွပ်ရောင် နွေးထွေးဟန်" loading="lazy">
+            <span class="d-badge b-top">HERITAGE</span>
+            <span class="d-cat">မင်္ဂလာဆွမ်းကပ် · မြန်မာ့ရိုးရာ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>အုတ်ကြွပ်ရောင် နွေးထွေးဟန်</h3>
+                <div class="design-en">07 · Terracotta & Bagan Rust</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#A84A32"></span><span class="swatch-dot" style="background:#C88A3B"></span><span class="swatch-dot" style="background:#F7EDE2"></span></div>
+            </div>
+            <p class="design-desc">ပုဂံမြေ ရှေးဟောင်းမုခ်ဦးကနုတ်နှင့် အချိတ်လှိုင်းအလှ နွေးထွေးဟန်</p>
+            <div class="design-btns">
+              <a href="soonkat-07-terracotta-bagan.html" class="btn-try theme-live-link" data-base="soonkat-07-terracotta-bagan.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆွမ်းကပ် (07 - အုတ်ကြွပ်ရောင် နွေးထွေးဟန်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="soonkat" data-cat="modern" style="display:none;">
+          <a href="soonkat-08-pastel-lavender.html" class="design-thumb theme-live-link" data-base="soonkat-08-pastel-lavender.html">
+            <img src="assets/og/og-soonkat-08.jpg" alt="မင်္ဂလာဆွမ်းကပ် - ခရမ်းနုရောင် စိတ်ကူးယဉ်" loading="lazy">
+            <span class="d-badge b-new">NEW</span>
+            <span class="d-cat">မင်္ဂလာဆွမ်းကပ် · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ခရမ်းနုရောင် စိတ်ကူးယဉ်</h3>
+                <div class="design-en">08 · Pastel Lavender & Lilac</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#F6F2FA"></span><span class="swatch-dot" style="background:#9B7EBD"></span><span class="swatch-dot" style="background:#DCE8F5"></span></div>
+            </div>
+            <p class="design-desc">တိမ်ပန်းကနုတ် ကြာပွင့်လွှာများနှင့် အေးချမ်းနူးညံ့သောဟန်</p>
+            <div class="design-btns">
+              <a href="soonkat-08-pastel-lavender.html" class="btn-try theme-live-link" data-base="soonkat-08-pastel-lavender.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မင်္ဂလာဆွမ်းကပ် (08 - ခရမ်းနုရောင် စိတ်ကူးယဉ်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="birthday" data-cat="traditional" style="display:none;">
+          <a href="birthday-01-royal-gold.html" class="design-thumb theme-live-link" data-base="birthday-01-royal-gold.html">
+            <img src="assets/og/og-birthday-01.jpg" alt="မွေးနေ့ဖိတ်စာ - ရွှေမြန်မာ ဂန္ထဝင်" loading="lazy">
+            <span class="d-badge b-top">TOP</span>
+            <span class="d-cat">မွေးနေ့ဖိတ်စာ · မြန်မာ့ရိုးရာ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ရွှေမြန်မာ ဂန္ထဝင်</h3>
+                <div class="design-en">01 · Royal Burmese Gold</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#5B0E18"></span><span class="swatch-dot" style="background:#D4AF37"></span><span class="swatch-dot" style="background:#FDF8EE"></span></div>
+            </div>
+            <p class="design-desc">ကုန်းဘောင်ခေတ် ပြာသာဒ်ကနုတ်မုခ်ဦးနှင့် ရွှေတံခါးနှစ်ချပ်ဖွင့် ဂန္ထဝင်ဟန်</p>
+            <div class="design-btns">
+              <a href="birthday-01-royal-gold.html" class="btn-try theme-live-link" data-base="birthday-01-royal-gold.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မွေးနေ့ဖိတ်စာ (01 - ရွှေမြန်မာ ဂန္ထဝင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="birthday" data-cat="modern" style="display:none;">
+          <a href="birthday-02-sage-botanical.html" class="design-thumb theme-live-link" data-base="birthday-02-sage-botanical.html">
+            <img src="assets/og/og-birthday-02.jpg" alt="မွေးနေ့ဖိတ်စာ - သဘာဝ စိမ်းနုရောင်" loading="lazy">
+            <span class="d-badge b-pop">POPULAR</span>
+            <span class="d-cat">မွေးနေ့ဖိတ်စာ · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>သဘာဝ စိမ်းနုရောင်</h3>
+                <div class="design-en">02 · Sage Green & Botanical</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#5F7A61"></span><span class="swatch-dot" style="background:#F9FBF8"></span><span class="swatch-dot" style="background:#C5A467"></span></div>
+            </div>
+            <p class="design-desc">ယူကလစ်ရွက်နွယ် ပန်းကနုတ်များနှင့် အေးချမ်းလန်းဆန်းသော သဘာဝဟန်</p>
+            <div class="design-btns">
+              <a href="birthday-02-sage-botanical.html" class="btn-try theme-live-link" data-base="birthday-02-sage-botanical.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မွေးနေ့ဖိတ်စာ (02 - သဘာဝ စိမ်းနုရောင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="birthday" data-cat="modern" style="display:none;">
+          <a href="birthday-03-dusty-rose.html" class="design-thumb theme-live-link" data-base="birthday-03-dusty-rose.html">
+            <img src="assets/og/og-birthday-03.jpg" alt="မွေးနေ့ဖိတ်စာ - နှင်းဆီဖျော့ ရိုမန်းတစ်" loading="lazy">
+            <span class="d-badge b-top">TOP</span>
+            <span class="d-cat">မွေးနေ့ဖိတ်စာ · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>နှင်းဆီဖျော့ ရိုမန်းတစ်</h3>
+                <div class="design-en">03 · Dusty Rose & Blush</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#FDF2F4"></span><span class="swatch-dot" style="background:#B76E79"></span><span class="swatch-dot" style="background:#D4A373"></span></div>
+            </div>
+            <p class="design-desc">နှင်းဆီပန်းခက် ကနုတ်ဇာပန်းများနှင့် နူးညံ့ချိုမြိန်သော ကျက်သရေဟန်</p>
+            <div class="design-btns">
+              <a href="birthday-03-dusty-rose.html" class="btn-try theme-live-link" data-base="birthday-03-dusty-rose.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မွေးနေ့ဖိတ်စာ (03 - နှင်းဆီဖျော့ ရိုမန်းတစ်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="birthday" data-cat="modern" style="display:none;">
+          <a href="birthday-04-classic-ivory.html" class="design-thumb theme-live-link" data-base="birthday-04-classic-ivory.html">
+            <img src="assets/og/og-birthday-04.jpg" alt="မွေးနေ့ဖိတ်စာ - ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်" loading="lazy">
+            <span class="d-badge b-std">CLASSIC</span>
+            <span class="d-cat">မွေးနေ့ဖိတ်စာ · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်</h3>
+                <div class="design-en">04 · Classic Ivory & Champagne</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#FAF6F0"></span><span class="swatch-dot" style="background:#E6D5B8"></span><span class="swatch-dot" style="background:#9E7B47"></span></div>
+            </div>
+            <p class="design-desc">မျဉ်းနုကနုတ် အနားသတ်နှင့် သပ်ရပ်ခေတ်မီသော Luxury ဟန်</p>
+            <div class="design-btns">
+              <a href="birthday-04-classic-ivory.html" class="btn-try theme-live-link" data-base="birthday-04-classic-ivory.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မွေးနေ့ဖိတ်စာ (04 - ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="birthday" data-cat="luxury" style="display:none;">
+          <a href="birthday-05-emerald-luxury.html" class="design-thumb theme-live-link" data-base="birthday-05-emerald-luxury.html">
+            <img src="assets/og/og-birthday-05.jpg" alt="မွေးနေ့ဖိတ်စာ - မြစိမ်းနှင့် ရွှေရောင်" loading="lazy">
+            <span class="d-badge b-lux">LUXURY</span>
+            <span class="d-cat">မွေးနေ့ဖိတ်စာ · ညနေခင်း Luxury</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>မြစိမ်းနှင့် ရွှေရောင်</h3>
+                <div class="design-en">05 · Emerald & Gold Luxury</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#083025"></span><span class="swatch-dot" style="background:#E5C158"></span><span class="swatch-dot" style="background:#F8F2E2"></span></div>
+            </div>
+            <p class="design-desc">မြစိမ်းရင့်နောက်ခံပေါ်မှ ရွှေဇဝါယွန်းထည်ကနုတ် တော်ဝင်ခမ်းနားဟန်</p>
+            <div class="design-btns">
+              <a href="birthday-05-emerald-luxury.html" class="btn-try theme-live-link" data-base="birthday-05-emerald-luxury.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မွေးနေ့ဖိတ်စာ (05 - မြစိမ်းနှင့် ရွှေရောင်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="birthday" data-cat="luxury" style="display:none;">
+          <a href="birthday-06-navy-celestial.html" class="design-thumb theme-live-link" data-base="birthday-06-navy-celestial.html">
+            <img src="assets/og/og-birthday-06.jpg" alt="မွေးနေ့ဖိတ်စာ - နက်ပြာရောင် ခေတ်မီဟန်" loading="lazy">
+            <span class="d-badge b-new">NEW</span>
+            <span class="d-cat">မွေးနေ့ဖိတ်စာ · ညနေခင်း Luxury</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>နက်ပြာရောင် ခေတ်မီဟန်</h3>
+                <div class="design-en">06 · Navy Blue & Silver Gold</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#0E1B36"></span><span class="swatch-dot" style="background:#DFC07C"></span><span class="swatch-dot" style="background:#DCE4F2"></span></div>
+            </div>
+            <p class="design-desc">ကြယ်တာရာ ငွေရွှေကနုတ်နှင့် ခံ့ညားတည်ငြိမ်သော ခေတ်မီဟန်</p>
+            <div class="design-btns">
+              <a href="birthday-06-navy-celestial.html" class="btn-try theme-live-link" data-base="birthday-06-navy-celestial.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မွေးနေ့ဖိတ်စာ (06 - နက်ပြာရောင် ခေတ်မီဟန်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="birthday" data-cat="traditional" style="display:none;">
+          <a href="birthday-07-terracotta-bagan.html" class="design-thumb theme-live-link" data-base="birthday-07-terracotta-bagan.html">
+            <img src="assets/og/og-birthday-07.jpg" alt="မွေးနေ့ဖိတ်စာ - အုတ်ကြွပ်ရောင် နွေးထွေးဟန်" loading="lazy">
+            <span class="d-badge b-top">HERITAGE</span>
+            <span class="d-cat">မွေးနေ့ဖိတ်စာ · မြန်မာ့ရိုးရာ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>အုတ်ကြွပ်ရောင် နွေးထွေးဟန်</h3>
+                <div class="design-en">07 · Terracotta & Bagan Rust</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#A84A32"></span><span class="swatch-dot" style="background:#C88A3B"></span><span class="swatch-dot" style="background:#F7EDE2"></span></div>
+            </div>
+            <p class="design-desc">ပုဂံမြေ ရှေးဟောင်းမုခ်ဦးကနုတ်နှင့် အချိတ်လှိုင်းအလှ နွေးထွေးဟန်</p>
+            <div class="design-btns">
+              <a href="birthday-07-terracotta-bagan.html" class="btn-try theme-live-link" data-base="birthday-07-terracotta-bagan.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မွေးနေ့ဖိတ်စာ (07 - အုတ်ကြွပ်ရောင် နွေးထွေးဟန်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="design-card" data-ev="birthday" data-cat="modern" style="display:none;">
+          <a href="birthday-08-pastel-lavender.html" class="design-thumb theme-live-link" data-base="birthday-08-pastel-lavender.html">
+            <img src="assets/og/og-birthday-08.jpg" alt="မွေးနေ့ဖိတ်စာ - ခရမ်းနုရောင် စိတ်ကူးယဉ်" loading="lazy">
+            <span class="d-badge b-new">NEW</span>
+            <span class="d-cat">မွေးနေ့ဖိတ်စာ · နူးညံ့ ခေတ်မီ</span>
+          </a>
+          <div class="design-body">
+            <div class="design-head">
+              <div>
+                <h3>ခရမ်းနုရောင် စိတ်ကူးယဉ်</h3>
+                <div class="design-en">08 · Pastel Lavender & Lilac</div>
+              </div>
+              <div class="swatch-group"><span class="swatch-dot" style="background:#F6F2FA"></span><span class="swatch-dot" style="background:#9B7EBD"></span><span class="swatch-dot" style="background:#DCE8F5"></span></div>
+            </div>
+            <p class="design-desc">တိမ်ပန်းကနုတ် ကြာပွင့်လွှာများနှင့် အေးချမ်းနူးညံ့သောဟန်</p>
+            <div class="design-btns">
+              <a href="birthday-08-pastel-lavender.html" class="btn-try theme-live-link" data-base="birthday-08-pastel-lavender.html">စာအိတ် ဖွင့်ကြည့်မယ် →</a>
+              <button type="button" class="btn-order-sm" onclick="orderTheme('မွေးနေ့ဖိတ်စာ (08 - ခရမ်းနုရောင် စိတ်ကူးယဉ်)')">မှာမယ်</button>
+            </div>
+          </div>
+        </article>
     </div>
   </section>
 
@@ -999,31 +1548,31 @@
     </div>
   </section>
 
-  <!-- UPCOMING EVENTS -->
+  <!-- ALL EVENT COLLECTIONS QUICK JUMP -->
   <section class="sec-alt">
     <div class="sec" style="padding-top:48px; padding-bottom:48px;">
       <div class="sec-head" style="margin-bottom:24px;">
-        <div class="sec-kicker">COMING SOON</div>
-        <h2 class="sec-title">မကြာခင် ထွက်မယ့် ပွဲတွေ</h2>
-        <p class="sec-desc">မင်္ဂလာဆောင်အပြင် အခြားမင်္ဂလာအခမ်းအနားများအတွက်လည်း ကြိုတင်မေးမြန်း အပ်နှံနိုင်ပါသည်။</p>
+        <div class="sec-kicker">ALL 4 COLLECTIONS LIVE</div>
+        <h2 class="sec-title">ပွဲအမျိုးအစားအလိုက် တိုက်ရိုက်ရွေးချယ်ကြည့်ရှုရန်</h2>
+        <p class="sec-desc">မင်္ဂလာဆောင်၊ ရှင်ပြုနားသ၊ မင်္ဂလာဆွမ်းကပ် နှင့် မွေးနေ့ဖိတ်စာ တစ်မျိုးစီအတွက် နမူနာ (၈) မျိုးစီ အသင့်ကြည့်ရှုနိုင်ပါပြီ။</p>
       </div>
       <div class="soon-grid">
-        <div class="soon-card">
+        <a href="#designs" onclick="jumpToEvent('shinbyu')" class="soon-card" style="text-decoration:none; border-style:solid; border-color:var(--gold);">
           <div><strong>ရှင်ပြု / နားသ အလှူ</strong><small>Novitiation &amp; Ear-Piercing</small></div>
-          <span class="soon-pill">SOON</span>
-        </div>
-        <div class="soon-card">
+          <span class="soon-pill" style="background:var(--burgundy); color:#FFF8EB;">LIVE · ၈ မျိုး</span>
+        </a>
+        <a href="#designs" onclick="jumpToEvent('soonkat')" class="soon-card" style="text-decoration:none; border-style:solid; border-color:var(--gold);">
           <div><strong>မင်္ဂလာဦး ဆွမ်းကပ်</strong><small>Merit-Making Ceremony</small></div>
-          <span class="soon-pill">SOON</span>
-        </div>
-        <div class="soon-card">
+          <span class="soon-pill" style="background:var(--burgundy); color:#FFF8EB;">LIVE · ၈ မျိုး</span>
+        </a>
+        <a href="#designs" onclick="jumpToEvent('birthday')" class="soon-card" style="text-decoration:none; border-style:solid; border-color:var(--gold);">
           <div><strong>မွေးနေ့ ဖိတ်ကြားလွှာ</strong><small>Birthday Celebration</small></div>
-          <span class="soon-pill">SOON</span>
-        </div>
-        <div class="soon-card">
-          <div><strong>အိမ်တက်မင်္ဂလာ</strong><small>Housewarming</small></div>
-          <span class="soon-pill">SOON</span>
-        </div>
+          <span class="soon-pill" style="background:var(--burgundy); color:#FFF8EB;">LIVE · ၈ မျိုး</span>
+        </a>
+        <a href="#contact" class="soon-card" style="text-decoration:none;">
+          <div><strong>အိမ်တက် / ကုမ္ပဏီပွဲ</strong><small>Housewarming &amp; Corporate</small></div>
+          <span class="soon-pill">CUSTOM</span>
+        </a>
       </div>
     </div>
   </section>
@@ -1294,13 +1843,36 @@
     guestInput.addEventListener('input', updateGuestLinks);
     updateGuestLinks();
 
-    // 3. Filter 8 Designs
-    function filterDesigns(cat, btn) {
-      document.querySelectorAll('.fbtn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
+    // 3. Filter 32 Designs (4 Event Types x 8 Styles)
+    let activeEventType = 'wedding';
+    let activeStyleCat = 'all';
+
+    function applyDesignFilters() {
       document.querySelectorAll('.design-card').forEach(c => {
-        c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'flex' : 'none';
+        const matchEv = (c.dataset.ev === activeEventType);
+        const matchCat = (activeStyleCat === 'all' || c.dataset.cat === activeStyleCat);
+        c.style.display = (matchEv && matchCat) ? 'flex' : 'none';
       });
+    }
+
+    function selectEventType(evKey, btn) {
+      activeEventType = evKey;
+      document.querySelectorAll('.etab').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      applyDesignFilters();
+    }
+
+    function jumpToEvent(evKey) {
+      const idxMap = { wedding: 0, shinbyu: 1, soonkat: 2, birthday: 3 };
+      const tabs = document.querySelectorAll('.etab');
+      selectEventType(evKey, tabs[idxMap[evKey] || 0]);
+    }
+
+    function filterDesigns(cat, btn) {
+      activeStyleCat = cat;
+      document.querySelectorAll('.fbtn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      applyDesignFilters();
     }
 
     // 4. FAQ Toggle
